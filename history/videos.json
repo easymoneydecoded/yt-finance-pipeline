@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:14:52+00:00",
+  "updated": "2026-11-28T19:12:25+00:00",
   "n_videos": 60,
   "videos": [
     {
@@ -155,10 +155,12 @@
         4061880
       ],
       "shorts_titles": [
-        "Why Nvidia's hidden page 42 SEC filing spells trouble for your tech stocks"
+        "Why Nvidia's hidden page 42 SEC filing spells trouble for your tech stocks",
+        "How gold surging to $3,677 exposes the cracks in your tech portfolio"
       ],
       "shorts_ids": [
-        "1g7SLM9FUN8"
+        "1g7SLM9FUN8",
+        "4eVDConzNnw"
       ],
       "publish_at": "2026-11-27T14:00+00:00",
       "shorts_publish_at": [],
@@ -170,11 +172,13 @@
       "shorts_commented": [],
       "cta_done": [
         "-0z6KoknKFI",
-        "1g7SLM9FUN8"
+        "1g7SLM9FUN8",
+        "4eVDConzNnw"
       ],
       "tpl_done": [
         "-0z6KoknKFI",
-        "1g7SLM9FUN8"
+        "1g7SLM9FUN8",
+        "4eVDConzNnw"
       ],
       "stats": {
         "views": 0,
