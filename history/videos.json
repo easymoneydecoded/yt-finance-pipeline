@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:12:25+00:00",
+  "updated": "2026-11-28T23:14:56+00:00",
   "n_videos": 60,
   "videos": [
     {
@@ -156,11 +156,13 @@
       ],
       "shorts_titles": [
         "Why Nvidia's hidden page 42 SEC filing spells trouble for your tech stocks",
-        "How gold surging to $3,677 exposes the cracks in your tech portfolio"
+        "How gold surging to $3,677 exposes the cracks in your tech portfolio",
+        "Why Bitcoin at $61,583 proves investors are fleeing overvalued tech"
       ],
       "shorts_ids": [
         "1g7SLM9FUN8",
-        "4eVDConzNnw"
+        "4eVDConzNnw",
+        "zlXao27A0pw"
       ],
       "publish_at": "2026-11-27T14:00+00:00",
       "shorts_publish_at": [],
@@ -173,12 +175,14 @@
       "cta_done": [
         "-0z6KoknKFI",
         "1g7SLM9FUN8",
-        "4eVDConzNnw"
+        "4eVDConzNnw",
+        "zlXao27A0pw"
       ],
       "tpl_done": [
         "-0z6KoknKFI",
         "1g7SLM9FUN8",
-        "4eVDConzNnw"
+        "4eVDConzNnw",
+        "zlXao27A0pw"
       ],
       "stats": {
         "views": 0,

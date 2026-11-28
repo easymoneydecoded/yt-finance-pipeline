@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T19:12:24+00:00",
-  "pending": 4,
+  "updated": "2026-11-28T23:14:56+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -3832,18 +3832,25 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zlXao27A0pw",
+          "at": "2026-11-28T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18654565468002700",
+          "at": "2026-11-28T23:14+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b0b606c918e5122fd953177",
+          "at": "2026-11-28T23:14+00:00"
         }
-      }
+      },
+      "youtube_title": "Why Bitcoin at $61,583 proves investors are fleeing overvalued tech"
     },
     {
       "id": "2026-11-28_s1",
