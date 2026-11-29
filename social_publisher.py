@@ -109,6 +109,10 @@ def post_instagram(item: dict, video: Path) -> None:
 
 def post_tiktok(item: dict, video: Path) -> None:
     caption = sq.caption_tiktok(item)
+    if item.get("asset_id_es"):   # version en espanol (TikTok reparte por region: Europa)
+        video_es = video.with_name(f"{item['id']}_es.mp4")
+        sq.download_asset(item["asset_id_es"], video_es)
+        video = video_es
     published = False
     try:
         publish_id = tiktok.upload(video, caption, key=item["id"])
@@ -187,6 +191,8 @@ def publish_item(item: dict, all_items: list[dict]) -> None:
 
     if sq.is_finished(item):
         try:
+            if item.get("asset_id_es"):
+                sq.delete_asset(item["asset_id_es"])
             sq.delete_asset(item["asset_id"])
         except Exception as e:
             print(f"   ! no pude borrar el MP4 de la cola: {e}")

@@ -86,13 +86,16 @@ def align_to_script(words: list[dict], script_text: str) -> list[dict]:
     return words
 
 
-def transcribe_words(audio: Path, script_text: str = "") -> list[dict]:
+def transcribe_words(audio: Path, script_text: str = "", language: str = "en") -> list[dict]:
     global _whisper
     import whisper
-    if _whisper is None:
-        print(f"   . cargando whisper '{WHISPER_MODEL}'...")
-        _whisper = whisper.load_model(WHISPER_MODEL)
-    result = _whisper.transcribe(str(audio), language="en", fp16=False, verbose=None,
+    # base.en solo entiende ingles: para otros idiomas (Shorts en espanol) el modelo multilingue
+    nombre = WHISPER_MODEL if language == "en" else WHISPER_MODEL.removesuffix(".en")
+    if _whisper is None or getattr(_whisper, "_nombre", "") != nombre:
+        print(f"   . cargando whisper '{nombre}'...")
+        _whisper = whisper.load_model(nombre)
+        _whisper._nombre = nombre
+    result = _whisper.transcribe(str(audio), language=language, fp16=False, verbose=None,
                                  word_timestamps=True, condition_on_previous_text=False)
     words = []
     for seg in result.get("segments", []):

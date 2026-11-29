@@ -132,6 +132,14 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python shorts_maker.py
 
+      - name: Etapa 6b - Shorts en espanol para TikTok
+        if: success()
+        continue-on-error: true     # si falla, TikTok publica la version en ingles
+        timeout-minutes: 30
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python shorts_es.py
+
       - name: Etapa 7 - Generar thumbnail con datos
         timeout-minutes: 10
         env:

@@ -89,7 +89,12 @@ def caption_instagram(item: dict) -> str:
     ])[:2200]
 
 
+HASHTAGS_ES = ["#bolsa", "#inversion", "#finanzas", "#acciones", "#dinero"]
+
+
 def caption_tiktok(item: dict) -> str:
+    if item.get("asset_id_es"):   # TikTok publica la version en espanol
+        return f"{item.get('caption_es') or item.get('title_es')} {' '.join(HASHTAGS_ES)}"[:2200]
     return f"{item['title']} {' '.join(_hashtags(item.get('tags', []), 5))}"[:2200]
 
 
@@ -182,6 +187,13 @@ def enqueue(shorts: list[dict], output_dir: Path, script_data: dict, long_video:
         except Exception as e:
             print(f"   ! no pude guardar el Short {n} en la cola: {e}")
             continue
+        asset_es = None   # version en espanol para TikTok (shorts_es.py)
+        path_es = output_dir / sh.get("filename_es", "-")
+        if sh.get("filename_es") and path_es.exists():
+            try:
+                asset_es = upload_asset(path_es, f"{item_id}_es.mp4")
+            except Exception as e:
+                print(f"   ! no pude guardar la version espanola del Short {n}: {e}")
         items.append({
             "id":              item_id,
             "created":         datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -195,7 +207,8 @@ def enqueue(shorts: list[dict], output_dir: Path, script_data: dict, long_video:
             "parent_url":      long_video["url"],
             "tags":            script_data.get("tags", [])[:15],
             "platforms":       {p: {"status": "pending", "attempts": 0} for p in PLATFORMS},
-        })
+        } | ({"asset_id_es": asset_es, "title_es": sh.get("title_es", ""),
+              "caption_es": sh.get("caption_es", "")} if asset_es else {}))
         added += 1
     save_queue(items)
     print(f"   . {added} Shorts encolados ({len(pending_items(items))} pendientes en total)")
