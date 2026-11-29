@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T19:15:42+00:00",
-  "pending": 5,
+  "updated": "2026-11-29T22:11:21+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -3932,8 +3932,8 @@
           "at": "2026-11-29T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 2,
+          "status": "failed",
+          "attempts": 3,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
