@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:10:52+00:00",
+  "updated": "2026-11-29T15:14:54+00:00",
   "n_videos": 61,
   "videos": [
     {
@@ -74,7 +74,15 @@
       "pinned_comment": "Are 7.21% mortgage rates keeping you from buying a home right now?",
       "playlist": "Housing & Mortgages",
       "quality": 6.8,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "comment_id": "Ugwjq8UAiT4SZc9TRUd4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "-LA3KPBK6hY"
+      ],
+      "tpl_done": [
+        "-LA3KPBK6hY"
+      ]
     },
     {
       "date": "2026-11-28",
@@ -145,8 +153,12 @@
         38687552,
         39083608
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "27% Nvidia Drop: The Volatility Trap Wall Street Built"
+      ],
+      "shorts_ids": [
+        "1q6Wga8qy_A"
+      ],
       "publish_at": "2026-11-28T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Have you ever held a leveraged single-stock fund through a volatile month, or do you stick strictly to standard index funds?",
@@ -154,10 +166,12 @@
       "quality": 7.6,
       "voice": "af_heart",
       "cta_done": [
-        "-bSk5YNBB4U"
+        "-bSk5YNBB4U",
+        "1q6Wga8qy_A"
       ],
       "tpl_done": [
-        "-bSk5YNBB4U"
+        "-bSk5YNBB4U",
+        "1q6Wga8qy_A"
       ],
       "comment_id": "UgxDpIMuox9sBf37LuJ4AaABAg",
       "shorts_commented": [],

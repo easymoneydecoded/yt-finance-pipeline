@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:10:52+00:00",
+  "updated": "2026-11-29T15:14:53+00:00",
   "pending": 6,
   "items": [
     {
@@ -3879,18 +3879,24 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "1q6Wga8qy_A",
+          "at": "2026-11-29T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b0c41693d46930ad6ccf1b4",
+          "at": "2026-11-29T15:14+00:00"
         }
-      }
+      },
+      "youtube_title": "27% Nvidia Drop: The Volatility Trap Wall Street Built"
     },
     {
       "id": "2026-11-28_s2",
