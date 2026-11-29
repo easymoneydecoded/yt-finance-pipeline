@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T22:11:21+00:00",
-  "pending": 4,
+  "updated": "2026-11-29T23:13:39+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -3972,18 +3972,25 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "6tYMvg3RlUE",
+          "at": "2026-11-29T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18060212432658724",
+          "at": "2026-11-29T23:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b0cb19ef0365c3cd2cedde0",
+          "at": "2026-11-29T23:13+00:00"
         }
-      }
+      },
+      "youtube_title": "How 23.81 VIX Exposes Single-Stock ETF Risks"
     },
     {
       "id": "2026-11-29_s1",

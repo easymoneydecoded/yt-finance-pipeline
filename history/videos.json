@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:15:43+00:00",
+  "updated": "2026-11-29T23:13:40+00:00",
   "n_videos": 61,
   "videos": [
     {
@@ -155,11 +155,13 @@
       ],
       "shorts_titles": [
         "27% Nvidia Drop: The Volatility Trap Wall Street Built",
-        "Why Nvidia Swung 5% Five Times This Month"
+        "Why Nvidia Swung 5% Five Times This Month",
+        "How 23.81 VIX Exposes Single-Stock ETF Risks"
       ],
       "shorts_ids": [
         "1q6Wga8qy_A",
-        "JeSadIUYoGQ"
+        "JeSadIUYoGQ",
+        "6tYMvg3RlUE"
       ],
       "publish_at": "2026-11-28T14:00+00:00",
       "shorts_publish_at": [],
@@ -170,11 +172,13 @@
       "cta_done": [
         "-bSk5YNBB4U",
         "1q6Wga8qy_A",
+        "6tYMvg3RlUE",
         "JeSadIUYoGQ"
       ],
       "tpl_done": [
         "-bSk5YNBB4U",
         "1q6Wga8qy_A",
+        "6tYMvg3RlUE",
         "JeSadIUYoGQ"
       ],
       "comment_id": "UgxDpIMuox9sBf37LuJ4AaABAg",
