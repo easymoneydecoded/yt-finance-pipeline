@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T15:14:53+00:00",
-  "pending": 6,
+  "updated": "2026-11-29T19:15:42+00:00",
+  "pending": 5,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -3853,6 +3853,53 @@
       "youtube_title": "Why Bitcoin at $61,583 proves investors are fleeing overvalued tech"
     },
     {
+      "id": "2026-11-28_s2",
+      "created": "2026-11-28T07:08:02+00:00",
+      "date": "2026-11-28",
+      "asset_id": 803616498,
+      "size": 13957629,
+      "title": "Why Nvidia Swung 5% Five Times This Month",
+      "text": "Nvidia shares swung five percent five times in November alone. Nasdaq market reports confirm the stock plunged about twenty-seven percent through November twenty-fifth. Many investors tried to capture these wild moves using leveraged single-stock funds. But holding these funds during high volatility guarantees portfolio drag. Daily rebalancing resets the fund exposure every single day, locking in losses whenever prices bounce sideways. That is why holding single-stock instruments through volatile months destroys long-term wealth. Check if your ETFs reset daily, because Nvidia shares swung five percent five times in November alone. Follow for a new market story every day.",
+      "parent_title": "27% Drop: How Single-Stock ETFs Destroy Retail Accounts",
+      "parent_video_id": "-bSk5YNBB4U",
+      "parent_url": "https://youtu.be/-bSk5YNBB4U",
+      "tags": [
+        "single stock etfs risk",
+        "nvidia stock volatility decay",
+        "leveraged etf trap",
+        "etf trading danger",
+        "volatility decay explained",
+        "daily rebalancing drag",
+        "nvidia stock analysis",
+        "leveraged stock etf",
+        "stock market traps",
+        "retail investing mistakes",
+        "nasdaq 100 risk",
+        "vix index volatility"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "done",
+          "attempts": 0,
+          "id": "JeSadIUYoGQ",
+          "at": "2026-11-29T19:14+00:00"
+        },
+        "instagram": {
+          "status": "done",
+          "attempts": 0,
+          "id": "17998941764842901",
+          "at": "2026-11-29T19:15+00:00"
+        },
+        "tiktok": {
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b0c79d91b0e72faeebd974f",
+          "at": "2026-11-29T19:15+00:00"
+        }
+      },
+      "youtube_title": "Why Nvidia Swung 5% Five Times This Month"
+    },
+    {
       "id": "2026-11-28_s1",
       "created": "2026-11-28T07:08:00+00:00",
       "date": "2026-11-28",
@@ -3886,7 +3933,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -3897,46 +3944,6 @@
         }
       },
       "youtube_title": "27% Nvidia Drop: The Volatility Trap Wall Street Built"
-    },
-    {
-      "id": "2026-11-28_s2",
-      "created": "2026-11-28T07:08:02+00:00",
-      "date": "2026-11-28",
-      "asset_id": 803616498,
-      "size": 13957629,
-      "title": "Why Nvidia Swung 5% Five Times This Month",
-      "text": "Nvidia shares swung five percent five times in November alone. Nasdaq market reports confirm the stock plunged about twenty-seven percent through November twenty-fifth. Many investors tried to capture these wild moves using leveraged single-stock funds. But holding these funds during high volatility guarantees portfolio drag. Daily rebalancing resets the fund exposure every single day, locking in losses whenever prices bounce sideways. That is why holding single-stock instruments through volatile months destroys long-term wealth. Check if your ETFs reset daily, because Nvidia shares swung five percent five times in November alone. Follow for a new market story every day.",
-      "parent_title": "27% Drop: How Single-Stock ETFs Destroy Retail Accounts",
-      "parent_video_id": "-bSk5YNBB4U",
-      "parent_url": "https://youtu.be/-bSk5YNBB4U",
-      "tags": [
-        "single stock etfs risk",
-        "nvidia stock volatility decay",
-        "leveraged etf trap",
-        "etf trading danger",
-        "volatility decay explained",
-        "daily rebalancing drag",
-        "nvidia stock analysis",
-        "leveraged stock etf",
-        "stock market traps",
-        "retail investing mistakes",
-        "nasdaq 100 risk",
-        "vix index volatility"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "instagram": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "tiktok": {
-          "status": "pending",
-          "attempts": 0
-        }
-      }
     },
     {
       "id": "2026-11-28_s3",

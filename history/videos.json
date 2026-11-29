@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:14:54+00:00",
+  "updated": "2026-11-29T19:15:43+00:00",
   "n_videos": 61,
   "videos": [
     {
@@ -154,10 +154,12 @@
         39083608
       ],
       "shorts_titles": [
-        "27% Nvidia Drop: The Volatility Trap Wall Street Built"
+        "27% Nvidia Drop: The Volatility Trap Wall Street Built",
+        "Why Nvidia Swung 5% Five Times This Month"
       ],
       "shorts_ids": [
-        "1q6Wga8qy_A"
+        "1q6Wga8qy_A",
+        "JeSadIUYoGQ"
       ],
       "publish_at": "2026-11-28T14:00+00:00",
       "shorts_publish_at": [],
@@ -167,11 +169,13 @@
       "voice": "af_heart",
       "cta_done": [
         "-bSk5YNBB4U",
-        "1q6Wga8qy_A"
+        "1q6Wga8qy_A",
+        "JeSadIUYoGQ"
       ],
       "tpl_done": [
         "-bSk5YNBB4U",
-        "1q6Wga8qy_A"
+        "1q6Wga8qy_A",
+        "JeSadIUYoGQ"
       ],
       "comment_id": "UgxDpIMuox9sBf37LuJ4AaABAg",
       "shorts_commented": [],
