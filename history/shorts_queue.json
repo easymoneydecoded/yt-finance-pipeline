@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:29:57+00:00",
+  "updated": "2026-11-30T15:14:50+00:00",
   "pending": 6,
   "items": [
     {
@@ -4017,18 +4017,24 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "Stk4s2_tBZs",
+          "at": "2026-11-30T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b0d92e767c571f3a405f550",
+          "at": "2026-11-30T15:14+00:00"
         }
-      }
+      },
+      "youtube_title": "The 7.21% Rate That Broke Household Math - Part 1"
     },
     {
       "id": "2026-11-29_s2",
