@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:29:57+00:00",
+  "updated": "2026-11-30T07:55:37+00:00",
   "n_videos": 62,
   "videos": [
     {
@@ -77,7 +77,13 @@
       "pinned_comment": "Are you adjusting your commodity exposure as Saudi Arabia cuts 34 percent of active project spending?",
       "playlist": "Inflation & The Economy",
       "quality": 8.4,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "xWjnWYKB0oQ"
+      ],
+      "tpl_done": [
+        "xWjnWYKB0oQ"
+      ]
     },
     {
       "date": "2026-11-29",
