@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T23:13:39+00:00",
-  "pending": 3,
+  "updated": "2026-11-30T07:29:57+00:00",
+  "pending": 6,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4105,6 +4105,135 @@
           "attempts": 0
         }
       }
+    },
+    {
+      "id": "2026-11-30_s1",
+      "created": "2026-11-30T07:29:51+00:00",
+      "date": "2026-11-30",
+      "asset_id": 811623277,
+      "size": 9344012,
+      "title": "Saudi Arabia Just Cancelled 34% Of Projects",
+      "text": "Saudi Arabia just slashed 34 percent of active project commitments, cutting quarterly outlays by 14.2 billion dollars. As crude oil heads for its first monthly drop since June, surplus supplies are forcing a massive budget recalibration. With petroleo trading at 84.44 dollars and Gulf exports recovering, capital efficiency has officially replaced delivery at any cost. Watch your commodity exposure closely as this fiscal shift rewrites global energy markets. Follow for a new market story every day.",
+      "parent_title": "Saudi Arabia Just Cancelled 34% Of Vision 2030 Projects. Your Energy Portfolio Is Exposed",
+      "parent_video_id": "xWjnWYKB0oQ",
+      "parent_url": "https://youtu.be/xWjnWYKB0oQ",
+      "tags": [
+        "saudi arabia vision 2030 spending shift",
+        "oil prices monthly drop surplus",
+        "middle east economic adjustment",
+        "commodity market outlook",
+        "crude oil price cl=f",
+        "gold price gc=f",
+        "saudi arabia budget 2026",
+        "oil surplus Gulf exports",
+        "vision 2030 recalibration",
+        "energy market analysis",
+        "global crude surplus",
+        "oil market news breakdown"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 811623365,
+      "title_es": "ADIÓS A LOS MEGA PROYECTOS",
+      "caption_es": "Arabia Saudí frena el gasto en plena caída del petróleo. Vigila tus materias primas."
+    },
+    {
+      "id": "2026-11-30_s2",
+      "created": "2026-11-30T07:29:54+00:00",
+      "date": "2026-11-30",
+      "asset_id": 811623445,
+      "size": 13629701,
+      "title": "Why Oil Is Heading For Its First Monthly Drop",
+      "text": "Oil is heading for its first monthly drop since June as Gulf exports recover by 8.4 percent and a clear surplus looms over global markets. According to recent market data, petroleo is holding at 84.44 dollars while safe haven gold sits at 3,682.30 dollars. When state producers pivot from expansion at any cost to strict capital discipline, the entire commodity outlook changes. Make sure your portfolio accounts for this surplus. Follow for a new market story every day.",
+      "parent_title": "Saudi Arabia Just Cancelled 34% Of Vision 2030 Projects. Your Energy Portfolio Is Exposed",
+      "parent_video_id": "xWjnWYKB0oQ",
+      "parent_url": "https://youtu.be/xWjnWYKB0oQ",
+      "tags": [
+        "saudi arabia vision 2030 spending shift",
+        "oil prices monthly drop surplus",
+        "middle east economic adjustment",
+        "commodity market outlook",
+        "crude oil price cl=f",
+        "gold price gc=f",
+        "saudi arabia budget 2026",
+        "oil surplus Gulf exports",
+        "vision 2030 recalibration",
+        "energy market analysis",
+        "global crude surplus",
+        "oil market news breakdown"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 811623534,
+      "title_es": "EL PETRÓLEO CAE TRAS MESES",
+      "caption_es": "El petróleo cae por primera vez desde junio y los mercados se reconfiguran. Sígueme para saber más."
+    },
+    {
+      "id": "2026-11-30_s3",
+      "created": "2026-11-30T07:29:57+00:00",
+      "date": "2026-11-30",
+      "asset_id": 811623630,
+      "size": 13036397,
+      "title": "Vision 2030 Budget Shift Changes Global Oil",
+      "text": "Vision 2030 budget recalibrations signal a major reality check for global energy markets as Saudi Arabia cuts 14.2 billion dollars in capital expenditures. With the S and P 500 at 7,297.49 and the VIX down 11.16 percent at 23.81, broader markets are absorbing the shock while crude surplus pressures build. Check your commodity holdings before the market fully prices in this new era. Follow for a new market story every day.",
+      "parent_title": "Saudi Arabia Just Cancelled 34% Of Vision 2030 Projects. Your Energy Portfolio Is Exposed",
+      "parent_video_id": "xWjnWYKB0oQ",
+      "parent_url": "https://youtu.be/xWjnWYKB0oQ",
+      "tags": [
+        "saudi arabia vision 2030 spending shift",
+        "oil prices monthly drop surplus",
+        "middle east economic adjustment",
+        "commodity market outlook",
+        "crude oil price cl=f",
+        "gold price gc=f",
+        "saudi arabia budget 2026",
+        "oil surplus Gulf exports",
+        "vision 2030 recalibration",
+        "energy market analysis",
+        "global crude surplus",
+        "oil market news breakdown"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 811623706,
+      "title_es": "GIRO TOTAL EN LA VISIÓN 2030",
+      "caption_es": "Arabia Saudí frena la Visión 2030 y sacude el mercado energético. Revisa tu cartera ya."
     }
   ]
 }
