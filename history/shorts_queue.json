@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T15:14:50+00:00",
-  "pending": 6,
+  "updated": "2026-11-30T19:16:40+00:00",
+  "pending": 5,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -3993,6 +3993,51 @@
       "youtube_title": "How 23.81 VIX Exposes Single-Stock ETF Risks"
     },
     {
+      "id": "2026-11-29_s2",
+      "created": "2026-11-29T07:10:51+00:00",
+      "date": "2026-11-29",
+      "asset_id": 807459622,
+      "size": 13018204,
+      "title": "How 4.94% Treasury Yields Lock Up Housing",
+      "text": "Ten year treasury yields at four point nine four percent control housing. Most buyers assume the central bank's federal funds rate of three point eight eight percent dictates thirty year mortgage costs. In reality, mortgage rates benchmark directly against government bond yields. With ten year yields rising to four point nine four percent, lenders are forced to set mortgage rates at seven point two one percent to cover risk. That is why consumer sentiment sits at a depressed forty eight despite stock markets reaching historic peaks. Until government bond yields drop significantly, home payments will remain out of reach. Ten year treasury yields at four point nine four percent control housing. Follow for a new market story every day.",
+      "parent_title": "The 7.21% Rate That Broke Household Math",
+      "parent_video_id": "-LA3KPBK6hY",
+      "parent_url": "https://youtu.be/-LA3KPBK6hY",
+      "tags": [
+        "mortgage rates 7.21 percent housing market",
+        "buying a house high interest math",
+        "housing affordability crisis 2026",
+        "freddie mortgage rate data",
+        "10 year treasury yield mortgage rates",
+        "fed funds rate 3.88 housing impact",
+        "why home buying is mathematically impossible",
+        "30 year mortgage rate comparison",
+        "consumer sentiment 48 real estate",
+        "housing market comparison 2026"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "done",
+          "attempts": 0,
+          "id": "F0uJsHA0WmA",
+          "at": "2026-11-30T19:14+00:00"
+        },
+        "instagram": {
+          "status": "done",
+          "attempts": 0,
+          "id": "18142498360735811",
+          "at": "2026-11-30T19:16+00:00"
+        },
+        "tiktok": {
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b0dcb943d09892bcae493c5",
+          "at": "2026-11-30T19:16+00:00"
+        }
+      },
+      "youtube_title": "How 4.94% Treasury Yields Lock Up Housing"
+    },
+    {
       "id": "2026-11-29_s1",
       "created": "2026-11-29T07:10:49+00:00",
       "date": "2026-11-29",
@@ -4024,7 +4069,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -4035,44 +4080,6 @@
         }
       },
       "youtube_title": "The 7.21% Rate That Broke Household Math - Part 1"
-    },
-    {
-      "id": "2026-11-29_s2",
-      "created": "2026-11-29T07:10:51+00:00",
-      "date": "2026-11-29",
-      "asset_id": 807459622,
-      "size": 13018204,
-      "title": "How 4.94% Treasury Yields Lock Up Housing",
-      "text": "Ten year treasury yields at four point nine four percent control housing. Most buyers assume the central bank's federal funds rate of three point eight eight percent dictates thirty year mortgage costs. In reality, mortgage rates benchmark directly against government bond yields. With ten year yields rising to four point nine four percent, lenders are forced to set mortgage rates at seven point two one percent to cover risk. That is why consumer sentiment sits at a depressed forty eight despite stock markets reaching historic peaks. Until government bond yields drop significantly, home payments will remain out of reach. Ten year treasury yields at four point nine four percent control housing. Follow for a new market story every day.",
-      "parent_title": "The 7.21% Rate That Broke Household Math",
-      "parent_video_id": "-LA3KPBK6hY",
-      "parent_url": "https://youtu.be/-LA3KPBK6hY",
-      "tags": [
-        "mortgage rates 7.21 percent housing market",
-        "buying a house high interest math",
-        "housing affordability crisis 2026",
-        "freddie mortgage rate data",
-        "10 year treasury yield mortgage rates",
-        "fed funds rate 3.88 housing impact",
-        "why home buying is mathematically impossible",
-        "30 year mortgage rate comparison",
-        "consumer sentiment 48 real estate",
-        "housing market comparison 2026"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "instagram": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "tiktok": {
-          "status": "pending",
-          "attempts": 0
-        }
-      }
     },
     {
       "id": "2026-11-29_s3",

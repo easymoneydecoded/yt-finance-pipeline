@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:14:51+00:00",
+  "updated": "2026-11-30T19:16:41+00:00",
   "n_videos": 62,
   "videos": [
     {
@@ -153,10 +153,12 @@
         5483095
       ],
       "shorts_titles": [
-        "The 7.21% Rate That Broke Household Math - Part 1"
+        "The 7.21% Rate That Broke Household Math - Part 1",
+        "How 4.94% Treasury Yields Lock Up Housing"
       ],
       "shorts_ids": [
-        "Stk4s2_tBZs"
+        "Stk4s2_tBZs",
+        "F0uJsHA0WmA"
       ],
       "publish_at": "2026-11-29T14:00+00:00",
       "shorts_publish_at": [],
@@ -168,10 +170,12 @@
       "shorts_commented": [],
       "cta_done": [
         "-LA3KPBK6hY",
+        "F0uJsHA0WmA",
         "Stk4s2_tBZs"
       ],
       "tpl_done": [
         "-LA3KPBK6hY",
+        "F0uJsHA0WmA",
         "Stk4s2_tBZs"
       ],
       "stats": {
