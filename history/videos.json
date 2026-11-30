@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:16:41+00:00",
+  "updated": "2026-11-30T23:12:48+00:00",
   "n_videos": 62,
   "videos": [
     {
@@ -154,11 +154,13 @@
       ],
       "shorts_titles": [
         "The 7.21% Rate That Broke Household Math - Part 1",
-        "How 4.94% Treasury Yields Lock Up Housing"
+        "How 4.94% Treasury Yields Lock Up Housing",
+        "Why Fed Cuts Will Not Save Home Buyers"
       ],
       "shorts_ids": [
         "Stk4s2_tBZs",
-        "F0uJsHA0WmA"
+        "F0uJsHA0WmA",
+        "YenJYYu5CK8"
       ],
       "publish_at": "2026-11-29T14:00+00:00",
       "shorts_publish_at": [],
@@ -171,12 +173,14 @@
       "cta_done": [
         "-LA3KPBK6hY",
         "F0uJsHA0WmA",
-        "Stk4s2_tBZs"
+        "Stk4s2_tBZs",
+        "YenJYYu5CK8"
       ],
       "tpl_done": [
         "-LA3KPBK6hY",
         "F0uJsHA0WmA",
-        "Stk4s2_tBZs"
+        "Stk4s2_tBZs",
+        "YenJYYu5CK8"
       ],
       "stats": {
         "views": 3,
