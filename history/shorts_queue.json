@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T23:12:47+00:00",
-  "pending": 3,
+  "updated": "2026-12-01T12:25:57+00:00",
+  "pending": 6,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4256,6 +4256,129 @@
       "asset_id_es": 811623706,
       "title_es": "GIRO TOTAL EN LA VISIÓN 2030",
       "caption_es": "Arabia Saudí frena la Visión 2030 y sacude el mercado energético. Revisa tu cartera ya."
+    },
+    {
+      "id": "2026-12-01_s1",
+      "created": "2026-12-01T12:25:50+00:00",
+      "date": "2026-12-01",
+      "asset_id": 817321396,
+      "size": 20876053,
+      "title": "Why chips officially replaced crude oil in global trade",
+      "text": "Semiconductors just officially surpassed oil and gas in global export value for the first time in history. Deutsche Bank analysis shows chip exports reached 1.61 trillion dollars in early 2026, beating oil and gas at 1.53 trillion. Daily oil flows through the Strait of Hormuz collapsed nearly 77 percent to 4.9 million barrels per day while data center compute demand exploded. In November, South Korea's chip shipments surged 264.9 percent to a record 62.98 billion dollars, pushing its annual exports past 1.05 trillion dollars. Silicon is the new petrodollar, which is why semiconductors just officially surpassed oil and gas. Follow for a new market story every day.",
+      "parent_title": "Silicon Has Officially Replaced Oil in Global Trade",
+      "parent_video_id": "92i60a6nz68",
+      "parent_url": "https://youtu.be/92i60a6nz68",
+      "tags": [
+        "semiconductor export surge",
+        "South Korea chip shipments",
+        "chips are the new oil",
+        "global tech supply chain",
+        "semiconductor market demand",
+        "petrodollar vs chip dollar",
+        "chip dollar era",
+        "South Korea economy",
+        "Nvidia stock crash",
+        "AI infrastructure spending"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 817321536,
+      "title_es": "LOS CHIPS YA VALEN MÁS QUE EL PETRÓLEO",
+      "caption_es": "Los semiconductores superan al petróleo por primera vez en la historia. El silicio es el nuevo petrodólar."
+    },
+    {
+      "id": "2026-12-01_s2",
+      "created": "2026-12-01T12:25:54+00:00",
+      "date": "2026-12-01",
+      "asset_id": 817321683,
+      "size": 20742563,
+      "title": "How South Korea just shipped $62B in microchips",
+      "text": "Uth Korea exported 62.98 billion dollars in microchips during November alone, representing over half of its entire national trade. Data from the Ministry of Trade shows total exports doubled year on year to 121.64 billion dollars. Shipments to China surged 154.3 percent while exports to the United States jumped 153.3 percent, fueled by massive high bandwidth memory demand for AI data centers. To lock in dominance, President Lee Jae Myung pledged to boost advanced technology investments to 21.3 trillion won by 2027. Global compute demand is completely insatiable, which is why South Korea exported 62.98 billion dollars in microchips. Follow for a new market story every day.",
+      "parent_title": "Silicon Has Officially Replaced Oil in Global Trade",
+      "parent_video_id": "92i60a6nz68",
+      "parent_url": "https://youtu.be/92i60a6nz68",
+      "tags": [
+        "semiconductor export surge",
+        "South Korea chip shipments",
+        "chips are the new oil",
+        "global tech supply chain",
+        "semiconductor market demand",
+        "petrodollar vs chip dollar",
+        "chip dollar era",
+        "South Korea economy",
+        "Nvidia stock crash",
+        "AI infrastructure spending"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 817321870,
+      "title_es": "LOS CHIPS DE COREA BATEN RÉCORDS",
+      "caption_es": "Corea del Sur arrasa con una exportación récord de microchips gracias al boom de la inteligencia artificial."
+    },
+    {
+      "id": "2026-12-01_s3",
+      "created": "2026-12-01T12:25:57+00:00",
+      "date": "2026-12-01",
+      "asset_id": 817321978,
+      "size": 17362304,
+      "title": "Why semiconductor stocks crashed 17% during record chip sales",
+      "text": "Semiconductor stocks just suffered their worst weekly loss in twenty five years despite record global sales. The PHLX Semiconductor Index plunged over 17 percent in a single week while Micron Technology sank 27 percent over seven straight days. Nvidia plummeted 46 percent over seven weeks before staging a brief 31 percent one day surge. Advanced Micro Devices tumbled 20 percent in just two days. Investors are questioning if data center capital spending can deliver fast returns while the 10-year Treasury yield sits at 4.92 percent. Forward expectations crashed, even while semiconductor stocks just suffered their worst weekly loss in twenty five years. Follow for a new market story every day.",
+      "parent_title": "Silicon Has Officially Replaced Oil in Global Trade",
+      "parent_video_id": "92i60a6nz68",
+      "parent_url": "https://youtu.be/92i60a6nz68",
+      "tags": [
+        "semiconductor export surge",
+        "South Korea chip shipments",
+        "chips are the new oil",
+        "global tech supply chain",
+        "semiconductor market demand",
+        "petrodollar vs chip dollar",
+        "chip dollar era",
+        "South Korea economy",
+        "Nvidia stock crash",
+        "AI infrastructure spending"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 817322081,
+      "title_es": "COLAPSO HISTÓRICO DE LOS CHIPS",
+      "caption_es": "Las acciones de chips sufren su peor semana en 25 años. ¿Qué está pasando en el mercado?"
     }
   ]
 }
