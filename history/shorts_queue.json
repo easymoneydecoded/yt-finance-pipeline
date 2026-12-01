@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T15:15:23+00:00",
-  "pending": 5,
+  "updated": "2026-12-01T19:12:07+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4205,21 +4205,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "-bBLj6cwsD4",
+          "at": "2026-12-01T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18115008887238787",
+          "at": "2026-12-01T19:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b0f1c0230c5bd6b679e7b51",
+          "at": "2026-12-01T19:12+00:00"
         }
       },
       "asset_id_es": 811623534,
       "title_es": "EL PETRÓLEO CAE TRAS MESES",
-      "caption_es": "El petróleo cae por primera vez desde junio y los mercados se reconfiguran. Sígueme para saber más."
+      "caption_es": "El petróleo cae por primera vez desde junio y los mercados se reconfiguran. Sígueme para saber más.",
+      "youtube_title": "Why Oil Is Heading For Its First Monthly Drop"
     },
     {
       "id": "2026-11-30_s3",
