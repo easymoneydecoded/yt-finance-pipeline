@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:25:57+00:00",
+  "updated": "2026-12-01T15:15:24+00:00",
   "n_videos": 63,
   "videos": [
     {
@@ -79,7 +79,15 @@
       "pinned_comment": "Do you think chip recycling will drive tech stocks higher, or will high bond yields cap tech gains?",
       "playlist": "Stock Market Explained",
       "quality": 8.1,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "comment_id": "UgwoU0VlOWUZMB9FWaB4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "92i60a6nz68"
+      ],
+      "tpl_done": [
+        "92i60a6nz68"
+      ]
     },
     {
       "date": "2026-11-30",
@@ -149,8 +157,12 @@
         10378511,
         28558918
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Saudi Arabia Just Cancelled 34% Of Projects"
+      ],
+      "shorts_ids": [
+        "AHD1FmX8pXs"
+      ],
       "publish_at": "2026-11-30T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you adjusting your commodity exposure as Saudi Arabia cuts 34 percent of active project spending?",
@@ -158,9 +170,11 @@
       "quality": 8.4,
       "voice": "af_heart",
       "cta_done": [
+        "AHD1FmX8pXs",
         "xWjnWYKB0oQ"
       ],
       "tpl_done": [
+        "AHD1FmX8pXs",
         "xWjnWYKB0oQ"
       ],
       "comment_id": "Ugypz_DptoQKv-LRzQV4AaABAg",
