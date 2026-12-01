@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T19:12:07+00:00",
-  "pending": 4,
+  "updated": "2026-12-01T23:14:55+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4255,21 +4255,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "IC7toiwhoUA",
+          "at": "2026-12-01T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18226162483356245",
+          "at": "2026-12-01T23:14+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b0f54ea0afc0c1443c6dc3e",
+          "at": "2026-12-01T23:14+00:00"
         }
       },
       "asset_id_es": 811623706,
       "title_es": "GIRO TOTAL EN LA VISIÓN 2030",
-      "caption_es": "Arabia Saudí frena la Visión 2030 y sacude el mercado energético. Revisa tu cartera ya."
+      "caption_es": "Arabia Saudí frena la Visión 2030 y sacude el mercado energético. Revisa tu cartera ya.",
+      "youtube_title": "Vision 2030 Budget Shift Changes Global Oil"
     },
     {
       "id": "2026-12-01_s1",
