@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T19:18:47+00:00",
+  "updated": "2026-12-02T23:18:21+00:00",
   "pending": 4,
   "items": [
     {
@@ -4359,7 +4359,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -4399,21 +4399,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "rEGFpab_ns0",
+          "at": "2026-12-02T23:14+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b10a739e233032c62a789e3",
+          "at": "2026-12-02T23:18+00:00"
         }
       },
       "asset_id_es": 817322081,
       "title_es": "COLAPSO HISTÓRICO DE LOS CHIPS",
-      "caption_es": "Las acciones de chips sufren su peor semana en 25 años. ¿Qué está pasando en el mercado?"
+      "caption_es": "Las acciones de chips sufren su peor semana en 25 años. ¿Qué está pasando en el mercado?",
+      "youtube_title": "Why semiconductor stocks crashed 17% during record chip sales"
     },
     {
       "id": "2026-12-02_s1",
