@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:04:07+00:00",
+  "updated": "2026-12-02T15:14:56+00:00",
   "n_videos": 64,
   "videos": [
     {
@@ -83,7 +83,9 @@
       ],
       "tpl_done": [
         "j9ZXmQnrVBc"
-      ]
+      ],
+      "comment_id": "UgyOjqMRccVnCNCLCOl4AaABAg",
+      "shorts_commented": []
     },
     {
       "date": "2026-12-01",
@@ -155,8 +157,12 @@
         6804706,
         8631878
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Silicon Has Officially Replaced Oil in Global Trade - Part 1"
+      ],
+      "shorts_ids": [
+        "g1gqLrcgfto"
+      ],
       "publish_at": "2026-12-01T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Do you think chip recycling will drive tech stocks higher, or will high bond yields cap tech gains?",
@@ -166,10 +172,12 @@
       "comment_id": "UgwoU0VlOWUZMB9FWaB4AaABAg",
       "shorts_commented": [],
       "cta_done": [
-        "92i60a6nz68"
+        "92i60a6nz68",
+        "g1gqLrcgfto"
       ],
       "tpl_done": [
-        "92i60a6nz68"
+        "92i60a6nz68",
+        "g1gqLrcgfto"
       ],
       "stats": {
         "views": 0,

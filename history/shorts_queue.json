@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:34:48+00:00",
+  "updated": "2026-12-02T15:14:54+00:00",
   "pending": 5,
   "items": [
     {
@@ -4303,21 +4303,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "g1gqLrcgfto",
+          "at": "2026-12-02T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1035ea76ca6285cc4ccfca",
+          "at": "2026-12-02T15:14+00:00"
         }
       },
       "asset_id_es": 817321536,
       "title_es": "LOS CHIPS YA VALEN MÁS QUE EL PETRÓLEO",
-      "caption_es": "Los semiconductores superan al petróleo por primera vez en la historia. El silicio es el nuevo petrodólar."
+      "caption_es": "Los semiconductores superan al petróleo por primera vez en la historia. El silicio es el nuevo petrodólar.",
+      "youtube_title": "Silicon Has Officially Replaced Oil in Global Trade - Part 1"
     },
     {
       "id": "2026-12-01_s2",
