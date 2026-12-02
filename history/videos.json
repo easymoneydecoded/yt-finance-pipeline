@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:14:56+00:00",
+  "updated": "2026-12-02T19:18:48+00:00",
   "n_videos": 64,
   "videos": [
     {
@@ -158,10 +158,12 @@
         8631878
       ],
       "shorts_titles": [
-        "Silicon Has Officially Replaced Oil in Global Trade - Part 1"
+        "Silicon Has Officially Replaced Oil in Global Trade - Part 1",
+        "How South Korea just shipped $62B in microchips"
       ],
       "shorts_ids": [
-        "g1gqLrcgfto"
+        "g1gqLrcgfto",
+        "HQ4dlvT9iCw"
       ],
       "publish_at": "2026-12-01T14:00+00:00",
       "shorts_publish_at": [],
@@ -173,10 +175,12 @@
       "shorts_commented": [],
       "cta_done": [
         "92i60a6nz68",
+        "HQ4dlvT9iCw",
         "g1gqLrcgfto"
       ],
       "tpl_done": [
         "92i60a6nz68",
+        "HQ4dlvT9iCw",
         "g1gqLrcgfto"
       ],
       "stats": {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T15:14:54+00:00",
-  "pending": 5,
+  "updated": "2026-12-02T19:18:47+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4309,9 +4309,11 @@
           "at": "2026-12-02T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "17927268558443827",
+          "at": "2026-12-02T19:15+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -4350,21 +4352,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "HQ4dlvT9iCw",
+          "at": "2026-12-02T19:15+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b106f134283f075f48f289a",
+          "at": "2026-12-02T19:18+00:00"
         }
       },
       "asset_id_es": 817321870,
       "title_es": "LOS CHIPS DE COREA BATEN RÉCORDS",
-      "caption_es": "Corea del Sur arrasa con una exportación récord de microchips gracias al boom de la inteligencia artificial."
+      "caption_es": "Corea del Sur arrasa con una exportación récord de microchips gracias al boom de la inteligencia artificial.",
+      "youtube_title": "How South Korea just shipped $62B in microchips"
     },
     {
       "id": "2026-12-01_s3",
