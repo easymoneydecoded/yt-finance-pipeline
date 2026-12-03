@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T23:18:21+00:00",
-  "pending": 4,
+  "updated": "2026-12-03T05:34:23+00:00",
+  "pending": 7,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4502,6 +4502,138 @@
       "asset_id_es": 820958822,
       "title_es": "EL ESTADO COMPRA ACCIONES DE NVIDIA",
       "caption_es": "La Casa Blanca planea comprar acciones de Nvidia mientras la economía tiembla."
+    },
+    {
+      "id": "2026-12-03_s1",
+      "created": "2026-12-03T05:34:12+00:00",
+      "date": "2026-12-03",
+      "asset_id": 825706430,
+      "size": 11138287,
+      "title": "Why Apple Is Beating Five Magnificent Seven Tech Giants",
+      "text": "Apple is beating five of the Magnificent Seven this year for one very specific, boring reason. While massive infrastructure spending compresses margins across the tech sector, Apple refuses to overspend on capital-intensive data centers. With the ten-year yield sitting at 5.08 percent, borrowing money to fund server farms is crushing competitor earnings. Apple keeps its cash flows resilient while others burn capital. Subscribe for more Wall Street breakdowns. Follow for a new market story every day.",
+      "parent_title": "How Apple Beats Five Magnificent Seven Giants Without AI Spending",
+      "parent_video_id": "ORtwRVJWG6w",
+      "parent_url": "https://youtu.be/ORtwRVJWG6w",
+      "tags": [
+        "Apple AI spending strategy",
+        "Magnificent Seven stock performance",
+        "tech sector margin compression",
+        "Apple vs S&P 500 outperformance",
+        "AAPL stock analysis",
+        "S&P 500 7401",
+        "Nasdaq 100 market data",
+        "AI data center capital expenditure",
+        "tech stock cash flow resilience",
+        "Wall Street market trends",
+        "big tech margin pressure",
+        "passive investing portfolio risk",
+        "stock market divergence 2026"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 825706673,
+      "title_es": "Venciendo a 5 gigantes",
+      "caption_es": "Por qué Apple está aplastando a sus rivales este año."
+    },
+    {
+      "id": "2026-12-03_s2",
+      "created": "2026-12-03T05:34:17+00:00",
+      "date": "2026-12-03",
+      "asset_id": 825706828,
+      "size": 8692011,
+      "title": "Every dollar spent on unproven data center capacity eats directly into",
+      "text": "Every dollar spent on unproven data center capacity eats directly into operating margins across the technology sector. As the S&P 500 trades at 7,401.26, investors are learning that bigger spending does not equal bigger earnings. Apple watched this gold rush and sat it out entirely. Check your tech stocks for heavy capital expenditure risks before the next earnings season. Subscribe for more unfiltered financial analysis. Follow for a new market story every day.",
+      "parent_title": "How Apple Beats Five Magnificent Seven Giants Without AI Spending",
+      "parent_video_id": "ORtwRVJWG6w",
+      "parent_url": "https://youtu.be/ORtwRVJWG6w",
+      "tags": [
+        "Apple AI spending strategy",
+        "Magnificent Seven stock performance",
+        "tech sector margin compression",
+        "Apple vs S&P 500 outperformance",
+        "AAPL stock analysis",
+        "S&P 500 7401",
+        "Nasdaq 100 market data",
+        "AI data center capital expenditure",
+        "tech stock cash flow resilience",
+        "Wall Street market trends",
+        "big tech margin pressure",
+        "passive investing portfolio risk",
+        "stock market divergence 2026"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 825706966,
+      "title_es": "LA TRAMPA DE LOS DATOS",
+      "caption_es": "Los centros de datos amenazan los márgenes tecnológicos. Revisa tus inversiones antes de resultados."
+    },
+    {
+      "id": "2026-12-03_s3",
+      "created": "2026-12-03T05:34:23+00:00",
+      "date": "2026-12-03",
+      "asset_id": 825707077,
+      "size": 9186516,
+      "title": "How Apple Avoids the Tech Sector Margin Compression",
+      "text": "Depreciation schedules on billions of dollars of server hardware are crushing net margins for major tech competitors. Apple avoided this trap by relying on existing consumer ecosystems rather than building hyperscale clusters. With consumer sentiment at 48 and mortgage rates at 7.21 percent, disciplined cash management is winning the market. Protect your portfolio by auditing your tech exposure today. Subscribe to stay ahead. Follow for a new market story every day.",
+      "parent_title": "How Apple Beats Five Magnificent Seven Giants Without AI Spending",
+      "parent_video_id": "ORtwRVJWG6w",
+      "parent_url": "https://youtu.be/ORtwRVJWG6w",
+      "tags": [
+        "Apple AI spending strategy",
+        "Magnificent Seven stock performance",
+        "tech sector margin compression",
+        "Apple vs S&P 500 outperformance",
+        "AAPL stock analysis",
+        "S&P 500 7401",
+        "Nasdaq 100 market data",
+        "AI data center capital expenditure",
+        "tech stock cash flow resilience",
+        "Wall Street market trends",
+        "big tech margin pressure",
+        "passive investing portfolio risk",
+        "stock market divergence 2026"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 825707163,
+      "title_es": "LA TRAMPA OCULTA DE LAS TECH",
+      "caption_es": "Protege tu cartera de la caída de márgenes tecnológicos. ¡Suscríbete para más claves diarias!"
     }
   ]
 }
