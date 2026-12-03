@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:19:23+00:00",
+  "updated": "2026-12-03T19:12:13+00:00",
   "n_videos": 65,
   "videos": [
     {
@@ -153,10 +153,12 @@
         3822778
       ],
       "shorts_titles": [
-        "1.09 EUR/USD: The White House Is Buying Nvidia—Why Your Tech Shares Are Now Trapped - Part 1"
+        "1.09 EUR/USD: The White House Is Buying Nvidia—Why Your Tech Shares Are Now Trapped - Part 1",
+        "3.89% Fed Rate: How Government Ownership Rewrites Tech"
       ],
       "shorts_ids": [
-        "qAAVwFNkrfA"
+        "qAAVwFNkrfA",
+        "HIeKwor8eI4"
       ],
       "publish_at": "2026-12-02T14:00+00:00",
       "shorts_publish_at": [],
@@ -165,10 +167,12 @@
       "quality": 8.0,
       "voice": "af_heart",
       "cta_done": [
+        "HIeKwor8eI4",
         "j9ZXmQnrVBc",
         "qAAVwFNkrfA"
       ],
       "tpl_done": [
+        "HIeKwor8eI4",
         "j9ZXmQnrVBc",
         "qAAVwFNkrfA"
       ],

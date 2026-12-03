@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T17:17:09+00:00",
-  "pending": 4,
+  "updated": "2026-12-03T19:12:12+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4494,21 +4494,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "HIeKwor8eI4",
+          "at": "2026-12-03T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18116233250581669",
+          "at": "2026-12-03T19:12+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b11bf097e2cd923a465bba4",
+          "at": "2026-12-03T19:12+00:00"
         }
       },
       "asset_id_es": 820958822,
       "title_es": "EL ESTADO COMPRA ACCIONES DE NVIDIA",
-      "caption_es": "La Casa Blanca planea comprar acciones de Nvidia mientras la economía tiembla."
+      "caption_es": "La Casa Blanca planea comprar acciones de Nvidia mientras la economía tiembla.",
+      "youtube_title": "3.89% Fed Rate: How Government Ownership Rewrites Tech"
     },
     {
       "id": "2026-12-03_s1",
