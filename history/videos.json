@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:34:23+00:00",
+  "updated": "2026-12-03T15:19:23+00:00",
   "n_videos": 65,
   "videos": [
     {
@@ -74,7 +74,15 @@
       "pinned_comment": "Are you trimming your exposure to data-center heavy tech stocks, or sticking with cash generators like Apple?",
       "playlist": "Stock Market Explained",
       "quality": 7.3,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "comment_id": "UgybpOy32uVYT_E1Q0V4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "ORtwRVJWG6w"
+      ],
+      "tpl_done": [
+        "ORtwRVJWG6w"
+      ]
     },
     {
       "date": "2026-12-02",
@@ -144,8 +152,12 @@
         16050459,
         3822778
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "1.09 EUR/USD: The White House Is Buying Nvidia—Why Your Tech Shares Are Now Trapped - Part 1"
+      ],
+      "shorts_ids": [
+        "qAAVwFNkrfA"
+      ],
       "publish_at": "2026-12-02T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Would you trust a government-backed stake in America's most critical chipmaker, or does this cross a line for your portfolio?",
@@ -153,10 +165,12 @@
       "quality": 8.0,
       "voice": "af_heart",
       "cta_done": [
-        "j9ZXmQnrVBc"
+        "j9ZXmQnrVBc",
+        "qAAVwFNkrfA"
       ],
       "tpl_done": [
-        "j9ZXmQnrVBc"
+        "j9ZXmQnrVBc",
+        "qAAVwFNkrfA"
       ],
       "comment_id": "UgyOjqMRccVnCNCLCOl4AaABAg",
       "shorts_commented": [],

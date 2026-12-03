@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T05:34:23+00:00",
-  "pending": 7,
+  "updated": "2026-12-03T15:19:21+00:00",
+  "pending": 5,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4358,8 +4358,8 @@
           "at": "2026-12-02T19:15+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 2,
+          "status": "failed",
+          "attempts": 3,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -4373,6 +4373,54 @@
       "title_es": "LOS CHIPS DE COREA BATEN RÉCORDS",
       "caption_es": "Corea del Sur arrasa con una exportación récord de microchips gracias al boom de la inteligencia artificial.",
       "youtube_title": "How South Korea just shipped $62B in microchips"
+    },
+    {
+      "id": "2026-12-02_s1",
+      "created": "2026-12-02T06:34:45+00:00",
+      "date": "2026-12-02",
+      "asset_id": 820958590,
+      "size": 6060617,
+      "title": "1.09 EUR/USD: White House Eyes Nvidia Stake",
+      "text": "Senior White House officials told Semafor that President Trump's interest in an Nvidia stake should be taken seriously. Washington is moving to take a direct equity stake in America's most critical chipmaker, setting an unprecedented precedent for tech investors and nationalized market interventions. Senior White House officials told Semafor that President Trump's interest in an Nvidia stake should be taken seriously. Follow for a new market story every day.",
+      "parent_title": "1.09 EUR/USD: The White House Is Buying Nvidia—Why Your Tech Shares Are Now Trapped",
+      "parent_video_id": "j9ZXmQnrVBc",
+      "parent_url": "https://youtu.be/j9ZXmQnrVBc",
+      "tags": [
+        "White House Nvidia stake",
+        "Nvidia government ownership",
+        "Trump Nvidia stock report",
+        "semiconductor policy",
+        "NVDA stock",
+        "Nasdaq 100",
+        "tech stocks 2026",
+        "government in tech",
+        "Nvidia news",
+        "market intervention"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "done",
+          "attempts": 0,
+          "id": "qAAVwFNkrfA",
+          "at": "2026-12-03T15:18+00:00"
+        },
+        "instagram": {
+          "status": "done",
+          "attempts": 0,
+          "id": "17935443258164664",
+          "at": "2026-12-03T15:19+00:00"
+        },
+        "tiktok": {
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1188758ef52073aa7be108",
+          "at": "2026-12-03T15:19+00:00"
+        }
+      },
+      "asset_id_es": 820958676,
+      "title_es": "EE. UU. quiere comprar Nvidia",
+      "caption_es": "La Casa Blanca planea comprar acciones de Nvidia y sacude a los mercados tecnológicos.",
+      "youtube_title": "1.09 EUR/USD: The White House Is Buying Nvidia—Why Your Tech Shares Are Now Trapped - Part 1"
     },
     {
       "id": "2026-12-01_s3",
@@ -4406,7 +4454,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -4420,47 +4468,6 @@
       "title_es": "COLAPSO HISTÓRICO DE LOS CHIPS",
       "caption_es": "Las acciones de chips sufren su peor semana en 25 años. ¿Qué está pasando en el mercado?",
       "youtube_title": "Why semiconductor stocks crashed 17% during record chip sales"
-    },
-    {
-      "id": "2026-12-02_s1",
-      "created": "2026-12-02T06:34:45+00:00",
-      "date": "2026-12-02",
-      "asset_id": 820958590,
-      "size": 6060617,
-      "title": "1.09 EUR/USD: White House Eyes Nvidia Stake",
-      "text": "Senior White House officials told Semafor that President Trump's interest in an Nvidia stake should be taken seriously. Washington is moving to take a direct equity stake in America's most critical chipmaker, setting an unprecedented precedent for tech investors and nationalized market interventions. Senior White House officials told Semafor that President Trump's interest in an Nvidia stake should be taken seriously. Follow for a new market story every day.",
-      "parent_title": "1.09 EUR/USD: The White House Is Buying Nvidia—Why Your Tech Shares Are Now Trapped",
-      "parent_video_id": "j9ZXmQnrVBc",
-      "parent_url": "https://youtu.be/j9ZXmQnrVBc",
-      "tags": [
-        "White House Nvidia stake",
-        "Nvidia government ownership",
-        "Trump Nvidia stock report",
-        "semiconductor policy",
-        "NVDA stock",
-        "Nasdaq 100",
-        "tech stocks 2026",
-        "government in tech",
-        "Nvidia news",
-        "market intervention"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "instagram": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "tiktok": {
-          "status": "pending",
-          "attempts": 0
-        }
-      },
-      "asset_id_es": 820958676,
-      "title_es": "EE. UU. quiere comprar Nvidia",
-      "caption_es": "La Casa Blanca planea comprar acciones de Nvidia y sacude a los mercados tecnológicos."
     },
     {
       "id": "2026-12-02_s2",
