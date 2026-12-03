@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:12:13+00:00",
+  "updated": "2026-12-03T23:12:09+00:00",
   "n_videos": 65,
   "videos": [
     {
@@ -67,8 +67,12 @@
         3822494,
         10764524
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "How Apple Beats Five Magnificent Seven Giants Without AI Spending - Part 1"
+      ],
+      "shorts_ids": [
+        "zkDfXg9JAlE"
+      ],
       "publish_at": "2026-12-03T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you trimming your exposure to data-center heavy tech stocks, or sticking with cash generators like Apple?",
@@ -78,10 +82,12 @@
       "comment_id": "UgybpOy32uVYT_E1Q0V4AaABAg",
       "shorts_commented": [],
       "cta_done": [
-        "ORtwRVJWG6w"
+        "ORtwRVJWG6w",
+        "zkDfXg9JAlE"
       ],
       "tpl_done": [
-        "ORtwRVJWG6w"
+        "ORtwRVJWG6w",
+        "zkDfXg9JAlE"
       ]
     },
     {
