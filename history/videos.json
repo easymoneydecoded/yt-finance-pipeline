@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:27:54+00:00",
+  "updated": "2026-12-04T09:54:46+00:00",
   "n_videos": 66,
   "videos": [
     {
@@ -78,7 +78,13 @@
       "pinned_comment": "Are you holding pure index funds right now, or have you started moving cash into Treasury yields?",
       "playlist": "Stock Market Explained",
       "quality": 8.0,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "XFkTOqTolcE"
+      ],
+      "tpl_done": [
+        "XFkTOqTolcE"
+      ]
     },
     {
       "date": "2026-12-03",
