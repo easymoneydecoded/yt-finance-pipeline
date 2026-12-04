@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T06:27:54+00:00",
-  "pending": 5,
+  "updated": "2026-12-04T15:12:02+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4596,21 +4596,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "J0w48C_Mcss",
+          "at": "2026-12-04T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18060258455604221",
+          "at": "2026-12-04T15:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b12d83e458c7a28ae4a6b80",
+          "at": "2026-12-04T15:12+00:00"
         }
       },
       "asset_id_es": 825706966,
       "title_es": "LA TRAMPA DE LOS DATOS",
-      "caption_es": "Los centros de datos amenazan los márgenes tecnológicos. Revisa tus inversiones antes de resultados."
+      "caption_es": "Los centros de datos amenazan los márgenes tecnológicos. Revisa tus inversiones antes de resultados.",
+      "youtube_title": "Every dollar spent on unproven data center capacity eats directly into"
     },
     {
       "id": "2026-12-03_s3",
