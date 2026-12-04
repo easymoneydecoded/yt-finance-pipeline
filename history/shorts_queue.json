@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T23:12:08+00:00",
-  "pending": 2,
+  "updated": "2026-12-04T06:27:54+00:00",
+  "pending": 5,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4655,6 +4655,129 @@
       "asset_id_es": 825707163,
       "title_es": "LA TRAMPA OCULTA DE LAS TECH",
       "caption_es": "Protege tu cartera de la caída de márgenes tecnológicos. ¡Suscríbete para más claves diarias!"
+    },
+    {
+      "id": "2026-12-04_s1",
+      "created": "2026-12-04T06:27:48+00:00",
+      "date": "2026-12-04",
+      "asset_id": 830816681,
+      "size": 9326474,
+      "title": "Why Oracle's 57% Drop Exposes an S&P 500 Trap",
+      "text": "Oracle fell 57 percent from its peak, yet the S&P 500 hit 7,405.98 today. How does an index hit record highs when top tech titans are collapsing? Market cap weighting masks massive losses under a few giant winners. When you buy passive index funds, your paycheck gets automatically invested in these declining mega-caps during quarter-end rebalancing. Check your 401k allocation today to make sure you are not taking on hidden concentration risk. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your S&P 500 Index Fund for This Crack",
+      "parent_video_id": "XFkTOqTolcE",
+      "parent_url": "https://youtu.be/XFkTOqTolcE",
+      "tags": [
+        "S&P 500 market breadth",
+        "Oracle stock crash 2026",
+        "passive index fund risk",
+        "Nvidia stock drop",
+        "401k index fund strategy",
+        "stock market divergence",
+        "S&P 500 7405",
+        "stock market news 2026",
+        "tech stock selloff",
+        "index fund bubble risk"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 830816742,
+      "title_es": "EL DESPLOME TECNOLÓGICO OCULTO",
+      "caption_es": "Descubre por qué tu fondo indexado podría estar comprando acciones en caída libre ahora mismo."
+    },
+    {
+      "id": "2026-12-04_s2",
+      "created": "2026-12-04T06:27:51+00:00",
+      "date": "2026-12-04",
+      "asset_id": 830816822,
+      "size": 10454103,
+      "title": "How 5.08% Treasury Yields Are Cracking Tech Stocks",
+      "text": "The 10-year Treasury yield is holding firm at 5.08 percent right now. That high risk-free rate is draining corporate liquidity across tech. Enterprise giants like Oracle and Nvidia are down sharply as corporate refinancing costs double. Meanwhile, consumer sentiment sits at a low 48 points according to Federal Reserve data. High interest rates are forcing institutional desks out of debt-heavy tech and into cash. Check your portfolio risk before rates stay higher for longer. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your S&P 500 Index Fund for This Crack",
+      "parent_video_id": "XFkTOqTolcE",
+      "parent_url": "https://youtu.be/XFkTOqTolcE",
+      "tags": [
+        "S&P 500 market breadth",
+        "Oracle stock crash 2026",
+        "passive index fund risk",
+        "Nvidia stock drop",
+        "401k index fund strategy",
+        "stock market divergence",
+        "S&P 500 7405",
+        "stock market news 2026",
+        "tech stock selloff",
+        "index fund bubble risk"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 830816888,
+      "title_es": "EL SHOCK DE LAS TASAS AL 5,08 %",
+      "caption_es": "Las tasas altas ahogan a las tecnológicas. Revisa tu portafolio antes de que sea tarde."
+    },
+    {
+      "id": "2026-12-04_s3",
+      "created": "2026-12-04T06:27:54+00:00",
+      "date": "2026-12-04",
+      "asset_id": 830816963,
+      "size": 13360443,
+      "title": "Why Crypto Liquidations Signal Stock Market Risk",
+      "text": "Bitcoin just plunged 12.65 percent to 51,421.58 while Ethereum sank 6.12 percent. Major crypto selloffs like this show institutional desks unwinding leverage across all risk assets. Even with the S&P 500 at 7,405.98, the VIX volatility index is ticking up to 18.46. Liquidity drains from high-beta assets first before hitting passive index funds. Check how much cash buffer you hold before market volatility spreads into broader equity markets. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your S&P 500 Index Fund for This Crack",
+      "parent_video_id": "XFkTOqTolcE",
+      "parent_url": "https://youtu.be/XFkTOqTolcE",
+      "tags": [
+        "S&P 500 market breadth",
+        "Oracle stock crash 2026",
+        "passive index fund risk",
+        "Nvidia stock drop",
+        "401k index fund strategy",
+        "stock market divergence",
+        "S&P 500 7405",
+        "stock market news 2026",
+        "tech stock selloff",
+        "index fund bubble risk"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 830817051,
+      "title_es": "EL CRIPTOINCidente DE LA SEMANA",
+      "caption_es": "El Bitcoin se desploma y los mercados tiemblan. ¿Tienes suficiente efectivo?"
     }
   ]
 }
