@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T15:12:02+00:00",
-  "pending": 4,
+  "updated": "2026-12-04T19:11:58+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4647,21 +4647,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "9vzjAKB-2wk",
+          "at": "2026-12-04T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18113889028923772",
+          "at": "2026-12-04T19:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b13107a5bee1b2e606c00de",
+          "at": "2026-12-04T19:11+00:00"
         }
       },
       "asset_id_es": 825707163,
       "title_es": "LA TRAMPA OCULTA DE LAS TECH",
-      "caption_es": "Protege tu cartera de la caída de márgenes tecnológicos. ¡Suscríbete para más claves diarias!"
+      "caption_es": "Protege tu cartera de la caída de márgenes tecnológicos. ¡Suscríbete para más claves diarias!",
+      "youtube_title": "How Apple Avoids the Tech Sector Margin Compression"
     },
     {
       "id": "2026-12-04_s1",

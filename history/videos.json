@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:12:04+00:00",
+  "updated": "2026-12-04T19:11:59+00:00",
   "n_videos": 66,
   "videos": [
     {
@@ -155,11 +155,13 @@
       ],
       "shorts_titles": [
         "How Apple Beats Five Magnificent Seven Giants Without AI Spending - Part 1",
-        "Every dollar spent on unproven data center capacity eats directly into"
+        "Every dollar spent on unproven data center capacity eats directly into",
+        "How Apple Avoids the Tech Sector Margin Compression"
       ],
       "shorts_ids": [
         "zkDfXg9JAlE",
-        "J0w48C_Mcss"
+        "J0w48C_Mcss",
+        "9vzjAKB-2wk"
       ],
       "publish_at": "2026-12-03T14:00+00:00",
       "shorts_publish_at": [],
@@ -170,11 +172,13 @@
       "comment_id": "UgybpOy32uVYT_E1Q0V4AaABAg",
       "shorts_commented": [],
       "cta_done": [
+        "9vzjAKB-2wk",
         "J0w48C_Mcss",
         "ORtwRVJWG6w",
         "zkDfXg9JAlE"
       ],
       "tpl_done": [
+        "9vzjAKB-2wk",
         "J0w48C_Mcss",
         "ORtwRVJWG6w",
         "zkDfXg9JAlE"
