@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T23:08:30+00:00",
-  "pending": 2,
+  "updated": "2026-12-04T23:12:09+00:00",
+  "pending": 1,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4743,21 +4743,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "3C-cs61w8xk",
+          "at": "2026-12-04T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18021263975975836",
+          "at": "2026-12-04T23:12+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1348c5f47422eaa0bec472",
+          "at": "2026-12-04T23:12+00:00"
         }
       },
       "asset_id_es": 830816888,
       "title_es": "EL SHOCK DE LAS TASAS AL 5,08 %",
-      "caption_es": "Las tasas altas ahogan a las tecnológicas. Revisa tu portafolio antes de que sea tarde."
+      "caption_es": "Las tasas altas ahogan a las tecnológicas. Revisa tu portafolio antes de que sea tarde.",
+      "youtube_title": "Before 2027, Check Your S&P 500 Index Fund for This Crack - Part 2"
     },
     {
       "id": "2026-12-04_s3",
