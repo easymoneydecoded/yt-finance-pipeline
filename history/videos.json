@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:11:59+00:00",
+  "updated": "2026-12-04T23:08:31+00:00",
   "n_videos": 66,
   "videos": [
     {
@@ -71,8 +71,12 @@
         8156454,
         8439252
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why Oracle's 57% Drop Exposes an S&P 500 Trap"
+      ],
+      "shorts_ids": [
+        "dC0-8z7-WNc"
+      ],
       "publish_at": "2026-12-04T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you holding pure index funds right now, or have you started moving cash into Treasury yields?",
@@ -80,10 +84,12 @@
       "quality": 8.0,
       "voice": "af_heart",
       "cta_done": [
-        "XFkTOqTolcE"
+        "XFkTOqTolcE",
+        "dC0-8z7-WNc"
       ],
       "tpl_done": [
-        "XFkTOqTolcE"
+        "XFkTOqTolcE",
+        "dC0-8z7-WNc"
       ],
       "comment_id": "UgwqeQaSoSZXxuO_ONt4AaABAg",
       "shorts_commented": []

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T19:11:58+00:00",
-  "pending": 3,
+  "updated": "2026-12-04T23:08:30+00:00",
+  "pending": 2,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4695,21 +4695,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "dC0-8z7-WNc",
+          "at": "2026-12-04T23:07+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "17889876819503406",
+          "at": "2026-12-04T23:08+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1347e9ca99e5153baf3a1b",
+          "at": "2026-12-04T23:08+00:00"
         }
       },
       "asset_id_es": 830816742,
       "title_es": "EL DESPLOME TECNOLÓGICO OCULTO",
-      "caption_es": "Descubre por qué tu fondo indexado podría estar comprando acciones en caída libre ahora mismo."
+      "caption_es": "Descubre por qué tu fondo indexado podría estar comprando acciones en caída libre ahora mismo.",
+      "youtube_title": "Why Oracle's 57% Drop Exposes an S&P 500 Trap"
     },
     {
       "id": "2026-12-04_s2",
