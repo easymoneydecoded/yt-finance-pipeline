@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:14:52+00:00",
+  "updated": "2026-12-05T19:15:37+00:00",
   "n_videos": 67,
   "videos": [
     {
@@ -72,8 +72,12 @@
         40607899,
         5849602
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Nasdaq 23/5 Trading Will Drain Your Retirement Account"
+      ],
+      "shorts_ids": [
+        "bP4AoNL5CGI"
+      ],
       "publish_at": "2026-12-05T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Will you disable overnight execution on your brokerage account, or do you plan to trade stocks 23 hours a day?",
@@ -81,9 +85,11 @@
       "quality": 8.0,
       "voice": "af_heart",
       "cta_done": [
+        "bP4AoNL5CGI",
         "nJDlPFNy2CE"
       ],
       "tpl_done": [
+        "bP4AoNL5CGI",
         "nJDlPFNy2CE"
       ],
       "comment_id": "UgxyBj5fXYU2bjTGWZp4AaABAg",
