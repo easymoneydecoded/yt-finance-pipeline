@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T23:12:09+00:00",
-  "pending": 1,
+  "updated": "2026-12-05T07:11:12+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4806,6 +4806,129 @@
       "asset_id_es": 830817051,
       "title_es": "EL CRIPTOINCidente DE LA SEMANA",
       "caption_es": "El Bitcoin se desploma y los mercados tiemblan. ¿Tienes suficiente efectivo?"
+    },
+    {
+      "id": "2026-12-05_s1",
+      "created": "2026-12-05T07:11:04+00:00",
+      "date": "2026-12-05",
+      "asset_id": 835662528,
+      "size": 11295156,
+      "title": "Nasdaq 23/5 Trading Will Drain Your Retirement Account",
+      "text": "Your stock portfolio is now vulnerable while you sleep. Starting Sunday, December 6, at 9:00 p.m. Eastern Time, Nasdaq moves to 23 hours a day, five days a week trading. MarketWatch reports NYSE Arca is doing the same. But overnight markets lack institutional liquidity, causing massive bid-ask spreads. Today, the Nasdaq 100 dropped 2.59 percent to 26,895.39 while the VIX jumped 17.39 percent to 21.67. When thin overnight trading hits volatile markets, algorithms trigger predatory slippage against retail orders. Make sure your brokerage account has overnight execution disabled, because your stock portfolio is now vulnerable while you sleep. Follow for a new market story every day.",
+      "parent_title": "Nasdaq 23/5 Trading Opens Sunday: Your Portfolio Risk",
+      "parent_video_id": "nJDlPFNy2CE",
+      "parent_url": "https://youtu.be/nJDlPFNy2CE",
+      "tags": [
+        "23/5 stock trading",
+        "Nasdaq overnight trading risk",
+        "after hours market danger",
+        "extended hours trading portfolio",
+        "Nasdaq 23 hour schedule",
+        "NYSE Arca overnight trading",
+        "stock market stop loss trap",
+        "algorithmic trading risk",
+        "overnight stock liquidity",
+        "retail investor portfolio protection"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 835662598,
+      "title_es": "LA TRAMPA DEL HORARIO EXTENDIDO",
+      "caption_es": "Cuidado con el mercado nocturno: tu cartera podría estar en riesgo mientras duermes."
+    },
+    {
+      "id": "2026-12-05_s2",
+      "created": "2026-12-05T07:11:08+00:00",
+      "date": "2026-12-05",
+      "asset_id": 835662701,
+      "size": 16394796,
+      "title": "Why Stop-Loss Orders Fail in Nasdaq 23/5 Trading",
+      "text": "Overnight stop-loss orders will liquidate your stocks at the absolute bottom. When Nasdaq expands to 23 hours a day starting Sunday, December 6, at 9:00 p.m. Eastern Time, liquidity dries up. With the S&P 500 down 1.47 percent to 7,297.07, overnight price drops will trigger automated market stops into empty order books. High-frequency algorithms instantly buy your dumped shares at a steep discount right before regular market hours reopen. Fed data shows 30-year mortgage rates at 7.21 percent, making retail wealth preservation crucial. Turn off extended-hours trading today, or overnight stop-loss orders will liquidate your stocks at the absolute bottom. Follow for a new market story every day.",
+      "parent_title": "Nasdaq 23/5 Trading Opens Sunday: Your Portfolio Risk",
+      "parent_video_id": "nJDlPFNy2CE",
+      "parent_url": "https://youtu.be/nJDlPFNy2CE",
+      "tags": [
+        "23/5 stock trading",
+        "Nasdaq overnight trading risk",
+        "after hours market danger",
+        "extended hours trading portfolio",
+        "Nasdaq 23 hour schedule",
+        "NYSE Arca overnight trading",
+        "stock market stop loss trap",
+        "algorithmic trading risk",
+        "overnight stock liquidity",
+        "retail investor portfolio protection"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 835662820,
+      "title_es": "PELIGRO CON TUS STOP-LOSS",
+      "caption_es": "Desactiva esto o perderás todo tu dinero por la noche. ¡Sígueme!"
+    },
+    {
+      "id": "2026-12-05_s3",
+      "created": "2026-12-05T07:11:12+00:00",
+      "date": "2026-12-05",
+      "asset_id": 835662935,
+      "size": 15705373,
+      "title": "How Bitcoin 14% Drop Warns Us About Nasdaq 23/5 Trading",
+      "text": "Continuous stock trading brings crypto volatility directly to your retirement account. Today, Bitcoin plunged 14.78 percent to 44,963.25 and Ethereum dropped 12.59 percent to 1,408.14 in 24-hour trading. Starting Sunday, December 6, at 9:00 p.m. Eastern Time, Nasdaq expands trading to 23 hours a day. MarketWatch notes that off-hours stock sessions face thin order books and price gaps. When global headlines break overnight, institutional algorithms trade in milliseconds while retail investors sleep. To protect your money from extreme drawdowns, remember that continuous stock trading brings crypto volatility directly to your retirement account. Follow for a new market story every day.",
+      "parent_title": "Nasdaq 23/5 Trading Opens Sunday: Your Portfolio Risk",
+      "parent_video_id": "nJDlPFNy2CE",
+      "parent_url": "https://youtu.be/nJDlPFNy2CE",
+      "tags": [
+        "23/5 stock trading",
+        "Nasdaq overnight trading risk",
+        "after hours market danger",
+        "extended hours trading portfolio",
+        "Nasdaq 23 hour schedule",
+        "NYSE Arca overnight trading",
+        "stock market stop loss trap",
+        "algorithmic trading risk",
+        "overnight stock liquidity",
+        "retail investor portfolio protection"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 835663040,
+      "title_es": "¡ADVERTENCIA BURSÁTIL 24/7!",
+      "caption_es": "El mercado 24/7 y las criptos amenazan tus ahorros. Descubre cómo proteger tu dinero."
     }
   ]
 }
