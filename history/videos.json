@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:27:02+00:00",
+  "updated": "2026-12-05T15:14:52+00:00",
   "n_videos": 67,
   "videos": [
     {
@@ -85,7 +85,9 @@
       ],
       "tpl_done": [
         "nJDlPFNy2CE"
-      ]
+      ],
+      "comment_id": "UgxyBj5fXYU2bjTGWZp4AaABAg",
+      "shorts_commented": []
     },
     {
       "date": "2026-12-04",
@@ -158,11 +160,13 @@
       ],
       "shorts_titles": [
         "Why Oracle's 57% Drop Exposes an S&P 500 Trap",
-        "Before 2027, Check Your S&P 500 Index Fund for This Crack - Part 2"
+        "Before 2027, Check Your S&P 500 Index Fund for This Crack - Part 2",
+        "Why Crypto Liquidations Signal Stock Market Risk"
       ],
       "shorts_ids": [
         "dC0-8z7-WNc",
-        "3C-cs61w8xk"
+        "3C-cs61w8xk",
+        "gGP5cZ_Evsc"
       ],
       "publish_at": "2026-12-04T14:00+00:00",
       "shorts_publish_at": [],
@@ -173,12 +177,14 @@
       "cta_done": [
         "3C-cs61w8xk",
         "XFkTOqTolcE",
-        "dC0-8z7-WNc"
+        "dC0-8z7-WNc",
+        "gGP5cZ_Evsc"
       ],
       "tpl_done": [
         "3C-cs61w8xk",
         "XFkTOqTolcE",
-        "dC0-8z7-WNc"
+        "dC0-8z7-WNc",
+        "gGP5cZ_Evsc"
       ],
       "comment_id": "UgwqeQaSoSZXxuO_ONt4AaABAg",
       "shorts_commented": [],

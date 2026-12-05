@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:11:12+00:00",
+  "updated": "2026-12-05T15:14:51+00:00",
   "pending": 4,
   "items": [
     {
@@ -4791,21 +4791,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "gGP5cZ_Evsc",
+          "at": "2026-12-05T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b142a6645f78cb237f0a5f5",
+          "at": "2026-12-05T15:14+00:00"
         }
       },
       "asset_id_es": 830817051,
       "title_es": "EL CRIPTOINCidente DE LA SEMANA",
-      "caption_es": "El Bitcoin se desploma y los mercados tiemblan. ¿Tienes suficiente efectivo?"
+      "caption_es": "El Bitcoin se desploma y los mercados tiemblan. ¿Tienes suficiente efectivo?",
+      "youtube_title": "Why Crypto Liquidations Signal Stock Market Risk"
     },
     {
       "id": "2026-12-05_s1",
