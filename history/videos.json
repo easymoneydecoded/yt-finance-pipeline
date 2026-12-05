@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:15:37+00:00",
+  "updated": "2026-12-05T23:14:49+00:00",
   "n_videos": 67,
   "videos": [
     {
@@ -73,10 +73,12 @@
         5849602
       ],
       "shorts_titles": [
-        "Nasdaq 23/5 Trading Will Drain Your Retirement Account"
+        "Nasdaq 23/5 Trading Will Drain Your Retirement Account",
+        "Why Stop-Loss Orders Fail in Nasdaq 23/5 Trading"
       ],
       "shorts_ids": [
-        "bP4AoNL5CGI"
+        "bP4AoNL5CGI",
+        "T-Gp84L4Nt4"
       ],
       "publish_at": "2026-12-05T14:00+00:00",
       "shorts_publish_at": [],
@@ -85,10 +87,12 @@
       "quality": 8.0,
       "voice": "af_heart",
       "cta_done": [
+        "T-Gp84L4Nt4",
         "bP4AoNL5CGI",
         "nJDlPFNy2CE"
       ],
       "tpl_done": [
+        "T-Gp84L4Nt4",
         "bP4AoNL5CGI",
         "nJDlPFNy2CE"
       ],

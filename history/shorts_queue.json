@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:19:39+00:00",
+  "updated": "2026-12-05T23:14:49+00:00",
   "pending": 2,
   "items": [
     {
@@ -4889,21 +4889,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "T-Gp84L4Nt4",
+          "at": "2026-12-05T23:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b149ae4f6018f909698d423",
+          "at": "2026-12-05T23:14+00:00"
         }
       },
       "asset_id_es": 835662820,
       "title_es": "PELIGRO CON TUS STOP-LOSS",
-      "caption_es": "Desactiva esto o perderás todo tu dinero por la noche. ¡Sígueme!"
+      "caption_es": "Desactiva esto o perderás todo tu dinero por la noche. ¡Sígueme!",
+      "youtube_title": "Why Stop-Loss Orders Fail in Nasdaq 23/5 Trading"
     },
     {
       "id": "2026-12-05_s3",
