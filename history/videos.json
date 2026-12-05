@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:11:12+00:00",
+  "updated": "2026-12-05T07:27:02+00:00",
   "n_videos": 67,
   "videos": [
     {
@@ -79,7 +79,13 @@
       "pinned_comment": "Will you disable overnight execution on your brokerage account, or do you plan to trade stocks 23 hours a day?",
       "playlist": "Stock Market Explained",
       "quality": 8.0,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "nJDlPFNy2CE"
+      ],
+      "tpl_done": [
+        "nJDlPFNy2CE"
+      ]
     },
     {
       "date": "2026-12-04",
