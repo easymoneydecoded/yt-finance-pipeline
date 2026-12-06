@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:14:53+00:00",
+  "updated": "2026-12-06T19:18:27+00:00",
   "n_videos": 68,
   "videos": [
     {
@@ -70,8 +70,12 @@
         8069056,
         8170599
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why Carl Icahn's bonds just hit a 35.6% yield"
+      ],
+      "shorts_ids": [
+        "rKel3YsVu1Q"
+      ],
       "publish_at": "2026-12-06T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you holding high-yield corporate bonds or dividend stocks facing debt refinancing in 2027?",
@@ -81,10 +85,12 @@
       "comment_id": "UgxsU1OXc39D5ZgpMFd4AaABAg",
       "shorts_commented": [],
       "cta_done": [
-        "9DwzTTXgLwI"
+        "9DwzTTXgLwI",
+        "rKel3YsVu1Q"
       ],
       "tpl_done": [
-        "9DwzTTXgLwI"
+        "9DwzTTXgLwI",
+        "rKel3YsVu1Q"
       ]
     },
     {
