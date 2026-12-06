@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T19:18:26+00:00",
-  "pending": 4,
+  "updated": "2026-12-06T22:26:11+00:00",
+  "pending": 2,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -4944,9 +4944,11 @@
           "at": "2026-12-06T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18083538965401314",
+          "at": "2026-12-06T22:22+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -4991,9 +4993,11 @@
           "at": "2026-12-06T19:14+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18081675287567435",
+          "at": "2026-12-06T22:26+00:00"
         },
         "tiktok": {
           "status": "done",
