@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:18:27+00:00",
+  "updated": "2026-12-06T23:12:04+00:00",
   "n_videos": 68,
   "videos": [
     {
@@ -71,10 +71,12 @@
         8170599
       ],
       "shorts_titles": [
-        "Why Carl Icahn's bonds just hit a 35.6% yield"
+        "Why Carl Icahn's bonds just hit a 35.6% yield",
+        "Carl Icahn faces a massive $1.4B debt deadline"
       ],
       "shorts_ids": [
-        "rKel3YsVu1Q"
+        "rKel3YsVu1Q",
+        "Ja1Vid64Gf8"
       ],
       "publish_at": "2026-12-06T14:00+00:00",
       "shorts_publish_at": [],
@@ -86,10 +88,12 @@
       "shorts_commented": [],
       "cta_done": [
         "9DwzTTXgLwI",
+        "Ja1Vid64Gf8",
         "rKel3YsVu1Q"
       ],
       "tpl_done": [
         "9DwzTTXgLwI",
+        "Ja1Vid64Gf8",
         "rKel3YsVu1Q"
       ]
     },

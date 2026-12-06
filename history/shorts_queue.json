@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T22:26:11+00:00",
-  "pending": 2,
+  "updated": "2026-12-06T23:12:03+00:00",
+  "pending": 1,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5036,21 +5036,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "Ja1Vid64Gf8",
+          "at": "2026-12-06T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18103790525436470",
+          "at": "2026-12-06T23:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b15ebbf04968c621d4557bf",
+          "at": "2026-12-06T23:12+00:00"
         }
       },
       "asset_id_es": 839943435,
       "title_es": "CARL ICAHN EN PROBLEMAS",
-      "caption_es": "El gigante de la inversión se ahoga en deudas. ¿Qué significa esto para tu cartera?"
+      "caption_es": "El gigante de la inversión se ahoga en deudas. ¿Qué significa esto para tu cartera?",
+      "youtube_title": "Carl Icahn faces a massive $1.4B debt deadline"
     },
     {
       "id": "2026-12-06_s3",
