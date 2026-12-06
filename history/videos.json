@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:26:52+00:00",
+  "updated": "2026-12-06T15:14:53+00:00",
   "n_videos": 68,
   "videos": [
     {
@@ -77,7 +77,15 @@
       "pinned_comment": "Are you holding high-yield corporate bonds or dividend stocks facing debt refinancing in 2027?",
       "playlist": "Stock Market Explained",
       "quality": 8.0,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "comment_id": "UgxsU1OXc39D5ZgpMFd4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "9DwzTTXgLwI"
+      ],
+      "tpl_done": [
+        "9DwzTTXgLwI"
+      ]
     },
     {
       "date": "2026-12-05",
@@ -151,11 +159,13 @@
       ],
       "shorts_titles": [
         "Nasdaq 23/5 Trading Will Drain Your Retirement Account",
-        "Why Stop-Loss Orders Fail in Nasdaq 23/5 Trading"
+        "Why Stop-Loss Orders Fail in Nasdaq 23/5 Trading",
+        "How Bitcoin 14% Drop Warns Us About Nasdaq 23/5 Trading"
       ],
       "shorts_ids": [
         "bP4AoNL5CGI",
-        "T-Gp84L4Nt4"
+        "T-Gp84L4Nt4",
+        "neb0T28lWAA"
       ],
       "publish_at": "2026-12-05T14:00+00:00",
       "shorts_publish_at": [],
@@ -166,12 +176,14 @@
       "cta_done": [
         "T-Gp84L4Nt4",
         "bP4AoNL5CGI",
-        "nJDlPFNy2CE"
+        "nJDlPFNy2CE",
+        "neb0T28lWAA"
       ],
       "tpl_done": [
         "T-Gp84L4Nt4",
         "bP4AoNL5CGI",
-        "nJDlPFNy2CE"
+        "nJDlPFNy2CE",
+        "neb0T28lWAA"
       ],
       "comment_id": "UgxyBj5fXYU2bjTGWZp4AaABAg",
       "shorts_commented": [],

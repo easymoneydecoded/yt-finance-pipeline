@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:26:52+00:00",
+  "updated": "2026-12-06T15:14:51+00:00",
   "pending": 4,
   "items": [
     {
@@ -4938,21 +4938,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "neb0T28lWAA",
+          "at": "2026-12-06T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b157be7dde7bd1a7d06334c",
+          "at": "2026-12-06T15:14+00:00"
         }
       },
       "asset_id_es": 835663040,
       "title_es": "¡ADVERTENCIA BURSÁTIL 24/7!",
-      "caption_es": "El mercado 24/7 y las criptos amenazan tus ahorros. Descubre cómo proteger tu dinero."
+      "caption_es": "El mercado 24/7 y las criptos amenazan tus ahorros. Descubre cómo proteger tu dinero.",
+      "youtube_title": "How Bitcoin 14% Drop Warns Us About Nasdaq 23/5 Trading"
     },
     {
       "id": "2026-12-06_s1",
