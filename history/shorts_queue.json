@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T15:14:53+00:00",
-  "pending": 4,
+  "updated": "2026-12-07T19:16:53+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5090,9 +5090,11 @@
           "at": "2026-12-07T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "17971298787031678",
+          "at": "2026-12-07T19:13+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -5131,21 +5133,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "knH_FnNlsMM",
+          "at": "2026-12-07T19:13+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b170621ab3044d528d8bab3",
+          "at": "2026-12-07T19:16+00:00"
         }
       },
       "asset_id_es": 844433116,
       "title_es": "EL PELIGRO DEL 18 %",
-      "caption_es": "Cuidado con los bonos basura, un alto rendimiento oculta un riesgo mortal de quiebra."
+      "caption_es": "Cuidado con los bonos basura, un alto rendimiento oculta un riesgo mortal de quiebra.",
+      "youtube_title": "The Anatomy of CCC Yields"
     },
     {
       "id": "2026-12-07_s2",
