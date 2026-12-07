@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T19:16:53+00:00",
-  "pending": 3,
+  "updated": "2026-12-07T23:13:51+00:00",
+  "pending": 1,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5139,9 +5139,11 @@
           "at": "2026-12-07T19:13+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18129227483292408",
+          "at": "2026-12-07T23:12+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -5180,21 +5182,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "RcV1Rj4YvmM",
+          "at": "2026-12-07T23:12+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18655059799024122",
+          "at": "2026-12-07T23:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b173daa4b24438e613fa83a",
+          "at": "2026-12-07T23:13+00:00"
         }
       },
       "asset_id_es": 844433383,
       "title_es": "El peligro oculto en tus fondos de inversión",
-      "caption_es": "Descubre el riesgo oculto que acecha en tus fondos de inversión y cómo puede destruir tu dinero."
+      "caption_es": "Descubre el riesgo oculto que acecha en tus fondos de inversión y cómo puede destruir tu dinero.",
+      "youtube_title": "Where Your Mutual Funds Hide Risk"
     },
     {
       "id": "2026-12-07_s3",

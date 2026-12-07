@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:16:54+00:00",
+  "updated": "2026-12-07T23:13:52+00:00",
   "n_videos": 69,
   "videos": [
     {
@@ -66,10 +66,12 @@
         8425702
       ],
       "shorts_titles": [
-        "The Anatomy of CCC Yields"
+        "The Anatomy of CCC Yields",
+        "Where Your Mutual Funds Hide Risk"
       ],
       "shorts_ids": [
-        "knH_FnNlsMM"
+        "knH_FnNlsMM",
+        "RcV1Rj4YvmM"
       ],
       "publish_at": "2026-12-07T14:00+00:00",
       "shorts_publish_at": [],
@@ -78,10 +80,12 @@
       "quality": 8.4,
       "voice": "af_heart",
       "cta_done": [
+        "RcV1Rj4YvmM",
         "knH_FnNlsMM",
         "w0uMvKRcxaU"
       ],
       "tpl_done": [
+        "RcV1Rj4YvmM",
         "knH_FnNlsMM",
         "w0uMvKRcxaU"
       ],
