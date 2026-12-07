@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:37:33+00:00",
+  "updated": "2026-12-07T07:48:48+00:00",
   "n_videos": 69,
   "videos": [
     {
@@ -72,7 +72,13 @@
       "pinned_comment": "Do you own mutual funds with high-yield bond exposure, or are you staying safe in Treasuries?",
       "playlist": "Retirement & Your 401k",
       "quality": 8.4,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "w0uMvKRcxaU"
+      ],
+      "tpl_done": [
+        "w0uMvKRcxaU"
+      ]
     },
     {
       "date": "2026-12-06",
