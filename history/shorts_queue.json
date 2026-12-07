@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:37:33+00:00",
+  "updated": "2026-12-07T15:14:53+00:00",
   "pending": 4,
   "items": [
     {
@@ -5084,21 +5084,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "Gum8yEik7Ac",
+          "at": "2026-12-07T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b16cd69ad8bad9a9533ff9b",
+          "at": "2026-12-07T15:14+00:00"
         }
       },
       "asset_id_es": 839943525,
       "title_es": "LAS ACCIONES SE DESPLOMAN UN 20%",
-      "caption_es": "Icahn Enterprises se desploma y los acreedores se organizan. ¡Entérate de todo aquí!"
+      "caption_es": "Icahn Enterprises se desploma y los acreedores se organizan. ¡Entérate de todo aquí!",
+      "youtube_title": "How Icahn stock lost nearly 20% in one day"
     },
     {
       "id": "2026-12-07_s1",

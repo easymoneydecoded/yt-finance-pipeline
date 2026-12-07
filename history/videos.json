@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:48:48+00:00",
+  "updated": "2026-12-07T15:14:54+00:00",
   "n_videos": 69,
   "videos": [
     {
@@ -78,7 +78,9 @@
       ],
       "tpl_done": [
         "w0uMvKRcxaU"
-      ]
+      ],
+      "comment_id": "UgwsjPwoMeujsLt8gOh4AaABAg",
+      "shorts_commented": []
     },
     {
       "date": "2026-12-06",
@@ -150,11 +152,13 @@
       ],
       "shorts_titles": [
         "Why Carl Icahn's bonds just hit a 35.6% yield",
-        "Carl Icahn faces a massive $1.4B debt deadline"
+        "Carl Icahn faces a massive $1.4B debt deadline",
+        "How Icahn stock lost nearly 20% in one day"
       ],
       "shorts_ids": [
         "rKel3YsVu1Q",
-        "Ja1Vid64Gf8"
+        "Ja1Vid64Gf8",
+        "Gum8yEik7Ac"
       ],
       "publish_at": "2026-12-06T14:00+00:00",
       "shorts_publish_at": [],
@@ -166,11 +170,13 @@
       "shorts_commented": [],
       "cta_done": [
         "9DwzTTXgLwI",
+        "Gum8yEik7Ac",
         "Ja1Vid64Gf8",
         "rKel3YsVu1Q"
       ],
       "tpl_done": [
         "9DwzTTXgLwI",
+        "Gum8yEik7Ac",
         "Ja1Vid64Gf8",
         "rKel3YsVu1Q"
       ],
