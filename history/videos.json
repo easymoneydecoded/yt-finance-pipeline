@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:08:55+00:00",
+  "updated": "2026-12-08T15:15:19+00:00",
   "n_videos": 70,
   "videos": [
     {
@@ -78,7 +78,15 @@
       "pinned_comment": "Does the 6,000 job drop make you expect higher interest rates, or do you think the Fed will pause?",
       "playlist": "Jobs, Paychecks & Taxes",
       "quality": 8.1,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "comment_id": "UgzjhK0vQs430zcE3NN4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "CJDssGDLOyM"
+      ],
+      "tpl_done": [
+        "CJDssGDLOyM"
+      ]
     },
     {
       "date": "2026-12-07",
@@ -145,11 +153,13 @@
       ],
       "shorts_titles": [
         "The Anatomy of CCC Yields",
-        "Where Your Mutual Funds Hide Risk"
+        "Where Your Mutual Funds Hide Risk",
+        "The Macro Squeeze"
       ],
       "shorts_ids": [
         "knH_FnNlsMM",
-        "RcV1Rj4YvmM"
+        "RcV1Rj4YvmM",
+        "49JDXO2EhwY"
       ],
       "publish_at": "2026-12-07T14:00+00:00",
       "shorts_publish_at": [],
@@ -158,11 +168,13 @@
       "quality": 8.4,
       "voice": "af_heart",
       "cta_done": [
+        "49JDXO2EhwY",
         "RcV1Rj4YvmM",
         "knH_FnNlsMM",
         "w0uMvKRcxaU"
       ],
       "tpl_done": [
+        "49JDXO2EhwY",
         "RcV1Rj4YvmM",
         "knH_FnNlsMM",
         "w0uMvKRcxaU"

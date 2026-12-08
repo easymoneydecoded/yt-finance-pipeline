@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:08:55+00:00",
+  "updated": "2026-12-08T15:15:18+00:00",
   "pending": 4,
   "items": [
     {
@@ -5230,21 +5230,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "49JDXO2EhwY",
+          "at": "2026-12-08T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b181f01cea4744f09e59888",
+          "at": "2026-12-08T15:15+00:00"
         }
       },
       "asset_id_es": 844433645,
       "title_es": "EL ENTORNO MACROECONÓMICO ASFIXIA AL MERCADO",
-      "caption_es": "El entorno macroeconómico presiona a las empresas zombi y sacude los mercados globales."
+      "caption_es": "El entorno macroeconómico presiona a las empresas zombi y sacude los mercados globales.",
+      "youtube_title": "The Macro Squeeze"
     },
     {
       "id": "2026-12-08_s1",
