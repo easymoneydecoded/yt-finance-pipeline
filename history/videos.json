@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:15:19+00:00",
+  "updated": "2026-12-08T19:18:46+00:00",
   "n_videos": 70,
   "videos": [
     {
@@ -71,8 +71,12 @@
         33402994,
         34170260
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why a 6,000 job drop will raise your interest rates"
+      ],
+      "shorts_ids": [
+        "OZkflMEhIvo"
+      ],
       "publish_at": "2026-12-08T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Does the 6,000 job drop make you expect higher interest rates, or do you think the Fed will pause?",
@@ -82,10 +86,12 @@
       "comment_id": "UgzjhK0vQs430zcE3NN4AaABAg",
       "shorts_commented": [],
       "cta_done": [
-        "CJDssGDLOyM"
+        "CJDssGDLOyM",
+        "OZkflMEhIvo"
       ],
       "tpl_done": [
-        "CJDssGDLOyM"
+        "CJDssGDLOyM",
+        "OZkflMEhIvo"
       ]
     },
     {
