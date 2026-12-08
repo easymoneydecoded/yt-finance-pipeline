@@ -35,17 +35,25 @@ TEMP_DIR   = Path("data/tmp_shorts_es")
 EDGE_VOICE = "es-ES-AlvaroNeural"
 KOKORO_ES  = "em_alex"
 CTA_ES     = "SÍGUEME PARA NOTICIAS\\NDE BOLSA CADA DÍA"
+MAX_SECS   = 40.0   # objetivo ~30 s (prueba del 2026-12-08)
 
-PROMPT = """Translate this YouTube Short about the stock market into natural, punchy SPANISH (neutral Spanish
-that sounds good in Spain and Latin America). It will be read aloud by a voice, so:
-- keep every number, price, percentage and ticker EXACTLY the same, but write them as a Spanish speaker would
-  say them ("$61,583" -> "61.583 dólares", "7%" -> "un 7 %", "Q3" -> "el tercer trimestre");
-- company names stay as they are (Nvidia, Tesla, AMD...); "insider" -> "directivo" when it means a company
-  executive;
-- the first sentence must hook in the first 2 seconds, like the original;
-- similar length to the original (it must fit in under 60 seconds).
-Also write the on-screen headline in Spanish: MAX 6 WORDS, punchy (e.g. "LA FED NO SALVA TU HIPOTECA") and write a TikTok caption in Spanish (max 120 characters,
-no hashtags).
+# 2026-12-08: en TikTok el 73 % se iba antes del segundo 3 y ningun video pasaba del primer lote (~650 vistas), en
+# ingles y en espanol. Prueba: version de ~30 s (no ~52) que arranca con el golpe, no con contexto.
+PROMPT = """Rewrite this YouTube Short about the stock market as a SHORT, punchy TikTok script in SPANISH (neutral
+Spanish that sounds good in Spain and Latin America). It will be read aloud by a voice. Rules:
+- LENGTH: 60 to 75 words in total (about 30 seconds). Keep only the strongest idea; drop background and history.
+- FIRST SENTENCE: max 8 words, and it must contain the most shocking number or what the viewer loses or wins
+  (e.g. "Bitcoin acaba de perder un 7 % en horas." or "Tu hipoteca va a subir otra vez."). Never start with
+  context, a greeting, "Hoy", "Atención" or a question.
+- Then 2-4 short sentences: why it happened and what it means for the viewer's money, with 1-2 concrete numbers.
+- Last sentence: a short open question or warning that makes people want to comment (no "follow me": the video
+  already shows that on screen).
+- Keep every number, price, percentage and ticker EXACTLY as in the original, written as a Spanish speaker would
+  say them ("$61,583" -> "61.583 dólares", "7%" -> "un 7 %", "Q3" -> "el tercer trimestre"); company names stay as
+  they are; "insider" -> "directivo" when it means a company executive.
+- Perfect Spanish spelling WITH all accents and opening marks (dólares, cayó, exposición, ¿...?, ¡...!).
+Also write the on-screen headline in Spanish: MAX 5 WORDS, it must include the key number if there is one
+(e.g. "BITCOIN -7 % EN HORAS") and a TikTok caption in Spanish (max 120 characters, no hashtags).
 
 Return ONLY JSON: {{"text": "...", "hook": "...", "caption": "..."}}
 
@@ -53,11 +61,27 @@ HEADLINE: {hook}
 TEXT: {text}"""
 
 
+def _primera(texto: str) -> int:
+    """Palabras de la primera frase (el gancho de los 2 primeros segundos)."""
+    import re
+    return len(re.split(r"(?<=[.!?])\s", texto.strip(), maxsplit=1)[0].split())
+
+
 def traducir(job: dict) -> dict:
-    out = llm.generate_json(PROMPT.format(hook=job["hook"], text=job["text"]), temperature=0.4)
-    if not out.get("text") or not out.get("hook"):
-        raise ValueError(f"traduccion incompleta: {str(out)[:200]}")
-    return out
+    """Hasta 3 intentos para que la primera frase sea corta (<= 10 palabras) y el total de ~30 s; si no, la mejor."""
+    mejor = None
+    for _ in range(3):
+        out = llm.generate_json(PROMPT.format(hook=job["hook"], text=job["text"]), temperature=0.6)
+        if not out.get("text") or not out.get("hook"):
+            continue
+        nota = max(0, _primera(out["text"]) - 10) + max(0, len(out["text"].split()) - 80) // 5
+        if mejor is None or nota < mejor[0]:
+            mejor = (nota, out)
+        if nota == 0:
+            break
+    if mejor is None:
+        raise ValueError("traduccion incompleta")
+    return mejor[1]
 
 
 def voz(texto: str, out: Path) -> Path:
@@ -105,9 +129,9 @@ def main() -> None:
             voice = voz(es["text"], TEMP_DIR / f"voice{tag}.wav")
             words = tl.transcribe_words(voice, es["text"], language="es")
             total = tl.ffprobe_duration(voice)
-            if total > 59.5:   # TikTok acepta mas, pero el Short tiene que seguir siendo corto
+            if total > MAX_SECS:   # version corta: si Gemini se alarga, se corta en el ultimo punto antes del limite
                 cut = next((w["end"] + 0.25 for w in reversed(words)
-                            if w["word"].endswith((".", "!", "?")) and 20 <= w["end"] <= 59), 59.0)
+                            if w["word"].endswith((".", "!", "?")) and 15 <= w["end"] <= MAX_SECS - 0.5), MAX_SECS - 0.5)
                 corto = TEMP_DIR / f"voice{tag}_cut.wav"
                 tl.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(voice), "-t", f"{cut:.2f}",
                         "-af", f"afade=t=out:st={max(0, cut - 0.3):.2f}:d=0.3", str(corto)])
