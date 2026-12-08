@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:18:46+00:00",
+  "updated": "2026-12-08T23:18:38+00:00",
   "n_videos": 70,
   "videos": [
     {
@@ -72,10 +72,12 @@
         34170260
       ],
       "shorts_titles": [
-        "Why a 6,000 job drop will raise your interest rates"
+        "Why a 6,000 job drop will raise your interest rates",
+        "How 178,000 missing workers tricked the Federal Reserve"
       ],
       "shorts_ids": [
-        "OZkflMEhIvo"
+        "OZkflMEhIvo",
+        "8mOPXl_E958"
       ],
       "publish_at": "2026-12-08T14:00+00:00",
       "shorts_publish_at": [],
@@ -86,10 +88,12 @@
       "comment_id": "UgzjhK0vQs430zcE3NN4AaABAg",
       "shorts_commented": [],
       "cta_done": [
+        "8mOPXl_E958",
         "CJDssGDLOyM",
         "OZkflMEhIvo"
       ],
       "tpl_done": [
+        "8mOPXl_E958",
         "CJDssGDLOyM",
         "OZkflMEhIvo"
       ]

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T19:18:45+00:00",
-  "pending": 3,
+  "updated": "2026-12-08T23:18:37+00:00",
+  "pending": 2,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5286,8 +5286,8 @@
           "at": "2026-12-08T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 2,
+          "status": "failed",
+          "attempts": 3,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -5329,21 +5329,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "8mOPXl_E958",
+          "at": "2026-12-08T23:15+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1890486ca498f2d1756386",
+          "at": "2026-12-08T23:18+00:00"
         }
       },
       "asset_id_es": 849229497,
       "title_es": "178.000 TRABAJADORES DESAPARECIDOS",
-      "caption_es": "Así fue como 178.000 trabajadores desaparecidos lograron engañar por completo a la Reserva Federal."
+      "caption_es": "Así fue como 178.000 trabajadores desaparecidos lograron engañar por completo a la Reserva Federal.",
+      "youtube_title": "How 178,000 missing workers tricked the Federal Reserve"
     },
     {
       "id": "2026-12-08_s3",
