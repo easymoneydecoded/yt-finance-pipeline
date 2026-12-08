@@ -54,8 +54,7 @@ print(f"posts: {len(posts)}  tiktok: {len(tt)}")
 if tt:
     ej = tt[0]
     print("CLAVES:", sorted(ej.keys()))
-    print("EJEMPLO:", json.dumps({k: v for k, v in ej.items() if k not in ("content", "caption", "mediaItems")},
-                                 ensure_ascii=False)[:2500])
+    pass
 
 filas = []
 for p in tt:
@@ -65,6 +64,10 @@ for p in tt:
     fecha = str(p.get("publishedAt") or p.get("createdAt") or p.get("scheduledFor") or "")[:10]
     views = num(a, "views", "videoViews", "plays", "impressions") or 0
     watch = num(a, "averageWatchTime", "avgWatchTime", "average_time_watched", "averageTimeWatched")
+    if watch is None and num(a, "igReelsAvgWatchTime") is not None:   # Zernio lo da en milisegundos
+        watch = round(num(a, "igReelsAvgWatchTime") / 1000, 1)
+    curva = a.get("retentionCurve") or {}
+    r3 = curva.get("3")
     comp = num(a, "completionRate", "fullVideoWatchedRate", "full_video_watched_rate")
     likes = num(a, "likes") or 0
     foll = num(a, "newFollowers", "followers", "follows")
@@ -76,11 +79,11 @@ for p in tt:
         if isinstance(c, dict):
             top.append(f"{c.get('country') or c.get('code')}:{c.get('percentage') or c.get('value')}")
     filas.append({"fecha": fecha, "lang": lang, "views": views, "watch": watch, "comp": comp, "likes": likes,
-                  "foll": foll, "top": " ".join(map(str, top)), "cap": cap[:50].replace("\n", " ")})
+                  "foll": foll, "r3": r3, "dur": num(a, "videoDurationSeconds"), "top": " ".join(map(str, top)), "cap": cap[:50].replace("\n", " ")})
 
 filas.sort(key=lambda f: f["fecha"])
 for f in filas:
-    print(f"{f['fecha']} {f['lang']} views={f['views']:>6} watch={f['watch']} comp={f['comp']} likes={f['likes']} "
+    print(f"{f['fecha']} {f['lang']} views={f['views']:>6} watch={f['watch']} r3s={f['r3']} dur={f['dur']} comp={f['comp']} likes={f['likes']} "
           f"foll={f['foll']} | {f['top']} | {f['cap']}")
 
 for lang in ("en", "es"):
@@ -89,6 +92,9 @@ for lang in ("en", "es"):
         continue
     v = [f["views"] for f in g]
     w = [f["watch"] for f in g if f["watch"] is not None]
+    r3 = [f["r3"] for f in g if isinstance(f["r3"], (int, float))]
+    if r3:
+        print(f"   {lang}: siguen a los 3 s de media: {st.mean(r3):.0%}")
     paises = Counter()
     for f in g:
         for t in f["top"].split():
