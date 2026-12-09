@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T19:12:02+00:00",
-  "pending": 2,
+  "updated": "2026-12-09T23:12:05+00:00",
+  "pending": 1,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5478,21 +5478,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "lnbZdZNuacY",
+          "at": "2026-12-09T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18138931637508840",
+          "at": "2026-12-09T23:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b19e041c36531b863092189",
+          "at": "2026-12-09T23:12+00:00"
         }
       },
       "asset_id_es": 854374378,
       "title_es": "CHINA GASTÓ 5 VECES MÁS",
-      "caption_es": "La guerra de los subsidios industriales entre Estados Unidos y China define el futuro del mercado global."
+      "caption_es": "La guerra de los subsidios industriales entre Estados Unidos y China define el futuro del mercado global.",
+      "youtube_title": "Why U.S. Tech Industrial Policy Is Failing CSIS Data"
     },
     {
       "id": "2026-12-09_s3",

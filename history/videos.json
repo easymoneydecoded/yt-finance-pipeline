@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:12:02+00:00",
+  "updated": "2026-12-09T23:12:06+00:00",
   "n_videos": 71,
   "videos": [
     {
@@ -70,10 +70,12 @@
         9947573
       ],
       "shorts_titles": [
-        "CSIS Data Shows China Spent $5T Outspending U.S. Tech - Part 1"
+        "CSIS Data Shows China Spent $5T Outspending U.S. Tech - Part 1",
+        "Why U.S. Tech Industrial Policy Is Failing CSIS Data"
       ],
       "shorts_ids": [
-        "mfteI5LfOIA"
+        "mfteI5LfOIA",
+        "lnbZdZNuacY"
       ],
       "publish_at": "2026-12-09T14:00+00:00",
       "shorts_publish_at": [],
@@ -85,10 +87,12 @@
       "shorts_commented": [],
       "cta_done": [
         "3KAFsgaH0Xw",
+        "lnbZdZNuacY",
         "mfteI5LfOIA"
       ],
       "tpl_done": [
         "3KAFsgaH0Xw",
+        "lnbZdZNuacY",
         "mfteI5LfOIA"
       ]
     },
