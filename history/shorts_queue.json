@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T08:03:12+00:00",
-  "pending": 4,
+  "updated": "2026-12-09T15:13:49+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5380,21 +5380,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "PFW2Vvresy0",
+          "at": "2026-12-09T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18674645134035113",
+          "at": "2026-12-09T15:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b19702736f0de0f8150d6a6",
+          "at": "2026-12-09T15:13+00:00"
         }
       },
       "asset_id_es": 849229791,
       "title_es": "TU FONDO DE JUBILACIÓN EN PELIGRO",
-      "caption_es": "Por qué cayó tu fondo de jubilación y qué significa para tu dinero. Síguenos para enterarte."
+      "caption_es": "Por qué cayó tu fondo de jubilación y qué significa para tu dinero. Síguenos para enterarte.",
+      "youtube_title": "Why your 401k fell after the latest jobs report"
     },
     {
       "id": "2026-12-09_s1",

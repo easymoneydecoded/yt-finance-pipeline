@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:03:12+00:00",
+  "updated": "2026-12-09T15:13:50+00:00",
   "n_videos": 71,
   "videos": [
     {
@@ -76,7 +76,15 @@
       "pinned_comment": "Are your tech holdings prepared for this five-to-one industrial spending gap between Washington and Beijing?",
       "playlist": "Stock Market Explained",
       "quality": 6.0,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "comment_id": "Ugy1HJcHV2wVJUG50rt4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "3KAFsgaH0Xw"
+      ],
+      "tpl_done": [
+        "3KAFsgaH0Xw"
+      ]
     },
     {
       "date": "2026-12-08",
@@ -149,11 +157,13 @@
       ],
       "shorts_titles": [
         "Why a 6,000 job drop will raise your interest rates",
-        "How 178,000 missing workers tricked the Federal Reserve"
+        "How 178,000 missing workers tricked the Federal Reserve",
+        "Why your 401k fell after the latest jobs report"
       ],
       "shorts_ids": [
         "OZkflMEhIvo",
-        "8mOPXl_E958"
+        "8mOPXl_E958",
+        "PFW2Vvresy0"
       ],
       "publish_at": "2026-12-08T14:00+00:00",
       "shorts_publish_at": [],
@@ -166,12 +176,14 @@
       "cta_done": [
         "8mOPXl_E958",
         "CJDssGDLOyM",
-        "OZkflMEhIvo"
+        "OZkflMEhIvo",
+        "PFW2Vvresy0"
       ],
       "tpl_done": [
         "8mOPXl_E958",
         "CJDssGDLOyM",
-        "OZkflMEhIvo"
+        "OZkflMEhIvo",
+        "PFW2Vvresy0"
       ],
       "stats": {
         "views": 0,
