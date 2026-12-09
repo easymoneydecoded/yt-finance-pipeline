@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T01:28:48+00:00",
-  "pending": 1,
+  "updated": "2026-12-09T08:03:12+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5395,6 +5395,132 @@
       "asset_id_es": 849229791,
       "title_es": "TU FONDO DE JUBILACIÓN EN PELIGRO",
       "caption_es": "Por qué cayó tu fondo de jubilación y qué significa para tu dinero. Síguenos para enterarte."
+    },
+    {
+      "id": "2026-12-09_s1",
+      "created": "2026-12-09T08:03:05+00:00",
+      "date": "2026-12-09",
+      "asset_id": 854373879,
+      "size": 15083131,
+      "title": "China Just Spent $5 Trillion Outspending U.S. Tech",
+      "text": "China spent more than $5 trillion on industrial policy from 2019 to 2024, according to a report published Tuesday by the Center for Strategic and International Studies. That is over five times the amount spent by the United States. While the market focuses on Jensen Huang, Beijing is rewiring the global tech supply chain. China spent more than $5 trillion on industrial policy from 2019 to 2024. Follow for a new market story every day.",
+      "parent_title": "CSIS Data Shows China Spent $5T Outspending U.S. Tech",
+      "parent_video_id": "3KAFsgaH0Xw",
+      "parent_url": "https://youtu.be/3KAFsgaH0Xw",
+      "tags": [
+        "china industrial policy",
+        "us china tech race",
+        "semiconductor manufacturing data",
+        "global tech supply chain",
+        "CSIS report",
+        "industrial policy spending",
+        "Nasdaq 100",
+        "tech manufacturing",
+        "US China tech rivalry",
+        "semiconductor sales China",
+        "industrial policy arms race"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 854374006,
+      "title_es": "CHINA GASTÓ 5 BILLONES",
+      "caption_es": "China invirtió 5 billones de dólares en su industria tecnológica, cinco veces más que Estados Unidos."
+    },
+    {
+      "id": "2026-12-09_s2",
+      "created": "2026-12-09T08:03:08+00:00",
+      "date": "2026-12-09",
+      "asset_id": 854374209,
+      "size": 11630955,
+      "title": "Why U.S. Tech Industrial Policy Is Failing CSIS Data",
+      "text": "The United States spent just nine hundred eighty-nine billion six million dollars on industrial policy from 2019 to 2024. According to CSIS, China outspent America by over five times during the exact same period. Lucy Hornby notes that the United States has a completely incoherent industrial policy compared to Beijing's state-backed system. The United States spent just nine hundred eighty-nine billion six million dollars. Follow for a new market story every day.",
+      "parent_title": "CSIS Data Shows China Spent $5T Outspending U.S. Tech",
+      "parent_video_id": "3KAFsgaH0Xw",
+      "parent_url": "https://youtu.be/3KAFsgaH0Xw",
+      "tags": [
+        "china industrial policy",
+        "us china tech race",
+        "semiconductor manufacturing data",
+        "global tech supply chain",
+        "CSIS report",
+        "industrial policy spending",
+        "Nasdaq 100",
+        "tech manufacturing",
+        "US China tech rivalry",
+        "semiconductor sales China",
+        "industrial policy arms race"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 854374378,
+      "title_es": "CHINA GASTÓ 5 VECES MÁS",
+      "caption_es": "La guerra de los subsidios industriales entre Estados Unidos y China define el futuro del mercado global."
+    },
+    {
+      "id": "2026-12-09_s3",
+      "created": "2026-12-09T08:03:12+00:00",
+      "date": "2026-12-09",
+      "asset_id": 854374476,
+      "size": 18446437,
+      "title": "How China outspent the US five to one on industrial tech",
+      "text": "China just outspent the United States five-to-one on industrial tech, and your portfolio is missing it. From 2019 to 2024, China spent over five trillion dollars on industrial policy, compared to just nine hundred eighty-nine billion six million dollars by the United States over that exact same period. According to a report published by the Center for Strategic and International Studies, this represents a massive capital asymmetry. While Wall Street focuses entirely on quarterly earnings, Beijing directs multi-billion dollar pools across hardware manufacturers simultaneously. You now know the real data behind the five trillion dollar industrial policy gap reshaping international tech manufacturing. Follow for a new market story every day.",
+      "parent_title": "CSIS Data Shows China Spent $5T Outspending U.S. Tech",
+      "parent_video_id": "3KAFsgaH0Xw",
+      "parent_url": "https://youtu.be/3KAFsgaH0Xw",
+      "tags": [
+        "china industrial policy",
+        "us china tech race",
+        "semiconductor manufacturing data",
+        "global tech supply chain",
+        "CSIS report",
+        "industrial policy spending",
+        "Nasdaq 100",
+        "tech manufacturing",
+        "US China tech rivalry",
+        "semiconductor sales China",
+        "industrial policy arms race"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 854374583,
+      "title_es": "5 BILLONES EN TECNOLOGÍA",
+      "caption_es": "La brutal diferencia de inversión entre China y Estados Unidos que está reescribiendo las reglas del mercado global."
     }
   ]
 }
