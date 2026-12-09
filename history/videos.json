@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:13:50+00:00",
+  "updated": "2026-12-09T19:12:02+00:00",
   "n_videos": 71,
   "videos": [
     {
@@ -69,8 +69,12 @@
         10166812,
         9947573
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "CSIS Data Shows China Spent $5T Outspending U.S. Tech - Part 1"
+      ],
+      "shorts_ids": [
+        "mfteI5LfOIA"
+      ],
       "publish_at": "2026-12-09T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are your tech holdings prepared for this five-to-one industrial spending gap between Washington and Beijing?",
@@ -80,10 +84,12 @@
       "comment_id": "Ugy1HJcHV2wVJUG50rt4AaABAg",
       "shorts_commented": [],
       "cta_done": [
-        "3KAFsgaH0Xw"
+        "3KAFsgaH0Xw",
+        "mfteI5LfOIA"
       ],
       "tpl_done": [
-        "3KAFsgaH0Xw"
+        "3KAFsgaH0Xw",
+        "mfteI5LfOIA"
       ]
     },
     {

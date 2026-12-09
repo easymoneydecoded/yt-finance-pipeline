@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T15:13:49+00:00",
-  "pending": 3,
+  "updated": "2026-12-09T19:12:02+00:00",
+  "pending": 2,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5429,21 +5429,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "mfteI5LfOIA",
+          "at": "2026-12-09T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18120606446148255",
+          "at": "2026-12-09T19:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b19a7fdd898a842fd4f2519",
+          "at": "2026-12-09T19:12+00:00"
         }
       },
       "asset_id_es": 854374006,
       "title_es": "CHINA GASTÓ 5 BILLONES",
-      "caption_es": "China invirtió 5 billones de dólares en su industria tecnológica, cinco veces más que Estados Unidos."
+      "caption_es": "China invirtió 5 billones de dólares en su industria tecnológica, cinco veces más que Estados Unidos.",
+      "youtube_title": "CSIS Data Shows China Spent $5T Outspending U.S. Tech - Part 1"
     },
     {
       "id": "2026-12-09_s2",
