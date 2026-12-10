@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T23:12:05+00:00",
-  "pending": 1,
+  "updated": "2026-12-10T07:16:56+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5542,6 +5542,132 @@
       "asset_id_es": 854374583,
       "title_es": "5 BILLONES EN TECNOLOGÍA",
       "caption_es": "La brutal diferencia de inversión entre China y Estados Unidos que está reescribiendo las reglas del mercado global."
+    },
+    {
+      "id": "2026-12-10_s1",
+      "created": "2026-12-10T07:16:50+00:00",
+      "date": "2026-12-10",
+      "asset_id": 859164940,
+      "size": 13420483,
+      "title": "Why Jeffrey Gundlach Is Warning of a Credit Deterioration Wall",
+      "text": "Bank loan spreads just surged past 1,000 basis points. DoubleLine CEO Jeffrey Gundlach warns this signals classic credit deterioration following the Federal Reserve's second rate hike of 2026. With benchmark rates at 3.89 percent and Chairman Kevin Warsh signaling up to three more hikes in 2027, companies facing debt maturities in the next couple years face a massive lack of refinancibality. Gundlach holds about 9 percent of his portfolio in gold, while gold trades at 3,798.50, to protect against a steep downturn in risk assets. Check your portfolio balance sheets before bank loan spreads just surged past 1,000 basis points. Follow for a new market story every day.",
+      "parent_title": "1,000 Bps Spread: Why Kevin Warsh Broke the Fed's Playbook",
+      "parent_video_id": "EWoIqVx5cwk",
+      "parent_url": "https://youtu.be/EWoIqVx5cwk",
+      "tags": [
+        "Fed rate decision",
+        "Kevin Warsh FOMC",
+        "Jeffrey Gundlach credit",
+        "Federal Reserve rate hike",
+        "corporate debt refinancing",
+        "bank loan spreads",
+        "DoubleLine capital",
+        "S and P equal weight ETF",
+        "macroeconomics 2027",
+        "interest rate policy",
+        "credit deterioration warning"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 859165024,
+      "title_es": "1.000 PUNTOS MÁS DE DEUDA",
+      "caption_es": "Los diferenciales de deuda se disparan y las empresas sufren para refinanciarse. ¿Cómo proteges tu dinero?"
+    },
+    {
+      "id": "2026-12-10_s2",
+      "created": "2026-12-10T07:16:53+00:00",
+      "date": "2026-12-10",
+      "asset_id": 859165096,
+      "size": 10866396,
+      "title": "Why Kevin Warsh Ignored Donald Trump's Rate Cut Demand",
+      "text": "The Fed just defied direct pressure from the White House. CNBC revealed Natalie Harp emailed Fed governors demanding lower rates, but Chairman Kevin Warsh delivered a quarter percentage point hike anyway. Warsh stated that inflation remains Public Enemy Number One, eroding well-being as a regressive burden on Americans. Despite unemployment at 4 percent and consumer sentiment at 48, Warsh signaled two more hikes in 2027 and a potential third. TS Lombard managing director Dario Perkins noted the President hoped for a cut, but central bank independence held firm because the Fed just defied direct pressure from the White House. Follow for a new market story every day.",
+      "parent_title": "1,000 Bps Spread: Why Kevin Warsh Broke the Fed's Playbook",
+      "parent_video_id": "EWoIqVx5cwk",
+      "parent_url": "https://youtu.be/EWoIqVx5cwk",
+      "tags": [
+        "Fed rate decision",
+        "Kevin Warsh FOMC",
+        "Jeffrey Gundlach credit",
+        "Federal Reserve rate hike",
+        "corporate debt refinancing",
+        "bank loan spreads",
+        "DoubleLine capital",
+        "S and P equal weight ETF",
+        "macroeconomics 2027",
+        "interest rate policy",
+        "credit deterioration warning"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 859165180,
+      "title_es": "LA FED SUBE TIPOS",
+      "caption_es": "La Reserva Federal desafía a la Casa Blanca con una nueva subida de tipos. ¿Qué pasará con tu dinero?"
+    },
+    {
+      "id": "2026-12-10_s3",
+      "created": "2026-12-10T07:16:56+00:00",
+      "date": "2026-12-10",
+      "asset_id": 859165253,
+      "size": 17477601,
+      "title": "How Equal Weight S&P 500 Outperformed in the Hawkish Fed Selloff",
+      "text": "Market cap weighted stocks dropped while equal weight funds held flat. After Chairman Kevin Warsh delivered a hawkish rate hike, the cap weighted S and P 500 fell over 0.4 percent, while the Invesco Equal Weight ETF, ticker RSP, traded just below flatline. DoubleLine CEO Jeffrey Gundlach highlights equal weight index funds as a key defensive play against corporate credit deterioration. With ten year yields at 4.94 percent and 30 year mortgages at 7.21 percent, mega cap concentration creates hidden portfolio risks when market cap weighted stocks dropped while equal weight funds held flat. Follow for a new market story every day.",
+      "parent_title": "1,000 Bps Spread: Why Kevin Warsh Broke the Fed's Playbook",
+      "parent_video_id": "EWoIqVx5cwk",
+      "parent_url": "https://youtu.be/EWoIqVx5cwk",
+      "tags": [
+        "Fed rate decision",
+        "Kevin Warsh FOMC",
+        "Jeffrey Gundlach credit",
+        "Federal Reserve rate hike",
+        "corporate debt refinancing",
+        "bank loan spreads",
+        "DoubleLine capital",
+        "S and P equal weight ETF",
+        "macroeconomics 2027",
+        "interest rate policy",
+        "credit deterioration warning"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 859165350,
+      "title_es": "S&P 500 CAYÓ UN 0,4 %",
+      "caption_es": "Protege tu dinero de la concentración en las grandes empresas cambiando de estrategia ahora mismo."
     }
   ]
 }
