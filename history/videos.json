@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:15:17+00:00",
+  "updated": "2026-12-10T19:12:04+00:00",
   "n_videos": 72,
   "videos": [
     {
@@ -73,8 +73,12 @@
         38687560,
         39334138
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why Jeffrey Gundlach Is Warning of a Credit Deterioration Wall"
+      ],
+      "shorts_ids": [
+        "Izpw9o2Ht5M"
+      ],
       "publish_at": "2026-12-10T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you adjusting your portfolio for higher rates in 2027, or do you think the Fed will be forced to cut sooner?",
@@ -84,10 +88,12 @@
       "comment_id": "UgykU9Uie5e4gJj-pnZ4AaABAg",
       "shorts_commented": [],
       "cta_done": [
-        "EWoIqVx5cwk"
+        "EWoIqVx5cwk",
+        "Izpw9o2Ht5M"
       ],
       "tpl_done": [
-        "EWoIqVx5cwk"
+        "EWoIqVx5cwk",
+        "Izpw9o2Ht5M"
       ]
     },
     {

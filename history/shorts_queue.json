@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T15:15:16+00:00",
-  "pending": 3,
+  "updated": "2026-12-10T19:12:04+00:00",
+  "pending": 2,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5576,21 +5576,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "Izpw9o2Ht5M",
+          "at": "2026-12-10T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "17916584043591414",
+          "at": "2026-12-10T19:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1af97e9cfda5217436fc74",
+          "at": "2026-12-10T19:12+00:00"
         }
       },
       "asset_id_es": 859165024,
       "title_es": "1.000 PUNTOS MÁS DE DEUDA",
-      "caption_es": "Los diferenciales de deuda se disparan y las empresas sufren para refinanciarse. ¿Cómo proteges tu dinero?"
+      "caption_es": "Los diferenciales de deuda se disparan y las empresas sufren para refinanciarse. ¿Cómo proteges tu dinero?",
+      "youtube_title": "Why Jeffrey Gundlach Is Warning of a Credit Deterioration Wall"
     },
     {
       "id": "2026-12-10_s2",
