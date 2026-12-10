@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T07:16:56+00:00",
-  "pending": 4,
+  "updated": "2026-12-10T15:15:16+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-10-31_s1",
@@ -5527,21 +5527,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "BTfe7IrtIr0",
+          "at": "2026-12-10T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "17948219421374021",
+          "at": "2026-12-10T15:15+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1ac1ff85c10730d1dcef77",
+          "at": "2026-12-10T15:15+00:00"
         }
       },
       "asset_id_es": 854374583,
       "title_es": "5 BILLONES EN TECNOLOGÍA",
-      "caption_es": "La brutal diferencia de inversión entre China y Estados Unidos que está reescribiendo las reglas del mercado global."
+      "caption_es": "La brutal diferencia de inversión entre China y Estados Unidos que está reescribiendo las reglas del mercado global.",
+      "youtube_title": "How China outspent the US five to one on industrial tech"
     },
     {
       "id": "2026-12-10_s1",

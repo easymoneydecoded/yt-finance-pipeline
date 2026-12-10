@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:16:56+00:00",
+  "updated": "2026-12-10T15:15:17+00:00",
   "n_videos": 72,
   "videos": [
     {
@@ -80,7 +80,15 @@
       "pinned_comment": "Are you adjusting your portfolio for higher rates in 2027, or do you think the Fed will be forced to cut sooner?",
       "playlist": "Inflation & The Economy",
       "quality": 8.3,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "comment_id": "UgykU9Uie5e4gJj-pnZ4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "EWoIqVx5cwk"
+      ],
+      "tpl_done": [
+        "EWoIqVx5cwk"
+      ]
     },
     {
       "date": "2026-12-09",
@@ -151,11 +159,13 @@
       ],
       "shorts_titles": [
         "CSIS Data Shows China Spent $5T Outspending U.S. Tech - Part 1",
-        "Why U.S. Tech Industrial Policy Is Failing CSIS Data"
+        "Why U.S. Tech Industrial Policy Is Failing CSIS Data",
+        "How China outspent the US five to one on industrial tech"
       ],
       "shorts_ids": [
         "mfteI5LfOIA",
-        "lnbZdZNuacY"
+        "lnbZdZNuacY",
+        "BTfe7IrtIr0"
       ],
       "publish_at": "2026-12-09T14:00+00:00",
       "shorts_publish_at": [],
@@ -167,11 +177,13 @@
       "shorts_commented": [],
       "cta_done": [
         "3KAFsgaH0Xw",
+        "BTfe7IrtIr0",
         "lnbZdZNuacY",
         "mfteI5LfOIA"
       ],
       "tpl_done": [
         "3KAFsgaH0Xw",
+        "BTfe7IrtIr0",
         "lnbZdZNuacY",
         "mfteI5LfOIA"
       ],
