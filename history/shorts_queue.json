@@ -1,55 +1,7 @@
 {
-  "updated": "2026-12-10T19:12:04+00:00",
-  "pending": 2,
+  "updated": "2026-12-10T23:13:09+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-10-31_s1",
-      "created": "2026-10-31T11:27:43+00:00",
-      "date": "2026-10-31",
-      "asset_id": 695200055,
-      "size": 9906341,
-      "title": "How Wall Street Took 80% Of Tech Profits",
-      "text": "Wall Street banks just pulled off a fifty-two billion dollar heist without buying a single tech stock. While retail investors suffered as the Nasdaq dropped 3.46 percent, Goldman, JPMorgan, and Morgan Stanley captured 80 percent of equity trading revenue. How did they do it? They acted as prime brokers, charging hedge funds high interest fees to leverage AI trades. When markets pulled back and the VIX hit 19.42, retail accounts took paper losses while banks collected guaranteed financing fees. Don't let leveraged trading trap your capital. Wall Street banks just pulled off a fifty-two billion dollar heist without buying a single tech stock.",
-      "parent_title": "Retail Investors vs Big Banks: The $52B AI Loophole",
-      "parent_video_id": "m19JKJKJsfs",
-      "parent_url": "https://youtu.be/m19JKJKJsfs",
-      "tags": [
-        "Wall Street AI boom",
-        "equity trading revenue",
-        "margin lending hedge funds",
-        "Big Three banks AI",
-        "Goldman Sachs",
-        "JPMorgan Chase",
-        "Morgan Stanley",
-        "Nasdaq pullback",
-        "stock market leverage",
-        "retail vs institutional investors",
-        "VIX volatility index",
-        "tech stock selloff"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "4SQwFbLV4Ao",
-          "at": "2026-10-31T17:03+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18130771888886051",
-          "at": "2026-10-31T17:30+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7702878702857865238",
-          "at": "2026-10-31T17:05+00:00"
-        }
-      },
-      "youtube_title": "How Wall Street Took 80% Of Tech Profits"
-    },
     {
       "id": "2026-10-31_s2",
       "created": "2026-10-31T11:27:45+00:00",
@@ -5625,21 +5577,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "mdlYD53Vl8o",
+          "at": "2026-12-10T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18030952883945921",
+          "at": "2026-12-10T23:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1b32018d0f10680559ecaa",
+          "at": "2026-12-10T23:13+00:00"
         }
       },
       "asset_id_es": 859165180,
       "title_es": "LA FED SUBE TIPOS",
-      "caption_es": "La Reserva Federal desafía a la Casa Blanca con una nueva subida de tipos. ¿Qué pasará con tu dinero?"
+      "caption_es": "La Reserva Federal desafía a la Casa Blanca con una nueva subida de tipos. ¿Qué pasará con tu dinero?",
+      "youtube_title": "Why Kevin Warsh Ignored Donald Trump's Rate Cut Demand"
     },
     {
       "id": "2026-12-10_s3",
