@@ -1,53 +1,7 @@
 {
-  "updated": "2026-12-11T03:01:50+00:00",
-  "pending": 4,
+  "updated": "2026-12-11T15:13:15+00:00",
+  "pending": 3,
   "items": [
-    {
-      "id": "2026-10-31_s2",
-      "created": "2026-10-31T11:27:45+00:00",
-      "date": "2026-10-31",
-      "asset_id": 695200089,
-      "size": 9915021,
-      "title": "The 7.24% Borrowing Trap Crushing Markets",
-      "text": "High borrowing rates are reshaping who makes money in this market. With 30 year mortgage rates sitting at 7.24 percent and the Fed funds rate at 3.88 percent, everyday consumers are feeling the pinch as sentiment drops to 48.1. Yet hedge funds keep borrowing billions from prime brokers to trade volatile tech equities. The S and P 500 fell 1.82 percent today, triggering margin fees that lined bank balance sheets with 52 billion dollars. While households pay high rates on debt, Wall Street extracts record fees from institutional leverage. High borrowing rates are reshaping who makes money in this market.",
-      "parent_title": "Retail Investors vs Big Banks: The $52B AI Loophole",
-      "parent_video_id": "m19JKJKJsfs",
-      "parent_url": "https://youtu.be/m19JKJKJsfs",
-      "tags": [
-        "Wall Street AI boom",
-        "equity trading revenue",
-        "margin lending hedge funds",
-        "Big Three banks AI",
-        "Goldman Sachs",
-        "JPMorgan Chase",
-        "Morgan Stanley",
-        "Nasdaq pullback",
-        "stock market leverage",
-        "retail vs institutional investors",
-        "VIX volatility index",
-        "tech stock selloff"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "kCLfF4zRPBk",
-          "at": "2026-10-31T17:30+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 1,
-          "last_error": "MP4 borrado de la cola antes del arreglo de Instagram"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7702885693710108694",
-          "at": "2026-10-31T17:31+00:00"
-        }
-      },
-      "youtube_title": "The 7.24% Borrowing Trap Crushing Markets"
-    },
     {
       "id": "2026-10-31_s3",
       "created": "2026-10-31T11:27:46+00:00",
@@ -5626,21 +5580,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "IbQSEIgOqaU",
+          "at": "2026-12-11T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18359388100248772",
+          "at": "2026-12-11T15:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1c13067f3e6b8f3691585a",
+          "at": "2026-12-11T15:13+00:00"
         }
       },
       "asset_id_es": 859165350,
       "title_es": "S&P 500 CAYÓ UN 0,4 %",
-      "caption_es": "Protege tu dinero de la concentración en las grandes empresas cambiando de estrategia ahora mismo."
+      "caption_es": "Protege tu dinero de la concentración en las grandes empresas cambiando de estrategia ahora mismo.",
+      "youtube_title": "How Equal Weight S&P 500 Outperformed in the Hawkish Fed Selloff"
     },
     {
       "id": "2026-12-11_s1",

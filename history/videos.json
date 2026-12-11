@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:35:07+00:00",
+  "updated": "2026-12-11T15:13:16+00:00",
   "n_videos": 73,
   "videos": [
     {
@@ -82,7 +82,9 @@
       ],
       "tpl_done": [
         "PzfiIsGb-UQ"
-      ]
+      ],
+      "comment_id": "UgyLWDY-jJKz1RMA9-h4AaABAg",
+      "shorts_commented": []
     },
     {
       "date": "2026-12-10",
@@ -157,11 +159,13 @@
       ],
       "shorts_titles": [
         "Why Jeffrey Gundlach Is Warning of a Credit Deterioration Wall",
-        "Why Kevin Warsh Ignored Donald Trump's Rate Cut Demand"
+        "Why Kevin Warsh Ignored Donald Trump's Rate Cut Demand",
+        "How Equal Weight S&P 500 Outperformed in the Hawkish Fed Selloff"
       ],
       "shorts_ids": [
         "Izpw9o2Ht5M",
-        "mdlYD53Vl8o"
+        "mdlYD53Vl8o",
+        "IbQSEIgOqaU"
       ],
       "publish_at": "2026-12-10T14:00+00:00",
       "shorts_publish_at": [],
@@ -173,11 +177,13 @@
       "shorts_commented": [],
       "cta_done": [
         "EWoIqVx5cwk",
+        "IbQSEIgOqaU",
         "Izpw9o2Ht5M",
         "mdlYD53Vl8o"
       ],
       "tpl_done": [
         "EWoIqVx5cwk",
+        "IbQSEIgOqaU",
         "Izpw9o2Ht5M",
         "mdlYD53Vl8o"
       ],
