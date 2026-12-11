@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T03:01:50+00:00",
+  "updated": "2026-12-11T07:35:07+00:00",
   "n_videos": 73,
   "videos": [
     {
@@ -76,7 +76,13 @@
       "pinned_comment": "Do you expect the federal deficit to cross one trillion before the fiscal year is half over?",
       "playlist": "Inflation & The Economy",
       "quality": 7.4,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "PzfiIsGb-UQ"
+      ],
+      "tpl_done": [
+        "PzfiIsGb-UQ"
+      ]
     },
     {
       "date": "2026-12-10",
