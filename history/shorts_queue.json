@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-11T19:12:21+00:00",
-  "pending": 2,
+  "updated": "2026-12-11T23:11:57+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-01_s1",
-      "created": "2026-11-01T12:26:16+00:00",
-      "date": "2026-11-01",
-      "asset_id": 698278584,
-      "size": 16515333,
-      "title": "Coinbase Printed $719M While Trading Dropped",
-      "text": "Coinbase just posted a 66 percent net income surge to 719 million dollars. But retail crypto trading volume was not the hero. According to CNBC, Coinbase generated 1 billion 200 million dollars in total revenue, missing Wall Street estimates of 1 billion 233 million dollars. Instead, the driver was a 39 percent price surge in bitcoin during the third quarter, which dramatically revalued the crypto portfolio held on Coinbase balance sheet. That accounting swing pushed earnings to 2 dollars and 51 cents per share, crushing analyst projections of 6 cents per share. Balance sheet revaluation can transform weak volume into record earnings. That is how Coinbase just posted a 66 percent net income surge to 719 million dollars.",
-      "parent_title": "$719M Profit Surge: How Coinbase Beat the Crypto Slump",
-      "parent_video_id": "yvEjsYcUjEQ",
-      "parent_url": "https://youtu.be/yvEjsYcUjEQ",
-      "tags": [
-        "Coinbase earnings",
-        "crypto net income surge",
-        "Coinbase Q3 results",
-        "cryptocurrency market recovery",
-        "COIN stock",
-        "Robinhood Q3 earnings",
-        "HOOD stock",
-        "Bitcoin investment gains",
-        "Coinbase for agents",
-        "crypto prediction markets"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "jdeIj_Lb8S4",
-          "at": "2026-11-01T18:51+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18095695034169595",
-          "at": "2026-11-01T18:52+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7703277479410485270",
-          "at": "2026-11-01T18:53+00:00"
-        }
-      },
-      "youtube_title": "$719M Profit Surge: How Coinbase Beat the Crypto Slump - Part 1"
-    },
     {
       "id": "2026-11-01_s2",
       "created": "2026-11-01T12:26:17+00:00",
@@ -5633,21 +5588,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "yYTIAPvsTNM",
+          "at": "2026-12-11T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18089060246331164",
+          "at": "2026-12-11T23:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1c8338ec29620bcf25c10e",
+          "at": "2026-12-11T23:11+00:00"
         }
       },
       "asset_id_es": 863447693,
       "title_es": "107.000 MILLONES EN INTERESES",
-      "caption_es": "La deuda nacional supera todos los récords y amenaza el futuro de tu cartera de inversión."
+      "caption_es": "La deuda nacional supera todos los récords y amenaza el futuro de tu cartera de inversión.",
+      "youtube_title": "Why Interest Payments Are Crushing the Federal Budget"
     },
     {
       "id": "2026-12-11_s3",

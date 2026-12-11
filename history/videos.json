@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:12:22+00:00",
+  "updated": "2026-12-11T23:11:58+00:00",
   "n_videos": 73,
   "videos": [
     {
@@ -70,10 +70,12 @@
         2075170
       ],
       "shorts_titles": [
-        "The $586B Deficit Jump That Just Broke Treasury Math - Part 1"
+        "The $586B Deficit Jump That Just Broke Treasury Math - Part 1",
+        "Why Interest Payments Are Crushing the Federal Budget"
       ],
       "shorts_ids": [
-        "yTyVLlCoIMA"
+        "yTyVLlCoIMA",
+        "yYTIAPvsTNM"
       ],
       "publish_at": "2026-12-11T14:00+00:00",
       "shorts_publish_at": [],
@@ -83,11 +85,13 @@
       "voice": "af_heart",
       "cta_done": [
         "PzfiIsGb-UQ",
-        "yTyVLlCoIMA"
+        "yTyVLlCoIMA",
+        "yYTIAPvsTNM"
       ],
       "tpl_done": [
         "PzfiIsGb-UQ",
-        "yTyVLlCoIMA"
+        "yTyVLlCoIMA",
+        "yYTIAPvsTNM"
       ],
       "comment_id": "UgyLWDY-jJKz1RMA9-h4AaABAg",
       "shorts_commented": []
