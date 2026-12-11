@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T23:13:09+00:00",
-  "pending": 1,
+  "updated": "2026-12-11T03:01:50+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-10-31_s2",
@@ -5641,6 +5641,135 @@
       "asset_id_es": 859165350,
       "title_es": "S&P 500 CAYÓ UN 0,4 %",
       "caption_es": "Protege tu dinero de la concentración en las grandes empresas cambiando de estrategia ahora mismo."
+    },
+    {
+      "id": "2026-12-11_s1",
+      "created": "2026-12-11T03:01:43+00:00",
+      "date": "2026-12-11",
+      "asset_id": 863447395,
+      "size": 15033040,
+      "title": "The $586B Deficit Shock Hiding in Treasury Data",
+      "text": "The U.S. government burned through half a trillion dollars in just two months. According to CNBC, the federal budget deficit surged to five hundred eighty-six billion six hundred million dollars, marking a twenty-eight percent jump from a year ago. Net interest payments alone reached two hundred ten billion dollars in fiscal twenty twenty-seven, dwarfing every budget category except Social Security. When debt servicing costs explode like this, households pay the price through persistent inflation and higher borrowing costs. Subscribe for more macro breakdowns. Follow for a new market story every day.",
+      "parent_title": "The $586B Deficit Jump That Just Broke Treasury Math",
+      "parent_video_id": "PzfiIsGb-UQ",
+      "parent_url": "https://youtu.be/PzfiIsGb-UQ",
+      "tags": [
+        "US budget deficit jump",
+        "national debt financing burden",
+        "fiscal year deficit 28 percent",
+        "US government borrowing costs",
+        "Treasury Department report",
+        "national debt interest payments",
+        "federal budget hole",
+        "Treasury notes bills and bonds",
+        "net interest federal budget",
+        "macro Treasury issuance data",
+        "long term inflation pressures",
+        "debt financing costs exploding"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 863447483,
+      "title_es": "DÉFICIT DE 586.600 MILLONES",
+      "caption_es": "El brutal déficit de EE. UU. y el pago de intereses están destruyendo el valor de tu dinero."
+    },
+    {
+      "id": "2026-12-11_s2",
+      "created": "2026-12-11T03:01:46+00:00",
+      "date": "2026-12-11",
+      "asset_id": 863447570,
+      "size": 12459204,
+      "title": "Why Interest Payments Are Crushing the Federal Budget",
+      "text": "Net interest paid on the forty point eight trillion dollar national debt totaled one hundred seven billion dollars in November alone. CNBC reports that this single expense dwarfs every other expenditure class in the federal budget except for Social Security. Gross interest payments have now climbed to two hundred forty-five billion two hundred million dollars. As long as the Fed holds rates at three point eighty-nine percent to fight inflation, this debt monster feeds on itself. Check your portfolio positioning before the next Treasury auction. Follow for a new market story every day.",
+      "parent_title": "The $586B Deficit Jump That Just Broke Treasury Math",
+      "parent_video_id": "PzfiIsGb-UQ",
+      "parent_url": "https://youtu.be/PzfiIsGb-UQ",
+      "tags": [
+        "US budget deficit jump",
+        "national debt financing burden",
+        "fiscal year deficit 28 percent",
+        "US government borrowing costs",
+        "Treasury Department report",
+        "national debt interest payments",
+        "federal budget hole",
+        "Treasury notes bills and bonds",
+        "net interest federal budget",
+        "macro Treasury issuance data",
+        "long term inflation pressures",
+        "debt financing costs exploding"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 863447693,
+      "title_es": "107.000 MILLONES EN INTERESES",
+      "caption_es": "La deuda nacional supera todos los récords y amenaza el futuro de tu cartera de inversión."
+    },
+    {
+      "id": "2026-12-11_s3",
+      "created": "2026-12-11T03:01:50+00:00",
+      "date": "2026-12-11",
+      "asset_id": 863447751,
+      "size": 10644957,
+      "title": "President Donald Trump has demanded the Federal Reserve lower interest",
+      "text": "President Donald Trump has demanded the Federal Reserve lower interest rates because Treasury debt service costs are crushing national finances. But according to CNBC, the central bank just approved its second quarter percentage point rate increase since September to tame inflation. With CPI inflation at three hundred thirty-seven point one nine six and thirty-year mortgages stuck at seven point twenty-three percent, the Fed is not blinking. Watch your debt exposure closely. Follow for a new market story every day.",
+      "parent_title": "The $586B Deficit Jump That Just Broke Treasury Math",
+      "parent_video_id": "PzfiIsGb-UQ",
+      "parent_url": "https://youtu.be/PzfiIsGb-UQ",
+      "tags": [
+        "US budget deficit jump",
+        "national debt financing burden",
+        "fiscal year deficit 28 percent",
+        "US government borrowing costs",
+        "Treasury Department report",
+        "national debt interest payments",
+        "federal budget hole",
+        "Treasury notes bills and bonds",
+        "net interest federal budget",
+        "macro Treasury issuance data",
+        "long term inflation pressures",
+        "debt financing costs exploding"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 863447830,
+      "title_es": "HIPOTECAS AL 7,23 %",
+      "caption_es": "Las hipotecas siguen por las nubes y la Reserva Federal no cede con los tipos. ¿Qué opinas de esta situación?"
     }
   ]
 }
