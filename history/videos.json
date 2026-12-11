@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:13:16+00:00",
+  "updated": "2026-12-11T19:12:22+00:00",
   "n_videos": 73,
   "videos": [
     {
@@ -69,8 +69,12 @@
         39863170,
         2075170
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "The $586B Deficit Jump That Just Broke Treasury Math - Part 1"
+      ],
+      "shorts_ids": [
+        "yTyVLlCoIMA"
+      ],
       "publish_at": "2026-12-11T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Do you expect the federal deficit to cross one trillion before the fiscal year is half over?",
@@ -78,10 +82,12 @@
       "quality": 7.4,
       "voice": "af_heart",
       "cta_done": [
-        "PzfiIsGb-UQ"
+        "PzfiIsGb-UQ",
+        "yTyVLlCoIMA"
       ],
       "tpl_done": [
-        "PzfiIsGb-UQ"
+        "PzfiIsGb-UQ",
+        "yTyVLlCoIMA"
       ],
       "comment_id": "UgyLWDY-jJKz1RMA9-h4AaABAg",
       "shorts_commented": []

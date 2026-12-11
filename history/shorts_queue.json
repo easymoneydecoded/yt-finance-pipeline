@@ -1,54 +1,7 @@
 {
-  "updated": "2026-12-11T15:13:15+00:00",
-  "pending": 3,
+  "updated": "2026-12-11T19:12:21+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-10-31_s3",
-      "created": "2026-10-31T11:27:46+00:00",
-      "date": "2026-10-31",
-      "asset_id": 695200141,
-      "size": 11573685,
-      "title": "Why Banks Profit When Tech Stocks Crash",
-      "text": "When the stock market turns red, big banks still collect massive paydays. Today the Nasdaq 100 plunged 3.46 percent, sending market volatility climbing to 19.42. Retail traders panicked, but Goldman, JPMorgan, and Morgan Stanley harvested record fees. By capturing 80 percent of equity trading revenue through margin lending, these three banks generated 52 billion dollars. They do not rely on tech stocks going up. They charge hedge funds interest to borrow money and fee spreads on forced liquidations. When the stock market turns red, big banks still collect massive paydays.",
-      "parent_title": "Retail Investors vs Big Banks: The $52B AI Loophole",
-      "parent_video_id": "m19JKJKJsfs",
-      "parent_url": "https://youtu.be/m19JKJKJsfs",
-      "tags": [
-        "Wall Street AI boom",
-        "equity trading revenue",
-        "margin lending hedge funds",
-        "Big Three banks AI",
-        "Goldman Sachs",
-        "JPMorgan Chase",
-        "Morgan Stanley",
-        "Nasdaq pullback",
-        "stock market leverage",
-        "retail vs institutional investors",
-        "VIX volatility index",
-        "tech stock selloff"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "lEz_6AzrJME",
-          "at": "2026-10-31T19:14+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17933650161422301",
-          "at": "2026-10-31T19:15+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7702912615270205462",
-          "at": "2026-10-31T19:18+00:00"
-        }
-      },
-      "youtube_title": "Why Banks Profit When Tech Stocks Crash"
-    },
     {
       "id": "2026-11-01_s1",
       "created": "2026-11-01T12:26:16+00:00",
@@ -5630,21 +5583,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "yTyVLlCoIMA",
+          "at": "2026-12-11T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18182449996476742",
+          "at": "2026-12-11T19:12+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1c4b11e98a58335f76f841",
+          "at": "2026-12-11T19:12+00:00"
         }
       },
       "asset_id_es": 863447483,
       "title_es": "DÉFICIT DE 586.600 MILLONES",
-      "caption_es": "El brutal déficit de EE. UU. y el pago de intereses están destruyendo el valor de tu dinero."
+      "caption_es": "El brutal déficit de EE. UU. y el pago de intereses están destruyendo el valor de tu dinero.",
+      "youtube_title": "The $586B Deficit Jump That Just Broke Treasury Math - Part 1"
     },
     {
       "id": "2026-12-11_s2",
