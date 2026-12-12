@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:38:33+00:00",
+  "updated": "2026-12-12T15:13:18+00:00",
   "n_videos": 74,
   "videos": [
     {
@@ -80,7 +80,9 @@
       ],
       "tpl_done": [
         "3xO3MjyRIPU"
-      ]
+      ],
+      "comment_id": "Ugy_VmOVxECEp_9AmRV4AaABAg",
+      "shorts_commented": []
     },
     {
       "date": "2026-12-11",
@@ -151,11 +153,13 @@
       ],
       "shorts_titles": [
         "The $586B Deficit Jump That Just Broke Treasury Math - Part 1",
-        "Why Interest Payments Are Crushing the Federal Budget"
+        "Why Interest Payments Are Crushing the Federal Budget",
+        "President Donald Trump has demanded the Federal Reserve lower interest"
       ],
       "shorts_ids": [
         "yTyVLlCoIMA",
-        "yYTIAPvsTNM"
+        "yYTIAPvsTNM",
+        "FvjInxMaAns"
       ],
       "publish_at": "2026-12-11T14:00+00:00",
       "shorts_publish_at": [],
@@ -164,11 +168,13 @@
       "quality": 7.4,
       "voice": "af_heart",
       "cta_done": [
+        "FvjInxMaAns",
         "PzfiIsGb-UQ",
         "yTyVLlCoIMA",
         "yYTIAPvsTNM"
       ],
       "tpl_done": [
+        "FvjInxMaAns",
         "PzfiIsGb-UQ",
         "yTyVLlCoIMA",
         "yYTIAPvsTNM"
