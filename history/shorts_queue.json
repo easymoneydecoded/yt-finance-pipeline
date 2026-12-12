@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T23:11:57+00:00",
-  "pending": 1,
+  "updated": "2026-12-12T02:23:49+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-11-01_s2",
@@ -5653,6 +5653,129 @@
       "asset_id_es": 863447830,
       "title_es": "HIPOTECAS AL 7,23 %",
       "caption_es": "Las hipotecas siguen por las nubes y la Reserva Federal no cede con los tipos. ¿Qué opinas de esta situación?"
+    },
+    {
+      "id": "2026-12-12_s1",
+      "created": "2026-12-12T02:23:43+00:00",
+      "date": "2026-12-12",
+      "asset_id": 868236007,
+      "size": 9326569,
+      "title": "How AI Erased 159,000 Entry-Level Jobs",
+      "text": "Employers in AI-exposed industries hired one hundred fifty-nine thousand fewer workers aged twenty-two to twenty-four since ChatGPT launched. According to Implan data, this entry-level squeeze strips eleven billion dollars a year from U.S. GDP. When companies automate the first rung of the career ladder, the entire talent pipeline breaks. Subscribe for more data-driven market insights. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Entry-Level Job Risk For This $11B Squeeze",
+      "parent_video_id": "3xO3MjyRIPU",
+      "parent_url": "https://youtu.be/3xO3MjyRIPU",
+      "tags": [
+        "AI entry level jobs loss GDP",
+        "artificial intelligence career ladder",
+        "automation impact on salaries",
+        "job market entry level squeeze",
+        "recent college grads unemployment",
+        "economy AI automation hit",
+        "CNBC Implan economic report",
+        "artificial intelligence workforce change",
+        "entry level hiring drop",
+        "U.S. GDP AI loss"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 868236048,
+      "title_es": "159.000 EMPLEOS JÓVENES MENOS",
+      "caption_es": "La inteligencia artificial ya está destruyendo los primeros empleos de los jóvenes. ¿Estás notando el cambio?"
+    },
+    {
+      "id": "2026-12-12_s2",
+      "created": "2026-12-12T02:23:46+00:00",
+      "date": "2026-12-12",
+      "asset_id": 868236085,
+      "size": 9807609,
+      "title": "For every two corporate jobs lost to artificial intelligence, another",
+      "text": "For every two corporate jobs lost to artificial intelligence, another service role in local restaurants and shops disappears. Implan data reveals nearly eighty thousand additional service positions vanished as young workers lost earning power. The economic ripple effect hits Main Street long before it shows up in aggregate numbers. Subscribe for more deep dives into hidden market shifts. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Entry-Level Job Risk For This $11B Squeeze",
+      "parent_video_id": "3xO3MjyRIPU",
+      "parent_url": "https://youtu.be/3xO3MjyRIPU",
+      "tags": [
+        "AI entry level jobs loss GDP",
+        "artificial intelligence career ladder",
+        "automation impact on salaries",
+        "job market entry level squeeze",
+        "recent college grads unemployment",
+        "economy AI automation hit",
+        "CNBC Implan economic report",
+        "artificial intelligence workforce change",
+        "entry level hiring drop",
+        "U.S. GDP AI loss"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 868236142,
+      "title_es": "DOS EMPLEOS PERDIDOS",
+      "caption_es": "La inteligencia artificial ya está destruyendo empleos locales. ¿Notas el cambio en tu ciudad?"
+    },
+    {
+      "id": "2026-12-12_s3",
+      "created": "2026-12-12T02:23:49+00:00",
+      "date": "2026-12-12",
+      "asset_id": 868236187,
+      "size": 9363479,
+      "title": "Why Grad Unemployment Jumped to 5.2 Percent",
+      "text": "The unemployment rate for recent college grads climbed to five point two percent, up sharply from four percent when ChatGPT first rolled out. Federal Reserve Bank of New York data shows underemployment also jumped to forty-two point five percent. Young professionals are facing a severe squeeze that reduces consumer spending by billions each year. Subscribe to stay ahead of the economic data. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Entry-Level Job Risk For This $11B Squeeze",
+      "parent_video_id": "3xO3MjyRIPU",
+      "parent_url": "https://youtu.be/3xO3MjyRIPU",
+      "tags": [
+        "AI entry level jobs loss GDP",
+        "artificial intelligence career ladder",
+        "automation impact on salaries",
+        "job market entry level squeeze",
+        "recent college grads unemployment",
+        "economy AI automation hit",
+        "CNBC Implan economic report",
+        "artificial intelligence workforce change",
+        "entry level hiring drop",
+        "U.S. GDP AI loss"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 868236249,
+      "title_es": "PARO JUVENIL AL 5,2 %",
+      "caption_es": "Tener un título universitario en estos momentos ya no garantiza un buen empleo."
     }
   ]
 }
