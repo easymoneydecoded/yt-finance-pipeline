@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:13:18+00:00",
+  "updated": "2026-12-12T19:12:03+00:00",
   "n_videos": 74,
   "videos": [
     {
@@ -67,8 +67,12 @@
         8865849,
         8052417
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "How AI Erased 159,000 Entry-Level Jobs"
+      ],
+      "shorts_ids": [
+        "warLaXqKuEM"
+      ],
       "publish_at": "2026-12-12T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you seeing entry-level requirements tighten in your industry, or is your field holding steady against AI automation?",
@@ -76,10 +80,12 @@
       "quality": 8.1,
       "voice": "af_heart",
       "cta_done": [
-        "3xO3MjyRIPU"
+        "3xO3MjyRIPU",
+        "warLaXqKuEM"
       ],
       "tpl_done": [
-        "3xO3MjyRIPU"
+        "3xO3MjyRIPU",
+        "warLaXqKuEM"
       ],
       "comment_id": "Ugy_VmOVxECEp_9AmRV4AaABAg",
       "shorts_commented": []

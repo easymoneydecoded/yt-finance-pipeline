@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-12T15:13:16+00:00",
-  "pending": 3,
+  "updated": "2026-12-12T19:12:02+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-01_s3",
-      "created": "2026-11-01T12:26:18+00:00",
-      "date": "2026-11-01",
-      "asset_id": 698278718,
-      "size": 14794076,
-      "title": "AI Agents Are Now Trading Crypto On Coinbase",
-      "text": "Artificial intelligence software can now manage your crypto portfolio directly. In October, Coinbase launched Coinbase for Agents, supporting AI tools like ChatGPT and Muse to research and execute trades. This aligns with Vice President of Product Max Branzburg telling CNBC that Coinbase is building an everything exchange for tokenized stocks, derivatives, and prediction markets. Prediction markets on Coinbase already generated over 200 million dollars in annualized revenue during the third quarter, with active traders growing 60 percent from the second quarter. As retail trading volume slows down, exchange infrastructure is handing control over to automated algorithms. That is why artificial intelligence software can now manage your crypto portfolio directly.",
-      "parent_title": "$719M Profit Surge: How Coinbase Beat the Crypto Slump",
-      "parent_video_id": "yvEjsYcUjEQ",
-      "parent_url": "https://youtu.be/yvEjsYcUjEQ",
-      "tags": [
-        "Coinbase earnings",
-        "crypto net income surge",
-        "Coinbase Q3 results",
-        "cryptocurrency market recovery",
-        "COIN stock",
-        "Robinhood Q3 earnings",
-        "HOOD stock",
-        "Bitcoin investment gains",
-        "Coinbase for agents",
-        "crypto prediction markets"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "eN712NcpP-o",
-          "at": "2026-11-01T23:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7703344895637129239",
-          "at": "2026-11-01T23:17+00:00"
-        }
-      },
-      "youtube_title": "AI Agents Are Now Trading Crypto On Coinbase"
-    },
     {
       "id": "2026-11-02_s1",
       "created": "2026-11-02T14:00:18+00:00",
@@ -5640,21 +5596,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "warLaXqKuEM",
+          "at": "2026-12-12T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18114453022912026",
+          "at": "2026-12-12T19:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1d9c7cd00cea72f840b1bd",
+          "at": "2026-12-12T19:12+00:00"
         }
       },
       "asset_id_es": 868236048,
       "title_es": "159.000 EMPLEOS JÓVENES MENOS",
-      "caption_es": "La inteligencia artificial ya está destruyendo los primeros empleos de los jóvenes. ¿Estás notando el cambio?"
+      "caption_es": "La inteligencia artificial ya está destruyendo los primeros empleos de los jóvenes. ¿Estás notando el cambio?",
+      "youtube_title": "How AI Erased 159,000 Entry-Level Jobs"
     },
     {
       "id": "2026-12-12_s2",
