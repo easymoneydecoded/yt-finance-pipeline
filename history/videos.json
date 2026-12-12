@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:23:49+00:00",
+  "updated": "2026-12-12T07:38:33+00:00",
   "n_videos": 74,
   "videos": [
     {
@@ -74,7 +74,13 @@
       "pinned_comment": "Are you seeing entry-level requirements tighten in your industry, or is your field holding steady against AI automation?",
       "playlist": "Jobs, Paychecks & Taxes",
       "quality": 8.1,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "3xO3MjyRIPU"
+      ],
+      "tpl_done": [
+        "3xO3MjyRIPU"
+      ]
     },
     {
       "date": "2026-12-11",
