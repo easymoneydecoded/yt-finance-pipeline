@@ -1,55 +1,7 @@
 {
-  "updated": "2026-12-12T19:12:02+00:00",
-  "pending": 2,
+  "updated": "2026-12-12T23:12:00+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-02_s1",
-      "created": "2026-11-02T14:00:18+00:00",
-      "date": "2026-11-02",
-      "asset_id": 701945529,
-      "size": 7380734,
-      "title": "The Anatomy of the Breach",
-      "text": "According to CNBC, the security incident impacted about six point three billion dollars in client assets. Initially, the exchange pointed toward a compromised developer laptop that allowed an unauthorized withdrawal submission. However, Co-CEO Richard Teng later clarified that the operation involved a much more complex process than a simple password theft or standard exploit. The hackers executed signatures obtained in advance in one single coordinated burst. Blockchain intelligence firm TRM Labs noted striking similarities to earlier North Korea linked heists, including small Tornado Cash withdrawals funding operator wallets, extensive staging phases that began well before the actual theft, and prior exploits like the KelpDAO hack in April 2026. Chainalysis also pointed directly to cybercrime group TraderTraitor, noting their history of targeting exchanges and DeFi protocols to raise funds for the regime. But here is what nobody priced in: while deposits remained completely unaffected, the mechanics exposed how vulnerable centralized custody models remain when advanced attackers target internal infrastructure. You might assume your funds are safe just because deposits kept operating normally, but the lack of private key leaks means the attack vector was far more sophisticated than casual observers realize.",
-      "parent_title": "Inside the $6.3B Binance Breach: What Your Custody Risk Is",
-      "parent_video_id": "d58_8OIl7Zc",
-      "parent_url": "https://youtu.be/d58_8OIl7Zc",
-      "tags": [
-        "Binance 6.3 billion hack",
-        "crypto security breach",
-        "largest crypto theft",
-        "Binance asset recovery",
-        "Bitcoin price",
-        "Ethereum price",
-        "crypto exchange hack",
-        "North Korea crypto hackers",
-        "TRM Labs crypto",
-        "Chainalysis Binance",
-        "centralized crypto custody",
-        "crypto safety 2026",
-        "Binance hack details"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "J3RuImHGiJc",
-          "at": "2026-11-02T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18134338996743200",
-          "at": "2026-11-02T15:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7703592326069930006",
-          "at": "2026-11-02T15:15+00:00"
-        }
-      },
-      "youtube_title": "The Anatomy of the Breach"
-    },
     {
       "id": "2026-11-02_s2",
       "created": "2026-11-02T14:00:20+00:00",
@@ -5644,21 +5596,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "ko1nrxBiWLU",
+          "at": "2026-12-12T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18009665463035985",
+          "at": "2026-12-12T23:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1dd4ba2b6d17e0525b7416",
+          "at": "2026-12-12T23:11+00:00"
         }
       },
       "asset_id_es": 868236142,
       "title_es": "DOS EMPLEOS PERDIDOS",
-      "caption_es": "La inteligencia artificial ya está destruyendo empleos locales. ¿Notas el cambio en tu ciudad?"
+      "caption_es": "La inteligencia artificial ya está destruyendo empleos locales. ¿Notas el cambio en tu ciudad?",
+      "youtube_title": "For every two corporate jobs lost to artificial intelligence, another"
     },
     {
       "id": "2026-12-12_s3",

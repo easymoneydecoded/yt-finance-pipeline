@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:12:03+00:00",
+  "updated": "2026-12-12T23:12:01+00:00",
   "n_videos": 74,
   "videos": [
     {
@@ -68,10 +68,12 @@
         8052417
       ],
       "shorts_titles": [
-        "How AI Erased 159,000 Entry-Level Jobs"
+        "How AI Erased 159,000 Entry-Level Jobs",
+        "For every two corporate jobs lost to artificial intelligence, another"
       ],
       "shorts_ids": [
-        "warLaXqKuEM"
+        "warLaXqKuEM",
+        "ko1nrxBiWLU"
       ],
       "publish_at": "2026-12-12T14:00+00:00",
       "shorts_publish_at": [],
@@ -81,10 +83,12 @@
       "voice": "af_heart",
       "cta_done": [
         "3xO3MjyRIPU",
+        "ko1nrxBiWLU",
         "warLaXqKuEM"
       ],
       "tpl_done": [
         "3xO3MjyRIPU",
+        "ko1nrxBiWLU",
         "warLaXqKuEM"
       ],
       "comment_id": "Ugy_VmOVxECEp_9AmRV4AaABAg",
