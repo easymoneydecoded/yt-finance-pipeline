@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:37:38+00:00",
+  "updated": "2026-12-13T05:56:20+00:00",
   "n_videos": 75,
   "videos": [
     {
@@ -72,7 +72,13 @@
       "pinned_comment": "Would you liquidate an inherited IRA to wipe out your mortgage, or keep the cash in the market?",
       "playlist": "Retirement & Your 401k",
       "quality": 6.3,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "cmWW_Soyehs"
+      ],
+      "tpl_done": [
+        "cmWW_Soyehs"
+      ]
     },
     {
       "date": "2026-12-12",
