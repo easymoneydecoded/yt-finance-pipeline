@@ -1,56 +1,7 @@
 {
-  "updated": "2026-12-13T15:12:02+00:00",
-  "pending": 3,
+  "updated": "2026-12-13T19:11:59+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-02_s3",
-      "created": "2026-11-02T14:00:22+00:00",
-      "date": "2026-11-02",
-      "asset_id": 701945708,
-      "size": 14563324,
-      "title": "The History of Escalating Losses",
-      "text": "This massive breach is not an isolated incident. It is the continuation of an escalating, relentless war between sophisticated state sponsored hackers and centralized platforms. In twenty twenty five, Bybit suffered roughly one point five billion dollars in losses due to a security breach. More recently, Bitget lost more than three hundred fifty million dollars worth of digital assets in a similar cyber theft. Over the past several years, bad actors have continually drained billions from both centralized exchanges and decentralized protocols. Every time an exchange scales up its operations and liquidity pools, the payout for hackers grows exponentially. The playbook is identical across all these major attacks: long staging periods, precise execution, and rapid laundering attempts through crypto mixers. If you keep your entire crypto net worth sitting passively on a single centralized exchange, you are betting that their security team can outsmart government backed cyber units every single day without a single slip-up.",
-      "parent_title": "Inside the $6.3B Binance Breach: What Your Custody Risk Is",
-      "parent_video_id": "d58_8OIl7Zc",
-      "parent_url": "https://youtu.be/d58_8OIl7Zc",
-      "tags": [
-        "Binance 6.3 billion hack",
-        "crypto security breach",
-        "largest crypto theft",
-        "Binance asset recovery",
-        "Bitcoin price",
-        "Ethereum price",
-        "crypto exchange hack",
-        "North Korea crypto hackers",
-        "TRM Labs crypto",
-        "Chainalysis Binance",
-        "centralized crypto custody",
-        "crypto safety 2026",
-        "Binance hack details"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "IQ8qhMQDmnE",
-          "at": "2026-11-02T23:05+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18399430315203271",
-          "at": "2026-11-02T23:26+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7703714764152784918",
-          "at": "2026-11-02T23:11+00:00"
-        }
-      },
-      "youtube_title": "The History of Escalating Losses"
-    },
     {
       "id": "2026-11-03_s1",
       "created": "2026-11-03T17:00:36+00:00",
@@ -5646,21 +5597,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "yPSx4NioXCU",
+          "at": "2026-12-13T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18099326099491745",
+          "at": "2026-12-13T19:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1eedfa5e483d9924fae4d6",
+          "at": "2026-12-13T19:11+00:00"
         }
       },
       "asset_id_es": 872555668,
       "title_es": "HIPOTECA AL 7,23 %",
-      "caption_es": "Cuidado con vaciar tus ahorros para pagar la hipoteca. Podrías perder mucho más de lo que imaginas."
+      "caption_es": "Cuidado con vaciar tus ahorros para pagar la hipoteca. Podrías perder mucho más de lo que imaginas.",
+      "youtube_title": "Inherited IRA Holder Smashed With $312,000 IRS Bill: Why Your Mortgage Payoff Is a Trap - Part 1 #Sh"
     },
     {
       "id": "2026-12-13_s2",

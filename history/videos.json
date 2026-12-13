@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:12:03+00:00",
+  "updated": "2026-12-13T19:12:00+00:00",
   "n_videos": 75,
   "videos": [
     {
@@ -65,8 +65,12 @@
         4865827,
         10378511
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Inherited IRA Holder Smashed With $312,000 IRS Bill: Why Your Mortgage Payoff Is a Trap - Part 1 #Sh"
+      ],
+      "shorts_ids": [
+        "yPSx4NioXCU"
+      ],
       "publish_at": "2026-12-13T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Would you liquidate an inherited IRA to wipe out your mortgage, or keep the cash in the market?",
@@ -74,10 +78,12 @@
       "quality": 6.3,
       "voice": "af_heart",
       "cta_done": [
-        "cmWW_Soyehs"
+        "cmWW_Soyehs",
+        "yPSx4NioXCU"
       ],
       "tpl_done": [
-        "cmWW_Soyehs"
+        "cmWW_Soyehs",
+        "yPSx4NioXCU"
       ],
       "comment_id": "UgyEivPmMPL67J0D2Yx4AaABAg",
       "shorts_commented": []
