@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T23:12:00+00:00",
-  "pending": 1,
+  "updated": "2026-12-13T01:37:38+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-11-02_s2",
@@ -5659,6 +5659,135 @@
       "asset_id_es": 868236249,
       "title_es": "PARO JUVENIL AL 5,2 %",
       "caption_es": "Tener un título universitario en estos momentos ya no garantiza un buen empleo."
+    },
+    {
+      "id": "2026-12-13_s1",
+      "created": "2026-12-13T01:37:32+00:00",
+      "date": "2026-12-13",
+      "asset_id": 872555622,
+      "size": 7454491,
+      "title": "Estate Filing Reveals $312,000 Tax Mistake: Why Your Mortgage Payoff Is a Trap",
+      "text": "With the thirty year mortgage rate at 7.23 percent and the ten year yield at 4.88 percent, rushing to clear a low interest loan with an inherited retirement account is a math mistake. Probate records show the IRS taxes that withdrawal as ordinary income, triggering an immediate tax drag that destroys your net worth. Keep your cash liquid and let compounding work. Subscribe for more financial breakdowns. Follow for a new market story every day.",
+      "parent_title": "Inherited IRA Holder Smashed With $312,000 IRS Bill: Why Your Mortgage Payoff Is a Trap",
+      "parent_video_id": "cmWW_Soyehs",
+      "parent_url": "https://youtu.be/cmWW_Soyehs",
+      "tags": [
+        "inherited ira mortgage payoff",
+        "paying off mortgage trap",
+        "large ira inheritance tax",
+        "estate filing case study",
+        "mortgage rate 2026",
+        "inherited ira rules",
+        "tax drag strategy",
+        "opportunity cost mortgage",
+        "liquidity management",
+        "retirement account taxes",
+        "ten year yield",
+        "federal funds rate"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 872555668,
+      "title_es": "HIPOTECA AL 7,23 %",
+      "caption_es": "Cuidado con vaciar tus ahorros para pagar la hipoteca. Podrías perder mucho más de lo que imaginas."
+    },
+    {
+      "id": "2026-12-13_s2",
+      "created": "2026-12-13T01:37:35+00:00",
+      "date": "2026-12-13",
+      "asset_id": 872555717,
+      "size": 8262961,
+      "title": "Inheriting a massive retirement account and using it to wipe out a",
+      "text": "Inheriting a massive retirement account and using it to wipe out a mortgage creates a brutal tax penalty. Estate filings prove the IRS treats the entire lump sum as ordinary income in year one. With the federal funds rate at 4.14 percent and consumer sentiment at 48, sacrificing your liquidity for home equity is a dangerous move. Check your tax bracket before you write that check. Follow for a new market story every day.",
+      "parent_title": "Inherited IRA Holder Smashed With $312,000 IRS Bill: Why Your Mortgage Payoff Is a Trap",
+      "parent_video_id": "cmWW_Soyehs",
+      "parent_url": "https://youtu.be/cmWW_Soyehs",
+      "tags": [
+        "inherited ira mortgage payoff",
+        "paying off mortgage trap",
+        "large ira inheritance tax",
+        "estate filing case study",
+        "mortgage rate 2026",
+        "inherited ira rules",
+        "tax drag strategy",
+        "opportunity cost mortgage",
+        "liquidity management",
+        "retirement account taxes",
+        "ten year yield",
+        "federal funds rate"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 872555768,
+      "title_es": "HACIENDA SE QUEDA EL 45 %",
+      "caption_es": "Cuidado con pagar la hipoteca de golpe con una herencia si no quieres una multa fiscal brutal."
+    },
+    {
+      "id": "2026-12-13_s3",
+      "created": "2026-12-13T01:37:38+00:00",
+      "date": "2026-12-13",
+      "asset_id": 872555842,
+      "size": 6183525,
+      "title": "S&P 500 Index Fund Math Destroys Mortgage Payoff Strategy",
+      "text": "When the S&P 500 trades at 7,066.17 and the Nasdaq 100 sits at 26,312.85, liquidating growth assets to pay off a mortgage locks in a permanent loss of compounding power. Real estate is illiquid, and the United States unemployment rate holds at 4 percent. Do not trade your financial freedom for a zero balance sheet. Follow for a new market story every day.",
+      "parent_title": "Inherited IRA Holder Smashed With $312,000 IRS Bill: Why Your Mortgage Payoff Is a Trap",
+      "parent_video_id": "cmWW_Soyehs",
+      "parent_url": "https://youtu.be/cmWW_Soyehs",
+      "tags": [
+        "inherited ira mortgage payoff",
+        "paying off mortgage trap",
+        "large ira inheritance tax",
+        "estate filing case study",
+        "mortgage rate 2026",
+        "inherited ira rules",
+        "tax drag strategy",
+        "opportunity cost mortgage",
+        "liquidity management",
+        "retirement account taxes",
+        "ten year yield",
+        "federal funds rate"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 872555903,
+      "title_es": "S&P 500 A 7.066 DÓLARES",
+      "caption_es": "Pagar la hipoteca con tus inversiones puede salirte muy caro. ¿Qué harías tú?"
     }
   ]
 }
