@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:56:20+00:00",
+  "updated": "2026-12-13T15:12:03+00:00",
   "n_videos": 75,
   "videos": [
     {
@@ -78,7 +78,9 @@
       ],
       "tpl_done": [
         "cmWW_Soyehs"
-      ]
+      ],
+      "comment_id": "UgyEivPmMPL67J0D2Yx4AaABAg",
+      "shorts_commented": []
     },
     {
       "date": "2026-12-12",
@@ -147,11 +149,13 @@
       ],
       "shorts_titles": [
         "How AI Erased 159,000 Entry-Level Jobs",
-        "For every two corporate jobs lost to artificial intelligence, another"
+        "For every two corporate jobs lost to artificial intelligence, another",
+        "Why Grad Unemployment Jumped to 5.2 Percent"
       ],
       "shorts_ids": [
         "warLaXqKuEM",
-        "ko1nrxBiWLU"
+        "ko1nrxBiWLU",
+        "jVgq34oHoaI"
       ],
       "publish_at": "2026-12-12T14:00+00:00",
       "shorts_publish_at": [],
@@ -161,11 +165,13 @@
       "voice": "af_heart",
       "cta_done": [
         "3xO3MjyRIPU",
+        "jVgq34oHoaI",
         "ko1nrxBiWLU",
         "warLaXqKuEM"
       ],
       "tpl_done": [
         "3xO3MjyRIPU",
+        "jVgq34oHoaI",
         "ko1nrxBiWLU",
         "warLaXqKuEM"
       ],

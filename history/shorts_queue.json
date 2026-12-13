@@ -1,55 +1,7 @@
 {
-  "updated": "2026-12-13T01:37:38+00:00",
-  "pending": 4,
+  "updated": "2026-12-13T15:12:02+00:00",
+  "pending": 3,
   "items": [
-    {
-      "id": "2026-11-02_s2",
-      "created": "2026-11-02T14:00:20+00:00",
-      "date": "2026-11-02",
-      "asset_id": 701945600,
-      "size": 16186346,
-      "title": "The Three Billion Dollar Freeze",
-      "text": "Speed is everything when billions walk out the digital door. Within hours of the alert, around three billion dollars was successfully frozen on chain. This rapid containment happened because major industry players like Circle Internet Group, Tether, and Ripple coordinated swift freeze protocols on tokens tied directly to the hack. Binance also announced plans to cover remaining losses using its Secure Asset Fund for Users, a protection reserve created back in 2018 precisely for catastrophic events. The FBI confirmed it is actively coordinating with public and private partners to evaluate potential impacts, understand the full scope of the activity, and establish appropriate investigative steps. Yet this defensive success hides a deeper structural problem. When stablecoin issuers can freeze funds with a single backend command, it proves your centralized assets are entirely at the mercy of third party issuers. You think you own your coins on an exchange, but you actually rely on corporate emergency buttons that can be pressed at a moment notice.",
-      "parent_title": "Inside the $6.3B Binance Breach: What Your Custody Risk Is",
-      "parent_video_id": "d58_8OIl7Zc",
-      "parent_url": "https://youtu.be/d58_8OIl7Zc",
-      "tags": [
-        "Binance 6.3 billion hack",
-        "crypto security breach",
-        "largest crypto theft",
-        "Binance asset recovery",
-        "Bitcoin price",
-        "Ethereum price",
-        "crypto exchange hack",
-        "North Korea crypto hackers",
-        "TRM Labs crypto",
-        "Chainalysis Binance",
-        "centralized crypto custody",
-        "crypto safety 2026",
-        "Binance hack details"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "PexyRzLq-_A",
-          "at": "2026-11-02T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17971091498965647",
-          "at": "2026-11-02T19:15+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7703654616114415638",
-          "at": "2026-11-02T19:17+00:00"
-        }
-      },
-      "youtube_title": "The Three Billion Dollar Freeze"
-    },
     {
       "id": "2026-11-02_s3",
       "created": "2026-11-02T14:00:22+00:00",
@@ -5644,21 +5596,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "jVgq34oHoaI",
+          "at": "2026-12-13T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "17974240143194737",
+          "at": "2026-12-13T15:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1eb5bd1e6155b09a44eb16",
+          "at": "2026-12-13T15:12+00:00"
         }
       },
       "asset_id_es": 868236249,
       "title_es": "PARO JUVENIL AL 5,2 %",
-      "caption_es": "Tener un título universitario en estos momentos ya no garantiza un buen empleo."
+      "caption_es": "Tener un título universitario en estos momentos ya no garantiza un buen empleo.",
+      "youtube_title": "Why Grad Unemployment Jumped to 5.2 Percent"
     },
     {
       "id": "2026-12-13_s1",
