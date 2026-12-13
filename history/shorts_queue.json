@@ -1,56 +1,7 @@
 {
-  "updated": "2026-12-13T19:11:59+00:00",
-  "pending": 2,
+  "updated": "2026-12-13T23:12:01+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-03_s1",
-      "created": "2026-11-03T17:00:36+00:00",
-      "date": "2026-11-03",
-      "asset_id": 706386763,
-      "size": 23107102,
-      "title": "The Concentration Trap",
-      "text": "According to CNBC, Blackstone President Jon Gray warned at the Hong Kong Monetary Authority's Global Financial Leaders' Investment Summit that the sheer scale of capital required for artificial intelligence is creating severe concentration risks for debt investors across the entire sector and at individual companies. Unlike equity shareholders who capture the full upside of explosive technological growth, lenders face a fundamentally capped reality. Their returns are largely confined to fixed interest and principal repayments while taking on the severe downside risk of massive corporate leverage. When a single nascent sector gobbles up hundreds of billions in credit, traditional bank portfolios and private credit lenders become dangerously exposed to the exact same technological outcome and execution risks. This asymmetric risk profile means that while tech firms reap massive rewards if their language models succeed, debt holders absorb the shock if consumer demand stumbles or monetization stalls. Many retail investors fail to realize that corporate debt does not share in the equity upside, making these massive credit concentrations particularly hazardous for conservative fixed-income portfolios. Stay with me because the sheer dollar amounts involved dwarf standard corporate borrowing cycles, threatening broader financial stability if a credit correction hits the wider markets.",
-      "parent_title": "Blackstone Just Warned The AI Debt Bubble Is Cracking",
-      "parent_video_id": "4Smnu2Fruk4",
-      "parent_url": "https://youtu.be/4Smnu2Fruk4",
-      "tags": [
-        "Blackstone AI debt warning",
-        "AI infrastructure funding",
-        "Jon Gray Blackstone",
-        "debt risks AI buildout",
-        "Pimco AI debt",
-        "AI capital spending",
-        "artificial intelligence debt",
-        "Blackstone President Jon Gray",
-        "AI market concentration risks",
-        "credit markets AI bubble",
-        "AI buildout financing",
-        "Goldman Sachs data center demand",
-        "BX stock"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "O89oeaABZyU",
-          "at": "2026-11-03T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18129844271513834",
-          "at": "2026-11-03T20:57+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7704025677121013782",
-          "at": "2026-11-03T19:17+00:00"
-        }
-      },
-      "youtube_title": "The Concentration Trap"
-    },
     {
       "id": "2026-11-03_s2",
       "created": "2026-11-03T17:00:38+00:00",
@@ -5647,21 +5598,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "sTGuXk2tfZ8",
+          "at": "2026-12-13T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18097433294209975",
+          "at": "2026-12-13T23:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b1f263c44a383e320052866",
+          "at": "2026-12-13T23:12+00:00"
         }
       },
       "asset_id_es": 872555768,
       "title_es": "HACIENDA SE QUEDA EL 45 %",
-      "caption_es": "Cuidado con pagar la hipoteca de golpe con una herencia si no quieres una multa fiscal brutal."
+      "caption_es": "Cuidado con pagar la hipoteca de golpe con una herencia si no quieres una multa fiscal brutal.",
+      "youtube_title": "Inheriting a massive retirement account and using it to wipe out a"
     },
     {
       "id": "2026-12-13_s3",
