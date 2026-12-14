@@ -1,56 +1,7 @@
 {
-  "updated": "2026-12-14T15:12:12+00:00",
-  "pending": 3,
+  "updated": "2026-12-14T19:12:21+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-03_s3",
-      "created": "2026-11-03T17:00:41+00:00",
-      "date": "2026-11-03",
-      "asset_id": 706386948,
-      "size": 19545495,
-      "title": "Inside The Portfolio",
-      "text": "Despite these looming credit concerns, Gray remains fundamentally bullish on the underlying technology because real-world commercial demand is ferocious. Spending on artificial intelligence models across Blackstone portfolio companies has surged 20-fold over the past year as businesses harvest tangible financial benefits from automated coding, customer engagement, and content creation. Yet securing actual physical real estate sites, local power permits, scarce semiconductor chips, and the necessary capital remains exceptionally difficult. To combat these mounting pressures, companies are increasingly turning to structured transactions, public-private partnerships, and cash generated directly by hyperscalers to limit their reliance on raw debt. Gray emphasizes that intense creativity is mandatory because the scale of capital is enormous. The bottleneck is no longer just software brilliance or algorithmic superiority. It is whether the financial plumbing can survive a capital expenditure cycle unlike anything modern credit markets have ever attempted to digest, all while interest rates remain elevated and macroeconomic headwinds challenge over-leveraged market participants.",
-      "parent_title": "Blackstone Just Warned The AI Debt Bubble Is Cracking",
-      "parent_video_id": "4Smnu2Fruk4",
-      "parent_url": "https://youtu.be/4Smnu2Fruk4",
-      "tags": [
-        "Blackstone AI debt warning",
-        "AI infrastructure funding",
-        "Jon Gray Blackstone",
-        "debt risks AI buildout",
-        "Pimco AI debt",
-        "AI capital spending",
-        "artificial intelligence debt",
-        "Blackstone President Jon Gray",
-        "AI market concentration risks",
-        "credit markets AI bubble",
-        "AI buildout financing",
-        "Goldman Sachs data center demand",
-        "BX stock"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "pL_VsZ1z-fc",
-          "at": "2026-11-04T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18126865117912690",
-          "at": "2026-11-04T19:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7704334842355402774",
-          "at": "2026-11-04T15:17+00:00"
-        }
-      },
-      "youtube_title": "Inside The Portfolio"
-    },
     {
       "id": "2026-11-04_s1",
       "created": "2026-11-04T17:26:44+00:00",
@@ -5648,21 +5599,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "Ecye3Esd4wA",
+          "at": "2026-12-14T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18071364368787510",
+          "at": "2026-12-14T19:12+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b203f90da1e31d3f435fc34",
+          "at": "2026-12-14T19:12+00:00"
         }
       },
       "asset_id_es": 877086186,
       "title_es": "340 MILLONES PARA WALL STREET",
-      "caption_es": "Los grandes fondos desplazan a los pequeños inversores en los mercados de predicción. ¿Crees que está manipulado?"
+      "caption_es": "Los grandes fondos desplazan a los pequeños inversores en los mercados de predicción. ¿Crees que está manipulado?",
+      "youtube_title": "How Wall Street Made $340M on Kalshi"
     },
     {
       "id": "2026-12-14_s2",

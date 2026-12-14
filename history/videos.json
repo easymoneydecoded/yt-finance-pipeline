@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:12:14+00:00",
+  "updated": "2026-12-14T19:12:21+00:00",
   "n_videos": 76,
   "videos": [
     {
@@ -72,8 +72,12 @@
         8348730,
         35886692
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "How Wall Street Made $340M on Kalshi"
+      ],
+      "shorts_ids": [
+        "Ecye3Esd4wA"
+      ],
       "publish_at": "2026-12-14T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you trading prediction market contracts on Kalshi, or do you feel institutional block trades make the order book too rigged for retail investors?",
@@ -81,9 +85,11 @@
       "quality": 8.1,
       "voice": "af_heart",
       "cta_done": [
+        "Ecye3Esd4wA",
         "NemJSfmcfo8"
       ],
       "tpl_done": [
+        "Ecye3Esd4wA",
         "NemJSfmcfo8"
       ],
       "comment_id": "UgwbHe08Nhb8WYolsmN4AaABAg",
