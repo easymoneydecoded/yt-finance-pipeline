@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T23:12:01+00:00",
-  "pending": 1,
+  "updated": "2026-12-14T00:35:59+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-11-03_s2",
@@ -5663,6 +5663,129 @@
       "asset_id_es": 872555903,
       "title_es": "S&P 500 A 7.066 DÓLARES",
       "caption_es": "Pagar la hipoteca con tus inversiones puede salirte muy caro. ¿Qué harías tú?"
+    },
+    {
+      "id": "2026-12-14_s1",
+      "created": "2026-12-14T00:35:53+00:00",
+      "date": "2026-12-14",
+      "asset_id": 877086111,
+      "size": 15497254,
+      "title": "How Wall Street Made $340M on Kalshi",
+      "text": "Three hundred forty million dollars in net profit. That is what Wall Street institutions extracted from prediction markets this year while retail traders lost over 52 million dollars. A New York City Council report reveals individual traders on Kalshi lost 17.6 million dollars from January through August while institutions gained over 210 million dollars. Between August and November, retail lost another 34.9 million dollars while institutions gained 130.7 million dollars using unlisted 25,000-contract block trades. Follow for a new market story every day.",
+      "parent_title": "Is Wall Street Secretly Draining Your Trading Account?",
+      "parent_video_id": "NemJSfmcfo8",
+      "parent_url": "https://youtu.be/NemJSfmcfo8",
+      "tags": [
+        "Kalshi prediction markets",
+        "institutional block trades",
+        "prediction market risk",
+        "Kalshi sports contracts",
+        "Wall Street block trades",
+        "prediction markets regulation",
+        "New York City Council Kalshi",
+        "Kalshi institutional trading",
+        "retail prediction market losses",
+        "Jump Trading Susquehanna Kalshi"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 877086186,
+      "title_es": "340 MILLONES PARA WALL STREET",
+      "caption_es": "Los grandes fondos desplazan a los pequeños inversores en los mercados de predicción. ¿Crees que está manipulado?"
+    },
+    {
+      "id": "2026-12-14_s2",
+      "created": "2026-12-14T00:35:56+00:00",
+      "date": "2026-12-14",
+      "asset_id": 877086225,
+      "size": 13568628,
+      "title": "Why Hedge Funds Bet $3M on a Losing Election",
+      "text": "Three million dollars dropped on a candidate minutes before they lost in a landslide. On November 3, institutions executed seven private block trades on Kalshi backing Texas Governor Greg Abbott right before he lost to Democrat Gina Hinojosa. But hedge funds weren't gambling. Kalshi VP Max Crowley revealed institutions were hedging corporate liability tied to data center investments after Hinojosa called for a data center moratorium. Follow for a new market story every day.",
+      "parent_title": "Is Wall Street Secretly Draining Your Trading Account?",
+      "parent_video_id": "NemJSfmcfo8",
+      "parent_url": "https://youtu.be/NemJSfmcfo8",
+      "tags": [
+        "Kalshi prediction markets",
+        "institutional block trades",
+        "prediction market risk",
+        "Kalshi sports contracts",
+        "Wall Street block trades",
+        "prediction markets regulation",
+        "New York City Council Kalshi",
+        "Kalshi institutional trading",
+        "retail prediction market losses",
+        "Jump Trading Susquehanna Kalshi"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 877086306,
+      "title_es": "3 MILLONES EN UNA APUESTA PERDIDA",
+      "caption_es": "Invertir millones justo antes de perder una elección parece locura, pero los gigantes del mercado siempre tienen un plan oculto tras sus movimientos."
+    },
+    {
+      "id": "2026-12-14_s3",
+      "created": "2026-12-14T00:35:59+00:00",
+      "date": "2026-12-14",
+      "asset_id": 877086376,
+      "size": 10569956,
+      "title": "New York Threatens $25,000 Kalshi Penalties",
+      "text": "Twenty-five thousand dollar penalties are hitting prediction market platforms. The New York City Council is holding hearings today on December 14 to crack down on platforms like Kalshi and Polymarket. Legislation introduced by Deputy Speaker Nantasha Williams imposes up to 25,000 dollar civil fines for failing to clearly disclose financial loss risks in ads, following reports that individual traders suffered over 52 million dollars in aggregate net losses. Follow for a new market story every day.",
+      "parent_title": "Is Wall Street Secretly Draining Your Trading Account?",
+      "parent_video_id": "NemJSfmcfo8",
+      "parent_url": "https://youtu.be/NemJSfmcfo8",
+      "tags": [
+        "Kalshi prediction markets",
+        "institutional block trades",
+        "prediction market risk",
+        "Kalshi sports contracts",
+        "Wall Street block trades",
+        "prediction markets regulation",
+        "New York City Council Kalshi",
+        "Kalshi institutional trading",
+        "retail prediction market losses",
+        "Jump Trading Susquehanna Kalshi"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 877086448,
+      "title_es": "MULTAS DE 25.000 DÓLARES",
+      "caption_es": "Los mercados de predicción enfrentan multas millonarias en Nueva York tras masivas pérdidas de usuarios."
     }
   ]
 }
