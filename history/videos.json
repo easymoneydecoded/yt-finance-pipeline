@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:35:59+00:00",
+  "updated": "2026-12-14T05:37:50+00:00",
   "n_videos": 76,
   "videos": [
     {
@@ -79,7 +79,13 @@
       "pinned_comment": "Are you trading prediction market contracts on Kalshi, or do you feel institutional block trades make the order book too rigged for retail investors?",
       "playlist": "Big Money Moves",
       "quality": 8.1,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "NemJSfmcfo8"
+      ],
+      "tpl_done": [
+        "NemJSfmcfo8"
+      ]
     },
     {
       "date": "2026-12-13",
