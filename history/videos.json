@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:12:21+00:00",
+  "updated": "2026-12-14T23:12:08+00:00",
   "n_videos": 76,
   "videos": [
     {
@@ -73,10 +73,12 @@
         35886692
       ],
       "shorts_titles": [
-        "How Wall Street Made $340M on Kalshi"
+        "How Wall Street Made $340M on Kalshi",
+        "Why Hedge Funds Bet $3M on a Losing Election"
       ],
       "shorts_ids": [
-        "Ecye3Esd4wA"
+        "Ecye3Esd4wA",
+        "4iymVguHojw"
       ],
       "publish_at": "2026-12-14T14:00+00:00",
       "shorts_publish_at": [],
@@ -85,10 +87,12 @@
       "quality": 8.1,
       "voice": "af_heart",
       "cta_done": [
+        "4iymVguHojw",
         "Ecye3Esd4wA",
         "NemJSfmcfo8"
       ],
       "tpl_done": [
+        "4iymVguHojw",
         "Ecye3Esd4wA",
         "NemJSfmcfo8"
       ],

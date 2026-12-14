@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-14T19:12:21+00:00",
-  "pending": 2,
+  "updated": "2026-12-14T23:12:07+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-04_s1",
-      "created": "2026-11-04T17:26:44+00:00",
-      "date": "2026-11-04",
-      "asset_id": 710313551,
-      "size": 14011934,
-      "title": "Bill Ackman's 10-Fold Housing Bet Explained",
-      "text": "Can a ten fold gain actually happen when Fannie Mae and Freddie Mac leave government control? Pershing Square holds stakes in both home loan giants, which surged over 60 percent from October 14 to Monday. They have been stuck in federal conservatorship since September 2008 following the financial crisis. According to CNBC, Treasury Secretary Scott Bessent suggested the administration could tackle the 388 billion dollar government ownership stake over the next two years. Ackman believes privatizing these entities will stop political meddling, while Washington promises mortgage spreads will not increase for everyday homebuyers. A ten fold gain remains his target.",
-      "parent_title": "How Bill Ackman's $388B Bet Rewires Your Mortgage",
-      "parent_video_id": "ty8LYtV03U4",
-      "parent_url": "https://youtu.be/ty8LYtV03U4",
-      "tags": [
-        "fannie mae freddie mac conservatorship",
-        "bill ackman housing bet",
-        "mortgage market changes 2026",
-        "government sponsored enterprises",
-        "scott bessent mortgage spreads",
-        "pershing square fannie mae",
-        "30 year mortgage rate today",
-        "fannie mae stock rally",
-        "freddie mac privatization",
-        "mortgage backed securities explained"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "IP0RrxieQMI",
-          "at": "2026-11-04T19:13+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18454504804127163",
-          "at": "2026-11-04T19:15+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7704396856758978582",
-          "at": "2026-11-04T19:17+00:00"
-        }
-      },
-      "youtube_title": "Bill Ackman's 10-Fold Housing Bet Explained"
-    },
     {
       "id": "2026-11-04_s2",
       "created": "2026-11-04T17:26:46+00:00",
@@ -5647,21 +5602,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "4iymVguHojw",
+          "at": "2026-12-14T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18112853159251758",
+          "at": "2026-12-14T23:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2077c25aff04bc4cec44e1",
+          "at": "2026-12-14T23:12+00:00"
         }
       },
       "asset_id_es": 877086306,
       "title_es": "3 MILLONES EN UNA APUESTA PERDIDA",
-      "caption_es": "Invertir millones justo antes de perder una elección parece locura, pero los gigantes del mercado siempre tienen un plan oculto tras sus movimientos."
+      "caption_es": "Invertir millones justo antes de perder una elección parece locura, pero los gigantes del mercado siempre tienen un plan oculto tras sus movimientos.",
+      "youtube_title": "Why Hedge Funds Bet $3M on a Losing Election"
     },
     {
       "id": "2026-12-14_s3",
