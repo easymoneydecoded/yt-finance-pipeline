@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:10:54+00:00",
+  "updated": "2026-12-15T11:57:58+00:00",
   "n_videos": 77,
   "videos": [
     {
@@ -76,7 +76,13 @@
       "pinned_comment": "Do you think AI software applications will justify the $780 billion spent on data centers, or are tech valuations due for a bigger drop?",
       "playlist": "Stock Market Explained",
       "quality": 8.4,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "LSuuHIFtYmI"
+      ],
+      "tpl_done": [
+        "LSuuHIFtYmI"
+      ]
     },
     {
       "date": "2026-12-14",
