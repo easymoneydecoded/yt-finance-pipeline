@@ -1,53 +1,7 @@
 {
-  "updated": "2026-12-15T19:14:48+00:00",
-  "pending": 3,
+  "updated": "2026-12-15T23:15:44+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-04_s3",
-      "created": "2026-11-04T17:26:49+00:00",
-      "date": "2026-11-04",
-      "asset_id": 710313781,
-      "size": 18189710,
-      "title": "Will Privatizing Fannie Mae Raise Your Mortgage Rate?",
-      "text": "Will your 30 year mortgage rate at 7.24 percent explode if Wall Street privatizes Fannie Mae and Freddie Mac? Bill Ackman is lobbying to free both entities from federal conservatorship, where they have stayed since 2010 OTC delisting. Treasury Secretary Scott Bessent assured buyers on 2Way's podcast that any plan will prevent mortgage spreads over the 10 Year Treasury Yield from rising. But privatizing these giants requires recapitalization and handling a 388 billion dollar Treasury stake. If secondary markets demand higher yields, everyday buyers will feel the squeeze when taking out a 7.24 percent home loan.",
-      "parent_title": "How Bill Ackman's $388B Bet Rewires Your Mortgage",
-      "parent_video_id": "ty8LYtV03U4",
-      "parent_url": "https://youtu.be/ty8LYtV03U4",
-      "tags": [
-        "fannie mae freddie mac conservatorship",
-        "bill ackman housing bet",
-        "mortgage market changes 2026",
-        "government sponsored enterprises",
-        "scott bessent mortgage spreads",
-        "pershing square fannie mae",
-        "30 year mortgage rate today",
-        "fannie mae stock rally",
-        "freddie mac privatization",
-        "mortgage backed securities explained"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "vNP8Nfd9UtE",
-          "at": "2026-11-05T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "17890705125619879",
-          "at": "2026-11-05T19:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7704705972010321942",
-          "at": "2026-11-05T15:17+00:00"
-        }
-      },
-      "youtube_title": "Will Privatizing Fannie Mae Raise Your Mortgage Rate?"
-    },
     {
       "id": "2026-11-05_s1",
       "created": "2026-11-05T20:58:18+00:00",
@@ -5629,6 +5583,54 @@
       "youtube_title": "New York Threatens $25,000 Kalshi Penalties"
     },
     {
+      "id": "2026-12-15_s2",
+      "created": "2026-12-15T06:10:50+00:00",
+      "date": "2026-12-15",
+      "asset_id": 883612161,
+      "size": 11751931,
+      "title": "Why Anthropic's West Virginia AI Data Center Just Stopped",
+      "text": "A flagship AI data center project in West Virginia just stalled out. Nvidia-backed cloud provider Nscale paused construction on the facility designed for Anthropic and called off a planned acquisition. That single event triggered a sell-off across AI stocks. JPMorgan global head of mergers and acquisitions Charlie Bouckaert told CNBC that rising borrowing costs and market constraints will cause AI infrastructure spending to hit maximum velocity next year. Capital expenditure among the five largest tech giants will plateau through 2027. Investors expecting unlimited data center growth are ignoring clear debt market warnings. Follow for a new market story every day.",
+      "parent_title": "$780B AI Capex Warning: Wall Street Peak",
+      "parent_video_id": "LSuuHIFtYmI",
+      "parent_url": "https://youtu.be/LSuuHIFtYmI",
+      "tags": [
+        "AI infrastructure spending peak",
+        "JPMorgan M&A chief AI warning",
+        "data center bottleneck",
+        "tech capex 2027",
+        "Charlie Bouckaert JPMorgan",
+        "hyperscaler spending plateau",
+        "Nvidia Nscale Anthropic",
+        "Goldman Sachs David Solomon AI",
+        "tech stock valuation risk",
+        "S&P 500 tech outlook"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "done",
+          "attempts": 0,
+          "id": "fcGX-fg-vAc",
+          "at": "2026-12-15T23:14+00:00"
+        },
+        "instagram": {
+          "status": "done",
+          "attempts": 0,
+          "id": "18289836244293600",
+          "at": "2026-12-15T23:15+00:00"
+        },
+        "tiktok": {
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b21ca15b778476ef85447bb",
+          "at": "2026-12-15T23:15+00:00"
+        }
+      },
+      "asset_id_es": 883612256,
+      "title_es": "ACCIONES DE IA - SE DESPLOMAN",
+      "caption_es": "El frenazo en los centros de datos de inteligencia artificial cambia las reglas del juego para los inversores.",
+      "youtube_title": "Why Anthropic's West Virginia AI Data Center Just Stopped"
+    },
+    {
       "id": "2026-12-15_s1",
       "created": "2026-12-15T06:10:47+00:00",
       "date": "2026-12-15",
@@ -5660,7 +5662,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -5674,47 +5676,6 @@
       "title_es": "780.000 MILLONES EN IA",
       "caption_es": "La gran burbuja de la inteligencia artificial podría frenarse antes de lo que imaginas.",
       "youtube_title": "$780B AI Capex Warning: Wall Street Peak - Part 1"
-    },
-    {
-      "id": "2026-12-15_s2",
-      "created": "2026-12-15T06:10:50+00:00",
-      "date": "2026-12-15",
-      "asset_id": 883612161,
-      "size": 11751931,
-      "title": "Why Anthropic's West Virginia AI Data Center Just Stopped",
-      "text": "A flagship AI data center project in West Virginia just stalled out. Nvidia-backed cloud provider Nscale paused construction on the facility designed for Anthropic and called off a planned acquisition. That single event triggered a sell-off across AI stocks. JPMorgan global head of mergers and acquisitions Charlie Bouckaert told CNBC that rising borrowing costs and market constraints will cause AI infrastructure spending to hit maximum velocity next year. Capital expenditure among the five largest tech giants will plateau through 2027. Investors expecting unlimited data center growth are ignoring clear debt market warnings. Follow for a new market story every day.",
-      "parent_title": "$780B AI Capex Warning: Wall Street Peak",
-      "parent_video_id": "LSuuHIFtYmI",
-      "parent_url": "https://youtu.be/LSuuHIFtYmI",
-      "tags": [
-        "AI infrastructure spending peak",
-        "JPMorgan M&A chief AI warning",
-        "data center bottleneck",
-        "tech capex 2027",
-        "Charlie Bouckaert JPMorgan",
-        "hyperscaler spending plateau",
-        "Nvidia Nscale Anthropic",
-        "Goldman Sachs David Solomon AI",
-        "tech stock valuation risk",
-        "S&P 500 tech outlook"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "instagram": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "tiktok": {
-          "status": "pending",
-          "attempts": 0
-        }
-      },
-      "asset_id_es": 883612256,
-      "title_es": "ACCIONES DE IA - SE DESPLOMAN",
-      "caption_es": "El frenazo en los centros de datos de inteligencia artificial cambia las reglas del juego para los inversores."
     },
     {
       "id": "2026-12-15_s3",
