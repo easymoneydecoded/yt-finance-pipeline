@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T23:12:07+00:00",
-  "pending": 1,
+  "updated": "2026-12-15T06:10:54+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-11-04_s2",
@@ -5665,6 +5665,129 @@
       "asset_id_es": 877086448,
       "title_es": "MULTAS DE 25.000 DÓLARES",
       "caption_es": "Los mercados de predicción enfrentan multas millonarias en Nueva York tras masivas pérdidas de usuarios."
+    },
+    {
+      "id": "2026-12-15_s1",
+      "created": "2026-12-15T06:10:47+00:00",
+      "date": "2026-12-15",
+      "asset_id": 883611995,
+      "size": 17403901,
+      "title": "JPMorgan Warns $780B AI Spending Hits Wall in 2027",
+      "text": "Tech giants are spending seven hundred eighty billion on AI this year. But according to JPMorgan global head of mergers and acquisitions Charlie Bouckaert, that massive spending wave will hit maximum velocity next year before plateauing for three to four years. Capital market constraints and infrastructure delays are capping future growth. Shares of AI neoclouds are already plunging as high borrowing costs squeeze margins, evidenced by Nscale pausing its West Virginia data center project. Today's AI boom is shifting from building physical hardware to long-term software applications, meaning investors expecting infinite hardware capex expansion could face severe valuation shocks. Follow for a new market story every day.",
+      "parent_title": "$780B AI Capex Warning: Wall Street Peak",
+      "parent_video_id": "LSuuHIFtYmI",
+      "parent_url": "https://youtu.be/LSuuHIFtYmI",
+      "tags": [
+        "AI infrastructure spending peak",
+        "JPMorgan M&A chief AI warning",
+        "data center bottleneck",
+        "tech capex 2027",
+        "Charlie Bouckaert JPMorgan",
+        "hyperscaler spending plateau",
+        "Nvidia Nscale Anthropic",
+        "Goldman Sachs David Solomon AI",
+        "tech stock valuation risk",
+        "S&P 500 tech outlook"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 883612085,
+      "title_es": "780.000 MILLONES EN IA",
+      "caption_es": "La gran burbuja de la inteligencia artificial podría frenarse antes de lo que imaginas."
+    },
+    {
+      "id": "2026-12-15_s2",
+      "created": "2026-12-15T06:10:50+00:00",
+      "date": "2026-12-15",
+      "asset_id": 883612161,
+      "size": 11751931,
+      "title": "Why Anthropic's West Virginia AI Data Center Just Stopped",
+      "text": "A flagship AI data center project in West Virginia just stalled out. Nvidia-backed cloud provider Nscale paused construction on the facility designed for Anthropic and called off a planned acquisition. That single event triggered a sell-off across AI stocks. JPMorgan global head of mergers and acquisitions Charlie Bouckaert told CNBC that rising borrowing costs and market constraints will cause AI infrastructure spending to hit maximum velocity next year. Capital expenditure among the five largest tech giants will plateau through 2027. Investors expecting unlimited data center growth are ignoring clear debt market warnings. Follow for a new market story every day.",
+      "parent_title": "$780B AI Capex Warning: Wall Street Peak",
+      "parent_video_id": "LSuuHIFtYmI",
+      "parent_url": "https://youtu.be/LSuuHIFtYmI",
+      "tags": [
+        "AI infrastructure spending peak",
+        "JPMorgan M&A chief AI warning",
+        "data center bottleneck",
+        "tech capex 2027",
+        "Charlie Bouckaert JPMorgan",
+        "hyperscaler spending plateau",
+        "Nvidia Nscale Anthropic",
+        "Goldman Sachs David Solomon AI",
+        "tech stock valuation risk",
+        "S&P 500 tech outlook"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 883612256,
+      "title_es": "ACCIONES DE IA - SE DESPLOMAN",
+      "caption_es": "El frenazo en los centros de datos de inteligencia artificial cambia las reglas del juego para los inversores."
+    },
+    {
+      "id": "2026-12-15_s3",
+      "created": "2026-12-15T06:10:54+00:00",
+      "date": "2026-12-15",
+      "asset_id": 883612325,
+      "size": 13131054,
+      "title": "David Solomon vs JPMorgan: The $10 Trillion AI Split",
+      "text": "Wall Street is completely divided over the future of AI spending. Goldman Sachs chief executive officer David Solomon claims the AI investment cycle is in its early innings, eventually reaching ten trillion dollars in total United States spending. But JPMorgan global head of mergers Charlie Bouckaert warns that seven hundred eighty billion dollars in hyperscaler spending will hit maximum velocity next year. High borrowing costs are already pushing AI neocloud valuations down and delaying data center construction. The market is shifting from physical infrastructure to software applications, making capital-intensive hardware plays far more vulnerable to sharp pullbacks. Follow for a new market story every day.",
+      "parent_title": "$780B AI Capex Warning: Wall Street Peak",
+      "parent_video_id": "LSuuHIFtYmI",
+      "parent_url": "https://youtu.be/LSuuHIFtYmI",
+      "tags": [
+        "AI infrastructure spending peak",
+        "JPMorgan M&A chief AI warning",
+        "data center bottleneck",
+        "tech capex 2027",
+        "Charlie Bouckaert JPMorgan",
+        "hyperscaler spending plateau",
+        "Nvidia Nscale Anthropic",
+        "Goldman Sachs David Solomon AI",
+        "tech stock valuation risk",
+        "S&P 500 tech outlook"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 883612487,
+      "title_es": "10 BILLONES EN IA",
+      "caption_es": "¿Wall Street acierta o se equivoca con la inteligencia artificial? Déjanos tu opinión."
     }
   ]
 }
