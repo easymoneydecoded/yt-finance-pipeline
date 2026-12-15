@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:12:13+00:00",
+  "updated": "2026-12-15T19:14:48+00:00",
   "pending": 3,
   "items": [
     {
@@ -5653,21 +5653,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "3bqqI21ffNk",
+          "at": "2026-12-15T19:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2191a47135a9fcf2c73cfa",
+          "at": "2026-12-15T19:14+00:00"
         }
       },
       "asset_id_es": 883612085,
       "title_es": "780.000 MILLONES EN IA",
-      "caption_es": "La gran burbuja de la inteligencia artificial podría frenarse antes de lo que imaginas."
+      "caption_es": "La gran burbuja de la inteligencia artificial podría frenarse antes de lo que imaginas.",
+      "youtube_title": "$780B AI Capex Warning: Wall Street Peak - Part 1"
     },
     {
       "id": "2026-12-15_s2",

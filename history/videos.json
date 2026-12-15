@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:12:15+00:00",
+  "updated": "2026-12-15T19:14:48+00:00",
   "n_videos": 77,
   "videos": [
     {
@@ -69,8 +69,12 @@
         6101146,
         8731324
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "$780B AI Capex Warning: Wall Street Peak - Part 1"
+      ],
+      "shorts_ids": [
+        "3bqqI21ffNk"
+      ],
       "publish_at": "2026-12-15T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Do you think AI software applications will justify the $780 billion spent on data centers, or are tech valuations due for a bigger drop?",
@@ -78,9 +82,11 @@
       "quality": 8.4,
       "voice": "af_heart",
       "cta_done": [
+        "3bqqI21ffNk",
         "LSuuHIFtYmI"
       ],
       "tpl_done": [
+        "3bqqI21ffNk",
         "LSuuHIFtYmI"
       ],
       "comment_id": "UgzqKBXH5LgB2r8qbjR4AaABAg",
