@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:57:58+00:00",
+  "updated": "2026-12-15T15:12:15+00:00",
   "n_videos": 77,
   "videos": [
     {
@@ -82,7 +82,9 @@
       ],
       "tpl_done": [
         "LSuuHIFtYmI"
-      ]
+      ],
+      "comment_id": "UgzqKBXH5LgB2r8qbjR4AaABAg",
+      "shorts_commented": []
     },
     {
       "date": "2026-12-14",
@@ -156,11 +158,13 @@
       ],
       "shorts_titles": [
         "How Wall Street Made $340M on Kalshi",
-        "Why Hedge Funds Bet $3M on a Losing Election"
+        "Why Hedge Funds Bet $3M on a Losing Election",
+        "New York Threatens $25,000 Kalshi Penalties"
       ],
       "shorts_ids": [
         "Ecye3Esd4wA",
-        "4iymVguHojw"
+        "4iymVguHojw",
+        "TI3FRLcxLug"
       ],
       "publish_at": "2026-12-14T14:00+00:00",
       "shorts_publish_at": [],
@@ -171,12 +175,14 @@
       "cta_done": [
         "4iymVguHojw",
         "Ecye3Esd4wA",
-        "NemJSfmcfo8"
+        "NemJSfmcfo8",
+        "TI3FRLcxLug"
       ],
       "tpl_done": [
         "4iymVguHojw",
         "Ecye3Esd4wA",
-        "NemJSfmcfo8"
+        "NemJSfmcfo8",
+        "TI3FRLcxLug"
       ],
       "comment_id": "UgwbHe08Nhb8WYolsmN4AaABAg",
       "shorts_commented": [],

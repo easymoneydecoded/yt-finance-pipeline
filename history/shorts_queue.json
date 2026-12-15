@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-15T06:10:54+00:00",
-  "pending": 4,
+  "updated": "2026-12-15T15:12:13+00:00",
+  "pending": 3,
   "items": [
-    {
-      "id": "2026-11-04_s2",
-      "created": "2026-11-04T17:26:46+00:00",
-      "date": "2026-11-04",
-      "asset_id": 710313649,
-      "size": 17949297,
-      "title": "How the 388 Billion Dollar Mortgage Trap Works",
-      "text": "Who controls the 388 billion dollar stake trapping your home loans inside the federal government? Fannie Mae and Freddie Mac package debt into mortgage-backed securities, but they have been under government control since 2008. CNBC reports that stock prices jumped 3 percent on Tuesday as investors anticipate a conservatorship exit after the midterms. Treasury Secretary Scott Bessent stated that making mortgages affordable will guide the decision next year or the year after. The big fear is whether privatization will increase mortgage spreads above the 10 Year Treasury Yield, making home loans more expensive. That is how the government holds a 388 billion dollar stake.",
-      "parent_title": "How Bill Ackman's $388B Bet Rewires Your Mortgage",
-      "parent_video_id": "ty8LYtV03U4",
-      "parent_url": "https://youtu.be/ty8LYtV03U4",
-      "tags": [
-        "fannie mae freddie mac conservatorship",
-        "bill ackman housing bet",
-        "mortgage market changes 2026",
-        "government sponsored enterprises",
-        "scott bessent mortgage spreads",
-        "pershing square fannie mae",
-        "30 year mortgage rate today",
-        "fannie mae stock rally",
-        "freddie mac privatization",
-        "mortgage backed securities explained"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "g5Oj6I9mq1U",
-          "at": "2026-11-04T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18504900931102322",
-          "at": "2026-11-04T23:15+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "solo-telegram",
-          "at": "2026-11-04T23:15+00:00"
-        }
-      },
-      "youtube_title": "How the 388 Billion Dollar Mortgage Trap Works"
-    },
     {
       "id": "2026-11-04_s3",
       "created": "2026-11-04T17:26:49+00:00",
@@ -5650,21 +5605,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "TI3FRLcxLug",
+          "at": "2026-12-15T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18148964599514317",
+          "at": "2026-12-15T15:12+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2158c87df03a91476a710c",
+          "at": "2026-12-15T15:12+00:00"
         }
       },
       "asset_id_es": 877086448,
       "title_es": "MULTAS DE 25.000 DÓLARES",
-      "caption_es": "Los mercados de predicción enfrentan multas millonarias en Nueva York tras masivas pérdidas de usuarios."
+      "caption_es": "Los mercados de predicción enfrentan multas millonarias en Nueva York tras masivas pérdidas de usuarios.",
+      "youtube_title": "New York Threatens $25,000 Kalshi Penalties"
     },
     {
       "id": "2026-12-15_s1",
