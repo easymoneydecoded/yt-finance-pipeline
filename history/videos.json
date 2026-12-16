@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:32:48+00:00",
+  "updated": "2026-12-16T07:25:24+00:00",
   "n_videos": 78,
   "videos": [
     {
@@ -78,7 +78,13 @@
       "pinned_comment": "Would you ever trade stock futures at 3 AM on a Sunday, or is 24/7 market access a trap for retail portfolios?",
       "playlist": "Stock Market Explained",
       "quality": 8.4,
-      "voice": "af_heart"
+      "voice": "af_heart",
+      "cta_done": [
+        "cdd1YAoloyM"
+      ],
+      "tpl_done": [
+        "cdd1YAoloyM"
+      ]
     },
     {
       "date": "2026-12-15",

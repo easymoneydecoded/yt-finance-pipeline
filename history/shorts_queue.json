@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-16T01:32:48+00:00",
-  "pending": 5,
+  "updated": "2026-12-16T07:25:23+00:00",
+  "pending": 4,
   "items": [
-    {
-      "id": "2026-11-05_s1",
-      "created": "2026-11-05T20:58:18+00:00",
-      "date": "2026-11-05",
-      "asset_id": 714790611,
-      "size": 11770982,
-      "title": "Why Panic Selling During a 61% VIX Spike Destroys Wealth",
-      "text": "Wall Street fear jumped sixty-one percent in twenty-four hours today. The volatility index spiked to twenty-six point eighty-eight as the Nasdaq plunged five point thirty-five percent down to twenty-six thousand nine hundred fifteen point forty-four. S and P five hundred holders lost three point seventy-three percent in a single session. According to Federal Reserve data, institutional funds use fear spikes to rebalance, while retail four-oh-one-k holders sell out at the worst possible bottom. Selling equities into extreme market terror converts paper volatility into permanent cash loss. Wall Street fear jumped sixty-one percent in twenty-four hours today.",
-      "parent_title": "Panic Selling vs Buying the Dip: The 61% VIX Trap",
-      "parent_video_id": "W96818y3dXw",
-      "parent_url": "https://youtu.be/W96818y3dXw",
-      "tags": [
-        "VIX spike",
-        "market selloff",
-        "buying the dip",
-        "401k crash",
-        "stock market panic",
-        "Nasdaq crash",
-        "S&P 500 drop",
-        "volatility index",
-        "retail investor mistake",
-        "stock market news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "TeVj6LIGcn0",
-          "at": "2026-11-05T21:27+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17879448990572793",
-          "at": "2026-11-05T21:28+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7704802109392652310",
-          "at": "2026-11-05T21:28+00:00"
-        }
-      },
-      "youtube_title": "Why Panic Selling During a 61% VIX Spike Destroys Wealth"
-    },
     {
       "id": "2026-11-05_s2",
       "created": "2026-11-05T20:58:18+00:00",
@@ -5661,8 +5616,8 @@
           "at": "2026-12-15T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 2,
+          "status": "failed",
+          "attempts": 3,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
