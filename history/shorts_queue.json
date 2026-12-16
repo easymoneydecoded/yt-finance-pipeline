@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-16T07:25:23+00:00",
-  "pending": 4,
+  "updated": "2026-12-16T15:14:53+00:00",
+  "pending": 3,
   "items": [
-    {
-      "id": "2026-11-05_s2",
-      "created": "2026-11-05T20:58:18+00:00",
-      "date": "2026-11-05",
-      "asset_id": 714790723,
-      "size": 12803956,
-      "title": "The Nasdaq Dropped 5.35% Today: What You Must Know",
-      "text": "Tech stocks just suffered a major single day plunge today. The Nasdaq dropped five point thirty-five percent to hit twenty-six thousand nine hundred fifteen point forty-four, while Bitcoin fell five point twenty-eight percent down to seventy-six thousand one hundred fifty-seven point seventy-one. Meanwhile, crude oil surged to ninety dollars and fifteen cents a barrel. Consumer sentiment data from September shows confidence sitting low at forty-eight point one. Liquidating retirement accounts during sudden market drops forces individual investors to miss recovery rallies. Tech stocks just suffered a major single day plunge today.",
-      "parent_title": "Panic Selling vs Buying the Dip: The 61% VIX Trap",
-      "parent_video_id": "W96818y3dXw",
-      "parent_url": "https://youtu.be/W96818y3dXw",
-      "tags": [
-        "VIX spike",
-        "market selloff",
-        "buying the dip",
-        "401k crash",
-        "stock market panic",
-        "Nasdaq crash",
-        "S&P 500 drop",
-        "volatility index",
-        "retail investor mistake",
-        "stock market news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "Dx6VZ3-rKQA",
-          "at": "2026-11-05T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18018099410971403",
-          "at": "2026-11-05T23:11+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7704828743853246486",
-          "at": "2026-11-05T23:14+00:00"
-        }
-      },
-      "youtube_title": "The Nasdaq Dropped 5.35% Today: What You Must Know"
-    },
     {
       "id": "2026-11-05_s3",
       "created": "2026-11-05T20:58:18+00:00",
@@ -5657,21 +5612,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "GBQeTDMMkTE",
+          "at": "2026-12-16T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18105224444438894",
+          "at": "2026-12-16T15:14+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b22aae9ed92a0bed857723f",
+          "at": "2026-12-16T15:14+00:00"
         }
       },
       "asset_id_es": 883612487,
       "title_es": "10 BILLONES EN IA",
-      "caption_es": "¿Wall Street acierta o se equivoca con la inteligencia artificial? Déjanos tu opinión."
+      "caption_es": "¿Wall Street acierta o se equivoca con la inteligencia artificial? Déjanos tu opinión.",
+      "youtube_title": "David Solomon vs JPMorgan: The $10 Trillion AI Split"
     },
     {
       "id": "2026-12-16_s1",

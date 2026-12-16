@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:25:24+00:00",
+  "updated": "2026-12-16T15:14:54+00:00",
   "n_videos": 78,
   "videos": [
     {
@@ -84,7 +84,9 @@
       ],
       "tpl_done": [
         "cdd1YAoloyM"
-      ]
+      ],
+      "comment_id": "UgyRD8_g0C1Pnc41wMx4AaABAg",
+      "shorts_commented": []
     },
     {
       "date": "2026-12-15",
@@ -155,11 +157,13 @@
       ],
       "shorts_titles": [
         "$780B AI Capex Warning: Wall Street Peak - Part 1",
-        "Why Anthropic's West Virginia AI Data Center Just Stopped"
+        "Why Anthropic's West Virginia AI Data Center Just Stopped",
+        "David Solomon vs JPMorgan: The $10 Trillion AI Split"
       ],
       "shorts_ids": [
         "3bqqI21ffNk",
-        "fcGX-fg-vAc"
+        "fcGX-fg-vAc",
+        "GBQeTDMMkTE"
       ],
       "publish_at": "2026-12-15T14:00+00:00",
       "shorts_publish_at": [],
@@ -169,11 +173,13 @@
       "voice": "af_heart",
       "cta_done": [
         "3bqqI21ffNk",
+        "GBQeTDMMkTE",
         "LSuuHIFtYmI",
         "fcGX-fg-vAc"
       ],
       "tpl_done": [
         "3bqqI21ffNk",
+        "GBQeTDMMkTE",
         "LSuuHIFtYmI",
         "fcGX-fg-vAc"
       ],
