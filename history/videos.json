@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:14:54+00:00",
+  "updated": "2026-12-16T19:12:05+00:00",
   "n_videos": 78,
   "videos": [
     {
@@ -71,8 +71,12 @@
         13008924,
         6282126
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why 24/7 Stock Trading Will Liquidate Your Account"
+      ],
+      "shorts_ids": [
+        "hgVdh-eoxCI"
+      ],
       "publish_at": "2026-12-16T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Would you ever trade stock futures at 3 AM on a Sunday, or is 24/7 market access a trap for retail portfolios?",
@@ -80,10 +84,12 @@
       "quality": 8.4,
       "voice": "af_heart",
       "cta_done": [
-        "cdd1YAoloyM"
+        "cdd1YAoloyM",
+        "hgVdh-eoxCI"
       ],
       "tpl_done": [
-        "cdd1YAoloyM"
+        "cdd1YAoloyM",
+        "hgVdh-eoxCI"
       ],
       "comment_id": "UgyRD8_g0C1Pnc41wMx4AaABAg",
       "shorts_commented": []

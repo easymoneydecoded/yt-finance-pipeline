@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-16T15:14:53+00:00",
-  "pending": 3,
+  "updated": "2026-12-16T19:12:04+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-05_s3",
-      "created": "2026-11-05T20:58:18+00:00",
-      "date": "2026-11-05",
-      "asset_id": 714790808,
-      "size": 12119921,
-      "title": "Is Gold the Only Safe Haven as Markets Drop?",
-      "text": "Gold moved up while tech equities crashed five percent today. Gold prices rose zero point ninety percent to four thousand one hundred nine dollars and fifty cents as the Dow Jones dropped two point ninety-three percent to fifty-one thousand seven hundred ninety point eighty-two. At the same time, the ten-year Treasury yield fell to four point eighty-three percent. Federal data shows thirty-year mortgage rates sitting high at seven point eighteen percent. When equities tumble, holding a disciplined asset plan protects wealth far better than panic selling. Gold moved up while tech equities crashed five percent today.",
-      "parent_title": "Panic Selling vs Buying the Dip: The 61% VIX Trap",
-      "parent_video_id": "W96818y3dXw",
-      "parent_url": "https://youtu.be/W96818y3dXw",
-      "tags": [
-        "VIX spike",
-        "market selloff",
-        "buying the dip",
-        "401k crash",
-        "stock market panic",
-        "Nasdaq crash",
-        "S&P 500 drop",
-        "volatility index",
-        "retail investor mistake",
-        "stock market news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "sOfldnHuGdQ",
-          "at": "2026-11-06T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18086642075330250",
-          "at": "2026-11-06T15:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "solo-telegram",
-          "at": "2026-11-06T15:13+00:00"
-        }
-      },
-      "youtube_title": "Is Gold the Only Safe Haven as Markets Drop?"
-    },
     {
       "id": "2026-11-06_s1",
       "created": "2026-11-06T07:12:45+00:00",
@@ -5662,21 +5617,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "hgVdh-eoxCI",
+          "at": "2026-12-16T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "17881350081650685",
+          "at": "2026-12-16T19:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b22e2808a34221689185e28",
+          "at": "2026-12-16T19:12+00:00"
         }
       },
       "asset_id_es": 888076961,
       "title_es": "EL VIX SUBE A 25,40",
-      "caption_es": "Cuidado con operar futuros en domingo: puedes perder tu dinero antes de que abra Wall Street."
+      "caption_es": "Cuidado con operar futuros en domingo: puedes perder tu dinero antes de que abra Wall Street.",
+      "youtube_title": "Why 24/7 Stock Trading Will Liquidate Your Account"
     },
     {
       "id": "2026-12-16_s2",
