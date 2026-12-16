@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:12:05+00:00",
+  "updated": "2026-12-16T23:14:42+00:00",
   "n_videos": 78,
   "videos": [
     {
@@ -72,10 +72,12 @@
         6282126
       ],
       "shorts_titles": [
-        "Why 24/7 Stock Trading Will Liquidate Your Account"
+        "Why 24/7 Stock Trading Will Liquidate Your Account",
+        "How Coinbase Stock Perpetual Futures Target Retail Accounts"
       ],
       "shorts_ids": [
-        "hgVdh-eoxCI"
+        "hgVdh-eoxCI",
+        "NJGoNll33xU"
       ],
       "publish_at": "2026-12-16T14:00+00:00",
       "shorts_publish_at": [],
@@ -84,10 +86,12 @@
       "quality": 8.4,
       "voice": "af_heart",
       "cta_done": [
+        "NJGoNll33xU",
         "cdd1YAoloyM",
         "hgVdh-eoxCI"
       ],
       "tpl_done": [
+        "NJGoNll33xU",
         "cdd1YAoloyM",
         "hgVdh-eoxCI"
       ],
