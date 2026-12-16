@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T23:15:44+00:00",
-  "pending": 2,
+  "updated": "2026-12-16T01:32:48+00:00",
+  "pending": 5,
   "items": [
     {
       "id": "2026-11-05_s1",
@@ -5717,6 +5717,135 @@
       "asset_id_es": 883612487,
       "title_es": "10 BILLONES EN IA",
       "caption_es": "¿Wall Street acierta o se equivoca con la inteligencia artificial? Déjanos tu opinión."
+    },
+    {
+      "id": "2026-12-16_s1",
+      "created": "2026-12-16T01:32:40+00:00",
+      "date": "2026-12-16",
+      "asset_id": 888076799,
+      "size": 19166533,
+      "title": "Why 24/7 Stock Trading Will Liquidate Your Account",
+      "text": "Trading stock futures at three in the morning destroys retail accounts. Coinbase now offers perpetual futures on fifty five major stocks outside regular market hours. But without main stock exchanges open, market depth disappears completely. Today the V I X sits at 25.40, up 3.21 percent, signaling elevated market stress. On Sunday night, small sell orders cause huge price swings in perpetual contracts. Automated market makers widen bid ask spreads and raise funding rates on retail long positions. By Monday morning, retail accounts get liquidated long before Wall Street traders log back in. Trading stock futures at three in the morning destroys retail accounts. Follow for a new market story every day.",
+      "parent_title": "24/7 Stock Futures Will Destroy Retail Portfolios",
+      "parent_video_id": "cdd1YAoloyM",
+      "parent_url": "https://youtu.be/cdd1YAoloyM",
+      "tags": [
+        "coinbase stock perpetual futures",
+        "24/7 stock trading risk",
+        "crypto exchange stock futures",
+        "retail trading leverage trap",
+        "perpetual futures stock trading",
+        "coinbase 24/7 stock trading",
+        "weekend stock trading liquidity",
+        "nvidia stock perpetual futures",
+        "apple stock futures coinbase",
+        "stock market leverage risk",
+        "funding rates stock perpetuals",
+        "wall street weekend trading trap"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 888076961,
+      "title_es": "EL VIX SUBE A 25,40",
+      "caption_es": "Cuidado con operar futuros en domingo: puedes perder tu dinero antes de que abra Wall Street."
+    },
+    {
+      "id": "2026-12-16_s2",
+      "created": "2026-12-16T01:32:43+00:00",
+      "date": "2026-12-16",
+      "asset_id": 888077060,
+      "size": 18584055,
+      "title": "How Coinbase Stock Perpetual Futures Target Retail Accounts",
+      "text": "Weekend stock trading is an institutional liquidity trap. Coinbase now allows U S customers to trade perpetual futures on fifty five giant stocks like Nvidia and Apple round the clock. But when official stock markets are closed, order books thin out dramatically. With Bitcoin down 2.77 percent to 44,429.09 today and the S and P 500 dropping 1.30 percent to 6,893.46, crypto market volatility spills directly into stock perpetual contracts. Retail traders pay continuous funding rates overnight while automated market makers collect risk free fees. Check your leverage before Sunday. Weekend stock trading is an institutional liquidity trap. Follow for a new market story every day.",
+      "parent_title": "24/7 Stock Futures Will Destroy Retail Portfolios",
+      "parent_video_id": "cdd1YAoloyM",
+      "parent_url": "https://youtu.be/cdd1YAoloyM",
+      "tags": [
+        "coinbase stock perpetual futures",
+        "24/7 stock trading risk",
+        "crypto exchange stock futures",
+        "retail trading leverage trap",
+        "perpetual futures stock trading",
+        "coinbase 24/7 stock trading",
+        "weekend stock trading liquidity",
+        "nvidia stock perpetual futures",
+        "apple stock futures coinbase",
+        "stock market leverage risk",
+        "funding rates stock perpetuals",
+        "wall street weekend trading trap"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 888077171,
+      "title_es": "55 ACCIONES OPERANDO DE MADRUGADA",
+      "caption_es": "Cuidado con operar acciones los fines de semana. Los libros de órdenes están vacíos y las comisiones nocturnas te acechan."
+    },
+    {
+      "id": "2026-12-16_s3",
+      "created": "2026-12-16T01:32:48+00:00",
+      "date": "2026-12-16",
+      "asset_id": 888077230,
+      "size": 16049824,
+      "title": "The Sunday Liquidation Squeeze Wall Street Prepared For You",
+      "text": "Off hours leverage will wipe out your stock portfolio overnight. While Coinbase pushes 24/7 futures on fifty five top U S equities, synthetic weekend prices do not reflect true institutional value. With the Dow Jones dropping 1.62 percent to 47,713.51 and ten year Treasury yields sitting at 4.84 percent, macro instability makes weekend trading extremely dangerous. When regular exchanges open Monday morning, stock prices gap instantly to fair value, triggering massive liquidation squeezes on retail contracts. Protect your margin and avoid weekend trading. Off hours leverage will wipe out your stock portfolio overnight. Follow for a new market story every day.",
+      "parent_title": "24/7 Stock Futures Will Destroy Retail Portfolios",
+      "parent_video_id": "cdd1YAoloyM",
+      "parent_url": "https://youtu.be/cdd1YAoloyM",
+      "tags": [
+        "coinbase stock perpetual futures",
+        "24/7 stock trading risk",
+        "crypto exchange stock futures",
+        "retail trading leverage trap",
+        "perpetual futures stock trading",
+        "coinbase 24/7 stock trading",
+        "weekend stock trading liquidity",
+        "nvidia stock perpetual futures",
+        "apple stock futures coinbase",
+        "stock market leverage risk",
+        "funding rates stock perpetuals",
+        "wall street weekend trading trap"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 888077335,
+      "title_es": "DOW JONES CAE UN 1,62 %",
+      "caption_es": "El peligro invisible de operar acciones en fines de semana con apalancamiento."
     }
   ]
 }
