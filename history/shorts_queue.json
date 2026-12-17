@@ -1,54 +1,7 @@
 {
-  "updated": "2026-12-17T03:15:54+00:00",
-  "pending": 2,
+  "updated": "2026-12-17T03:33:50+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-06_s1",
-      "created": "2026-11-06T07:12:45+00:00",
-      "date": "2026-11-06",
-      "asset_id": 716269769,
-      "size": 7336390,
-      "title": "Gold Hits Record $4,058 As Markets Crash",
-      "text": "Gold just crossed four thousand fifty eight dollars an ounce as institutional investors rush for cover. While the S&P 500 tumbled to 7,353.73 and the Nasdaq 100 dropped to 26,629.81, big money fled straight into precious metals. When the VIX spikes to 28.18, paper assets lose to physical stores of value every single time.",
-      "parent_title": "Gold Just Hit $4,058: Why Safe Havens Are Winning",
-      "parent_video_id": "gTSfJ1eMl_M",
-      "parent_url": "https://youtu.be/gTSfJ1eMl_M",
-      "tags": [
-        "gold price record high",
-        "safe haven assets 2026",
-        "treasury yields drop",
-        "precious metals investing",
-        "market turbulence",
-        "VIX volatility index",
-        "institutional investors",
-        "S&P 500 drop",
-        "Nasdaq 100 drop",
-        "inflation CPI YoY",
-        "Fed funds rate",
-        "gold GC=F"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "y4Ea2VeShpo",
-          "at": "2026-11-06T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18131185261700482",
-          "at": "2026-11-06T19:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7705138375283542038",
-          "at": "2026-11-06T19:15+00:00"
-        }
-      },
-      "youtube_title": "Gold Just Hit $4,058: Why Safe Havens Are Winning - Part 1"
-    },
     {
       "id": "2026-11-06_s2",
       "created": "2026-11-06T07:12:47+00:00",
@@ -5673,9 +5626,11 @@
           "at": "2026-12-16T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18364481533223990",
+          "at": "2026-12-17T03:33+00:00"
         },
         "tiktok": {
           "status": "done",
