@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:12:17+00:00",
+  "updated": "2026-12-17T19:14:58+00:00",
   "pending": 3,
   "items": [
     {
@@ -5673,21 +5673,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "TZgwid_Y-Vs",
+          "at": "2026-12-17T19:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2434afbd69cead16d09106",
+          "at": "2026-12-17T19:14+00:00"
         }
       },
       "asset_id_es": 894674566,
       "title_es": "42 % DEL PRESUPUESTO PERDIDO",
-      "caption_es": "Las empresas recortan en software para pagar la inteligencia artificial. ¿Qué pasará con tus inversiones?"
+      "caption_es": "Las empresas recortan en software para pagar la inteligencia artificial. ¿Qué pasará con tus inversiones?",
+      "youtube_title": "How Salesforce Is Losing 42% Of Its IT Budget To This Hidden AI Trap - Part 1"
     },
     {
       "id": "2026-12-17_s2",

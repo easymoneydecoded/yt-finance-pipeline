@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:12:18+00:00",
+  "updated": "2026-12-17T19:14:59+00:00",
   "n_videos": 79,
   "videos": [
     {
@@ -69,8 +69,12 @@
         7692792,
         8870117
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "How Salesforce Is Losing 42% Of Its IT Budget To This Hidden AI Trap - Part 1"
+      ],
+      "shorts_ids": [
+        "TZgwid_Y-Vs"
+      ],
       "publish_at": "2026-12-17T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you seeing your company cut legacy software licenses to fund cybersecurity and AI projects?",
@@ -80,10 +84,12 @@
       "comment_id": "UgwTinSKGWhIwPjT_zN4AaABAg",
       "shorts_commented": [],
       "cta_done": [
-        "HEYC5fMuSjA"
+        "HEYC5fMuSjA",
+        "TZgwid_Y-Vs"
       ],
       "tpl_done": [
-        "HEYC5fMuSjA"
+        "HEYC5fMuSjA",
+        "TZgwid_Y-Vs"
       ]
     },
     {
