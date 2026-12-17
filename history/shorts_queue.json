@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T03:33:50+00:00",
-  "pending": 1,
+  "updated": "2026-12-17T07:52:25+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-11-06_s2",
@@ -5686,6 +5686,135 @@
       "asset_id_es": 888077335,
       "title_es": "DOW JONES CAE UN 1,62 %",
       "caption_es": "El peligro invisible de operar acciones en fines de semana con apalancamiento."
+    },
+    {
+      "id": "2026-12-17_s1",
+      "created": "2026-12-17T07:52:19+00:00",
+      "date": "2026-12-17",
+      "asset_id": 894674467,
+      "size": 12950864,
+      "title": "How Salesforce is losing 42 percent of its IT budget to AI",
+      "text": "Salesforce just lost a major share of its budget as IT directors rip dollars away from legacy platforms to fund artificial intelligence. While the Nasdaq 100 sits at 26,252.68, corporate tech wallets are not expanding infinitely. Every dollar funneled into AI servers and threat detection comes directly out of your software holdings. When executive boards demand operational efficiency, discretionary enterprise applications lose out every single time, forcing departments to audit every active software seat. You now know why enterprise software budgets are migrating toward security and artificial intelligence. Follow for a new market story every day.",
+      "parent_title": "How Salesforce Is Losing 42% Of Its IT Budget To This Hidden AI Trap",
+      "parent_video_id": "HEYC5fMuSjA",
+      "parent_url": "https://youtu.be/HEYC5fMuSjA",
+      "tags": [
+        "salesforce stock warning",
+        "it budget reallocation",
+        "enterprise software spending",
+        "cybersecurity vs software budget",
+        "crm stock",
+        "enterprise tech budgets",
+        "saas balance sheet vulnerability",
+        "software spending cuts",
+        "it budget shift",
+        "wall street analyst warning",
+        "salesforce rivals ai",
+        "corporate spending priorities"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 894674566,
+      "title_es": "42 % DEL PRESUPUESTO PERDIDO",
+      "caption_es": "Las empresas recortan en software para pagar la inteligencia artificial. ¿Qué pasará con tus inversiones?"
+    },
+    {
+      "id": "2026-12-17_s2",
+      "created": "2026-12-17T07:52:22+00:00",
+      "date": "2026-12-17",
+      "asset_id": 894674650,
+      "size": 7741411,
+      "title": "Why the 10-Year Treasury Yield at 4.89 is crashing SaaS stocks",
+      "text": "The 10-Year Treasury Yield sitting at 4.89 is quietly destroying legacy software subscriptions that once felt untouchable. According to MarketWatch analyst reports, IT directors are actively ripping dollars away from legacy customer platforms to pay for artificial intelligence. With the Fed Funds Rate at 4.14, every dollar diverted to machine learning comes directly out of traditional corporate software holdings. Companies failing to adapt face prolonged margin compression as clients demand lower pricing. You now know why enterprise software budgets are migrating toward security and artificial intelligence. Follow for a new market story every day.",
+      "parent_title": "How Salesforce Is Losing 42% Of Its IT Budget To This Hidden AI Trap",
+      "parent_video_id": "HEYC5fMuSjA",
+      "parent_url": "https://youtu.be/HEYC5fMuSjA",
+      "tags": [
+        "salesforce stock warning",
+        "it budget reallocation",
+        "enterprise software spending",
+        "cybersecurity vs software budget",
+        "crm stock",
+        "enterprise tech budgets",
+        "saas balance sheet vulnerability",
+        "software spending cuts",
+        "it budget shift",
+        "wall street analyst warning",
+        "salesforce rivals ai",
+        "corporate spending priorities"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 894674747,
+      "title_es": "BONOS AL 4,89 %",
+      "caption_es": "El bono al 4,89 % devora los presupuestos del software tradicional. ¿Tu cartera está lista para la IA?"
+    },
+    {
+      "id": "2026-12-17_s3",
+      "created": "2026-12-17T07:52:25+00:00",
+      "date": "2026-12-17",
+      "asset_id": 894674842,
+      "size": 9292023,
+      "title": "How AI agents are actively cannibalizing Salesforce software seats",
+      "text": "When companies deploy AI agents to automate customer service, they require fewer human representatives and cancel software licenses. According to MarketWatch analyst reports, traditional providers lag behind adaptive peers as automated workflow agents become mandatory for survival. Fewer human seats directly translates to canceled subscriptions, creating a negative feedback loop where successful corporate AI adoption cannibalizes legacy vendor revenue. Wall Street is only beginning to price in this second-order effect. You now know why enterprise software budgets are migrating toward security and artificial intelligence. Follow for a new market story every day.",
+      "parent_title": "How Salesforce Is Losing 42% Of Its IT Budget To This Hidden AI Trap",
+      "parent_video_id": "HEYC5fMuSjA",
+      "parent_url": "https://youtu.be/HEYC5fMuSjA",
+      "tags": [
+        "salesforce stock warning",
+        "it budget reallocation",
+        "enterprise software spending",
+        "cybersecurity vs software budget",
+        "crm stock",
+        "enterprise tech budgets",
+        "saas balance sheet vulnerability",
+        "software spending cuts",
+        "it budget shift",
+        "wall street analyst warning",
+        "salesforce rivals ai",
+        "corporate spending priorities"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 894674947,
+      "title_es": "¡MENOS 40 % EN SOFTWARE!",
+      "caption_es": "La inteligencia artificial está destruyendo las licencias tradicionales de software y Wall Street apenas empieza a enterarse."
     }
   ]
 }
