@@ -1,53 +1,7 @@
 {
-  "updated": "2026-12-17T19:59:44+00:00",
-  "pending": 2,
+  "updated": "2026-12-17T23:13:20+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-06_s3",
-      "created": "2026-11-06T07:12:49+00:00",
-      "date": "2026-11-06",
-      "asset_id": 716269899,
-      "size": 21638598,
-      "title": "VIX Panic Index Spikes 69 Percent",
-      "text": "Wall Street fear just exploded upward by an astonishing 69.66 percent in a single day of trading. The VIX volatility index landed firmly at 28.18 as options markets priced in extreme tail risk across global exchanges. When the primary fear gauge of the financial system climbs this fast, portfolio managers stop caring about earnings growth and pivot entirely to capital preservation. According to comprehensive market data, this panic was triggered as the S&P 500 dropped a staggering 4.36 percent in a single punishing session. Risk assets across the entire financial spectrum are being forcefully liquidated to fund this massive flight to safety, driving the VIX volatility index up an astonishing 69.66 percent.",
-      "parent_title": "Gold Just Hit $4,058: Why Safe Havens Are Winning",
-      "parent_video_id": "gTSfJ1eMl_M",
-      "parent_url": "https://youtu.be/gTSfJ1eMl_M",
-      "tags": [
-        "gold price record high",
-        "safe haven assets 2026",
-        "treasury yields drop",
-        "precious metals investing",
-        "market turbulence",
-        "VIX volatility index",
-        "institutional investors",
-        "S&P 500 drop",
-        "Nasdaq 100 drop",
-        "inflation CPI YoY",
-        "Fed funds rate",
-        "gold GC=F"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "dMECNA2xE5U",
-          "at": "2026-11-07T15:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7705448000042633238",
-          "at": "2026-11-07T15:16+00:00"
-        }
-      },
-      "youtube_title": "VIX Panic Index Spikes 69 Percent"
-    },
     {
       "id": "2026-11-07_s2",
       "created": "2026-11-07T07:27:31+00:00",
@@ -5675,21 +5629,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "Zib6Mp3X_Zg",
+          "at": "2026-12-17T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18158867050493926",
+          "at": "2026-12-17T23:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b246c860fe8f403e75b4042",
+          "at": "2026-12-17T23:13+00:00"
         }
       },
       "asset_id_es": 894674747,
       "title_es": "BONOS AL 4,89 %",
-      "caption_es": "El bono al 4,89 % devora los presupuestos del software tradicional. ¿Tu cartera está lista para la IA?"
+      "caption_es": "El bono al 4,89 % devora los presupuestos del software tradicional. ¿Tu cartera está lista para la IA?",
+      "youtube_title": "Why the 10-Year Treasury Yield at 4.89 is crashing SaaS stocks"
     },
     {
       "id": "2026-12-17_s3",

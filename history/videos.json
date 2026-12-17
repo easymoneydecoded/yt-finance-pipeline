@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:14:59+00:00",
+  "updated": "2026-12-17T23:13:20+00:00",
   "n_videos": 79,
   "videos": [
     {
@@ -70,10 +70,12 @@
         8870117
       ],
       "shorts_titles": [
-        "How Salesforce Is Losing 42% Of Its IT Budget To This Hidden AI Trap - Part 1"
+        "How Salesforce Is Losing 42% Of Its IT Budget To This Hidden AI Trap - Part 1",
+        "Why the 10-Year Treasury Yield at 4.89 is crashing SaaS stocks"
       ],
       "shorts_ids": [
-        "TZgwid_Y-Vs"
+        "TZgwid_Y-Vs",
+        "Zib6Mp3X_Zg"
       ],
       "publish_at": "2026-12-17T14:00+00:00",
       "shorts_publish_at": [],
@@ -85,11 +87,13 @@
       "shorts_commented": [],
       "cta_done": [
         "HEYC5fMuSjA",
-        "TZgwid_Y-Vs"
+        "TZgwid_Y-Vs",
+        "Zib6Mp3X_Zg"
       ],
       "tpl_done": [
         "HEYC5fMuSjA",
-        "TZgwid_Y-Vs"
+        "TZgwid_Y-Vs",
+        "Zib6Mp3X_Zg"
       ]
     },
     {
