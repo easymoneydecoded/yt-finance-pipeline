@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:14:58+00:00",
+  "updated": "2026-12-17T19:44:47+00:00",
   "pending": 3,
   "items": [
     {
@@ -5680,7 +5680,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
