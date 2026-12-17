@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:52:25+00:00",
+  "updated": "2026-12-17T15:12:18+00:00",
   "n_videos": 79,
   "videos": [
     {
@@ -76,7 +76,15 @@
       "pinned_comment": "Are you seeing your company cut legacy software licenses to fund cybersecurity and AI projects?",
       "playlist": "Stock Market Explained",
       "quality": 6.8,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgwTinSKGWhIwPjT_zN4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "HEYC5fMuSjA"
+      ],
+      "tpl_done": [
+        "HEYC5fMuSjA"
+      ]
     },
     {
       "date": "2026-12-16",
@@ -149,11 +157,13 @@
       ],
       "shorts_titles": [
         "Why 24/7 Stock Trading Will Liquidate Your Account",
-        "How Coinbase Stock Perpetual Futures Target Retail Accounts"
+        "How Coinbase Stock Perpetual Futures Target Retail Accounts",
+        "The Sunday Liquidation Squeeze Wall Street Prepared For You"
       ],
       "shorts_ids": [
         "hgVdh-eoxCI",
-        "NJGoNll33xU"
+        "NJGoNll33xU",
+        "9_3GwDGncZA"
       ],
       "publish_at": "2026-12-16T14:00+00:00",
       "shorts_publish_at": [],
@@ -162,11 +172,13 @@
       "quality": 8.4,
       "voice": "af_heart",
       "cta_done": [
+        "9_3GwDGncZA",
         "NJGoNll33xU",
         "cdd1YAoloyM",
         "hgVdh-eoxCI"
       ],
       "tpl_done": [
+        "9_3GwDGncZA",
         "NJGoNll33xU",
         "cdd1YAoloyM",
         "hgVdh-eoxCI"

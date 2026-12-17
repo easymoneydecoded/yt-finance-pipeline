@@ -1,55 +1,7 @@
 {
-  "updated": "2026-12-17T07:52:25+00:00",
-  "pending": 4,
+  "updated": "2026-12-17T15:12:17+00:00",
+  "pending": 3,
   "items": [
-    {
-      "id": "2026-11-06_s2",
-      "created": "2026-11-06T07:12:47+00:00",
-      "date": "2026-11-06",
-      "asset_id": 716269835,
-      "size": 24370314,
-      "title": "Gold Crushes Records At $4,058",
-      "text": "Gold just crossed four thousand fifty eight dollars an ounce as institutional investors rush for cover from market turbulence. According to real time data from Mercado yfinance, gold has officially reached 4,058.20 dollars an ounce, cementing its status as the ultimate monetary shelter. Even with a minor daily dip of 1.34 percent, the broader multi month trend represents a historic financial milestone for precious metals investors worldwide. Institutional balance sheets are aggressively locking in tangible, counterparty free value while fiat currencies face mounting structural pressure. Smart money is voting with physical bullion because paper promises are losing their credibility in an increasingly volatile global economy. You now see why institutional capital is abandoning risk assets and bidding gold up to 4,058.20 dollars an ounce as gold just crossed four thousand fifty eight dollars an ounce.",
-      "parent_title": "Gold Just Hit $4,058: Why Safe Havens Are Winning",
-      "parent_video_id": "gTSfJ1eMl_M",
-      "parent_url": "https://youtu.be/gTSfJ1eMl_M",
-      "tags": [
-        "gold price record high",
-        "safe haven assets 2026",
-        "treasury yields drop",
-        "precious metals investing",
-        "market turbulence",
-        "VIX volatility index",
-        "institutional investors",
-        "S&P 500 drop",
-        "Nasdaq 100 drop",
-        "inflation CPI YoY",
-        "Fed funds rate",
-        "gold GC=F"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "rVkg7TLNbYY",
-          "at": "2026-11-06T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18107381411624033",
-          "at": "2026-11-07T03:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7705200221793470486",
-          "at": "2026-11-06T23:17+00:00"
-        }
-      },
-      "youtube_title": "Gold Just Hit $4,058: Why Safe Havens Are Winning - Part 2"
-    },
     {
       "id": "2026-11-07_s1",
       "created": "2026-11-07T07:27:29+00:00",
@@ -5671,21 +5623,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "9_3GwDGncZA",
+          "at": "2026-12-17T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18081760190608873",
+          "at": "2026-12-17T15:12+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b23fbca205c57f8372e2b45",
+          "at": "2026-12-17T15:12+00:00"
         }
       },
       "asset_id_es": 888077335,
       "title_es": "DOW JONES CAE UN 1,62 %",
-      "caption_es": "El peligro invisible de operar acciones en fines de semana con apalancamiento."
+      "caption_es": "El peligro invisible de operar acciones en fines de semana con apalancamiento.",
+      "youtube_title": "The Sunday Liquidation Squeeze Wall Street Prepared For You"
     },
     {
       "id": "2026-12-17_s1",
