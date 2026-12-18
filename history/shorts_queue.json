@@ -1,54 +1,7 @@
 {
-  "updated": "2026-12-18T19:16:41+00:00",
-  "pending": 3,
+  "updated": "2026-12-18T19:42:48+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-07_s3",
-      "created": "2026-11-07T07:27:33+00:00",
-      "date": "2026-11-07",
-      "asset_id": 719973726,
-      "size": 14622818,
-      "title": "How State Moratoriums Threaten 45% of US Data Centers",
-      "text": "Political shifts might slam the brakes on the AI infrastructure boom. Goldman Sachs warns that incoming Democratic governors in states like Texas, Ohio, and Georgia could impose moratoriums impacting forty-five percent of planned U.S. capacity. With Goldman forecasting four hundred forty billion dollars of hyperscaler debt issuance next year, local roadblocks threaten the cash flows needed to pay back these massive loans. Follow for a new market story every day.",
-      "parent_title": "Before 2027, Check Your Tech Stocks for This 16% Debt Trap",
-      "parent_video_id": "yB6wNKA2cVE",
-      "parent_url": "https://youtu.be/yB6wNKA2cVE",
-      "tags": [
-        "CoreWeave bond yield",
-        "AI debt market",
-        "data center financing",
-        "AI credit risk",
-        "corporate bonds 2026",
-        "AI infrastructure capex",
-        "Nvidia credit default swap",
-        "hyperscaler debt",
-        "tech stock risk",
-        "credit stress",
-        "Wall Street analysis",
-        "bond market warning"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "UJxW-dVmw9g",
-          "at": "2026-11-07T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18358514629171530",
-          "at": "2026-11-07T23:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7705570748228208662",
-          "at": "2026-11-07T23:14+00:00"
-        }
-      },
-      "youtube_title": "How State Moratoriums Threaten 45% of US Data Centers"
-    },
     {
       "id": "2026-11-08_s2",
       "created": "2026-11-08T07:20:35+00:00",
@@ -5689,9 +5642,11 @@
           "at": "2026-12-18T19:13+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18006078153001486",
+          "at": "2026-12-18T19:42+00:00"
         },
         "tiktok": {
           "status": "done",
