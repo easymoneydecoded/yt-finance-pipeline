@@ -1,54 +1,7 @@
 {
-  "updated": "2026-12-18T15:14:57+00:00",
-  "pending": 4,
+  "updated": "2026-12-18T19:16:41+00:00",
+  "pending": 3,
   "items": [
-    {
-      "id": "2026-11-07_s2",
-      "created": "2026-11-07T07:27:31+00:00",
-      "date": "2026-11-07",
-      "asset_id": 719973651,
-      "size": 11233782,
-      "title": "Nvidia Credit Default Swaps Just Surged 76%",
-      "text": "Even the healthiest balance sheets on Wall Street are seeing insurance costs spike. CNBC reports that credit default swaps on Nvidia debt jumped seventy-six percent in the last month. Broadcom swaps gained forty-nine percent, while Amazon climbed forty-four percent. Markets want more protection against default as data center debt issuance surges past two hundred ninety-six billion dollars this year. Follow for a new market story every day.",
-      "parent_title": "Before 2027, Check Your Tech Stocks for This 16% Debt Trap",
-      "parent_video_id": "yB6wNKA2cVE",
-      "parent_url": "https://youtu.be/yB6wNKA2cVE",
-      "tags": [
-        "CoreWeave bond yield",
-        "AI debt market",
-        "data center financing",
-        "AI credit risk",
-        "corporate bonds 2026",
-        "AI infrastructure capex",
-        "Nvidia credit default swap",
-        "hyperscaler debt",
-        "tech stock risk",
-        "credit stress",
-        "Wall Street analysis",
-        "bond market warning"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "D3PNeD-93MQ",
-          "at": "2026-11-07T23:00+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18045166592838516",
-          "at": "2026-11-07T23:00+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7705568233402877955",
-          "at": "2026-11-07T23:03+00:00"
-        }
-      },
-      "youtube_title": "Nvidia Credit Default Swaps Just Surged 76%"
-    },
     {
       "id": "2026-11-07_s3",
       "created": "2026-11-07T07:27:33+00:00",
@@ -5685,9 +5638,11 @@
           "at": "2026-12-18T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18176400337467134",
+          "at": "2026-12-18T19:13+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -5728,21 +5683,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "JwHVYYhqr7g",
+          "at": "2026-12-18T19:13+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2586955a7a843cf1ac3efb",
+          "at": "2026-12-18T19:16+00:00"
         }
       },
       "asset_id_es": 899970678,
       "title_es": "25 CLONES DE IA EN WALL STREET",
-      "caption_es": "JPMorgan automatiza la banca privada con inteligencia artificial. ¿El fin de los asesores tradicionales?"
+      "caption_es": "JPMorgan automatiza la banca privada con inteligencia artificial. ¿El fin de los asesores tradicionales?",
+      "youtube_title": "JPMorgan Just Replaced Banker Training With 25 AI Agents"
     },
     {
       "id": "2026-12-18_s2",
