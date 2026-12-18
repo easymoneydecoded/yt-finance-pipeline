@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:16:41+00:00",
+  "updated": "2026-12-18T23:13:04+00:00",
   "n_videos": 80,
   "videos": [
     {
@@ -69,10 +69,12 @@
         1793337
       ],
       "shorts_titles": [
-        "JPMorgan Just Replaced Banker Training With 25 AI Agents"
+        "JPMorgan Just Replaced Banker Training With 25 AI Agents",
+        "How JPMorgan's $5.01 Trillion AI Machine Operates"
       ],
       "shorts_ids": [
-        "JwHVYYhqr7g"
+        "JwHVYYhqr7g",
+        "WbgAdfG5SX8"
       ],
       "publish_at": "2026-12-18T14:00+00:00",
       "shorts_publish_at": [],
@@ -84,11 +86,13 @@
       "shorts_commented": [],
       "cta_done": [
         "JwHVYYhqr7g",
-        "MN9Yp094wFw"
+        "MN9Yp094wFw",
+        "WbgAdfG5SX8"
       ],
       "tpl_done": [
         "JwHVYYhqr7g",
-        "MN9Yp094wFw"
+        "MN9Yp094wFw",
+        "WbgAdfG5SX8"
       ]
     },
     {
