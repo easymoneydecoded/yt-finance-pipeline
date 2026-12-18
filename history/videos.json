@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:46:06+00:00",
+  "updated": "2026-12-18T15:14:58+00:00",
   "n_videos": 80,
   "videos": [
     {
@@ -75,7 +75,15 @@
       "pinned_comment": "Would you trust an AI agent swarm trained by top bankers to manage your life savings, or do you prefer a human touch?",
       "playlist": "Savings, Rates & Banks",
       "quality": 8.3,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "Ugy6XVwgNDeSgQcgaHN4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "MN9Yp094wFw"
+      ],
+      "tpl_done": [
+        "MN9Yp094wFw"
+      ]
     },
     {
       "date": "2026-12-17",
@@ -146,11 +154,13 @@
       ],
       "shorts_titles": [
         "How Salesforce Is Losing 42% Of Its IT Budget To This Hidden AI Trap - Part 1",
-        "Why the 10-Year Treasury Yield at 4.89 is crashing SaaS stocks"
+        "Why the 10-Year Treasury Yield at 4.89 is crashing SaaS stocks",
+        "How AI agents are actively cannibalizing Salesforce software seats"
       ],
       "shorts_ids": [
         "TZgwid_Y-Vs",
-        "Zib6Mp3X_Zg"
+        "Zib6Mp3X_Zg",
+        "1gmENjSif6M"
       ],
       "publish_at": "2026-12-17T14:00+00:00",
       "shorts_publish_at": [],
@@ -161,11 +171,13 @@
       "comment_id": "UgwTinSKGWhIwPjT_zN4AaABAg",
       "shorts_commented": [],
       "cta_done": [
+        "1gmENjSif6M",
         "HEYC5fMuSjA",
         "TZgwid_Y-Vs",
         "Zib6Mp3X_Zg"
       ],
       "tpl_done": [
+        "1gmENjSif6M",
         "HEYC5fMuSjA",
         "TZgwid_Y-Vs",
         "Zib6Mp3X_Zg"

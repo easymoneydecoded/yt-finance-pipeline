@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:46:06+00:00",
+  "updated": "2026-12-18T15:14:57+00:00",
   "pending": 4,
   "items": [
     {
@@ -5679,21 +5679,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "1gmENjSif6M",
+          "at": "2026-12-18T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b254dee72bf052632d690c1",
+          "at": "2026-12-18T15:14+00:00"
         }
       },
       "asset_id_es": 894674947,
       "title_es": "¡MENOS 40 % EN SOFTWARE!",
-      "caption_es": "La inteligencia artificial está destruyendo las licencias tradicionales de software y Wall Street apenas empieza a enterarse."
+      "caption_es": "La inteligencia artificial está destruyendo las licencias tradicionales de software y Wall Street apenas empieza a enterarse.",
+      "youtube_title": "How AI agents are actively cannibalizing Salesforce software seats"
     },
     {
       "id": "2026-12-18_s1",
