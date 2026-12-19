@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:05:14+00:00",
+  "updated": "2026-12-19T19:14:55+00:00",
   "pending": 2,
   "items": [
     {
@@ -5703,21 +5703,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "U1XIBuQ2PpQ",
+          "at": "2026-12-19T19:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b26d7ac347092abb9257c1c",
+          "at": "2026-12-19T19:14+00:00"
         }
       },
       "asset_id_es": 904979159,
       "title_es": "HIPOTECAS AL 7,15 %",
-      "caption_es": "La inflación sigue alta por culpa de la inteligencia artificial y tus créditos no van a bajar."
+      "caption_es": "La inflación sigue alta por culpa de la inteligencia artificial y tus créditos no van a bajar.",
+      "youtube_title": "Why your 3.7 percent inflation rate is a trap for your mortgage"
     },
     {
       "id": "2026-12-19_s3",
