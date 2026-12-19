@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:15:01+00:00",
+  "updated": "2026-12-19T23:14:56+00:00",
   "n_videos": 81,
   "videos": [
     {
@@ -72,11 +72,13 @@
       ],
       "shorts_titles": [
         "Why AI is forcing the Fed to keep your mortgage rates high",
-        "Why your 3.7 percent inflation rate is a trap for your mortgage"
+        "Why your 3.7 percent inflation rate is a trap for your mortgage",
+        "How AI data centers are forcing a 7.15 percent mortgage rate on you"
       ],
       "shorts_ids": [
         "8--nz9mfwOg",
-        "U1XIBuQ2PpQ"
+        "U1XIBuQ2PpQ",
+        "A8JqZjmlXbg"
       ],
       "publish_at": "2026-12-19T14:00+00:00",
       "shorts_publish_at": [],
@@ -88,11 +90,13 @@
       "shorts_commented": [],
       "cta_done": [
         "8--nz9mfwOg",
+        "A8JqZjmlXbg",
         "M56I-ZoJwoY",
         "U1XIBuQ2PpQ"
       ],
       "tpl_done": [
         "8--nz9mfwOg",
+        "A8JqZjmlXbg",
         "M56I-ZoJwoY",
         "U1XIBuQ2PpQ"
       ]

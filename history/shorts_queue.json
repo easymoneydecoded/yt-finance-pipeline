@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:46:46+00:00",
+  "updated": "2026-12-19T23:14:56+00:00",
   "pending": 1,
   "items": [
     {
@@ -5707,21 +5707,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "A8JqZjmlXbg",
+          "at": "2026-12-19T23:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b270fecaa78b7480a6d0e8e",
+          "at": "2026-12-19T23:14+00:00"
         }
       },
       "asset_id_es": 904979396,
       "title_es": "HIPOTECAS AL 7,15 %",
-      "caption_es": "La inteligencia artificial encarece tus préstamos y destruye el mercado inmobiliario."
+      "caption_es": "La inteligencia artificial encarece tus préstamos y destruye el mercado inmobiliario.",
+      "youtube_title": "How AI data centers are forcing a 7.15 percent mortgage rate on you"
     }
   ]
 }
