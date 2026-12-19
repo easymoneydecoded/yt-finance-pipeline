@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:51:58+00:00",
+  "updated": "2026-12-19T15:15:07+00:00",
   "n_videos": 81,
   "videos": [
     {
@@ -77,7 +77,15 @@
       "pinned_comment": "Would you lock in your mortgage rate right now, or are you waiting for the Fed to pivot?",
       "playlist": "Inflation & The Economy",
       "quality": 6.0,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgzF-bziDHoCQY2c63x4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "M56I-ZoJwoY"
+      ],
+      "tpl_done": [
+        "M56I-ZoJwoY"
+      ]
     },
     {
       "date": "2026-12-18",
@@ -147,11 +155,13 @@
       ],
       "shorts_titles": [
         "JPMorgan Just Replaced Banker Training With 25 AI Agents",
-        "How JPMorgan's $5.01 Trillion AI Machine Operates"
+        "How JPMorgan's $5.01 Trillion AI Machine Operates",
+        "Why Your Wealth Advisor Is Getting Replaced By Software"
       ],
       "shorts_ids": [
         "JwHVYYhqr7g",
-        "WbgAdfG5SX8"
+        "WbgAdfG5SX8",
+        "aO5UyipZorw"
       ],
       "publish_at": "2026-12-18T14:00+00:00",
       "shorts_publish_at": [],
@@ -164,12 +174,14 @@
       "cta_done": [
         "JwHVYYhqr7g",
         "MN9Yp094wFw",
-        "WbgAdfG5SX8"
+        "WbgAdfG5SX8",
+        "aO5UyipZorw"
       ],
       "tpl_done": [
         "JwHVYYhqr7g",
         "MN9Yp094wFw",
-        "WbgAdfG5SX8"
+        "WbgAdfG5SX8",
+        "aO5UyipZorw"
       ],
       "stats": {
         "views": 3,

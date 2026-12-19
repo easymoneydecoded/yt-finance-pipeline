@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-19T07:51:58+00:00",
-  "pending": 4,
+  "updated": "2026-12-19T15:15:06+00:00",
+  "pending": 3,
   "items": [
-    {
-      "id": "2026-11-08_s1",
-      "created": "2026-11-08T07:20:33+00:00",
-      "date": "2026-11-08",
-      "asset_id": 723224022,
-      "size": 15385457,
-      "title": "Why Did Institutions Dump 12% of Chip Stocks?",
-      "text": "While retail investors panicked, institutional desks triggered a 12 percent drop in the iShares Semiconductor ETF on Thursday—its worst single trading day since March 2020. The selloff followed Texas governor candidate Gina Hinojosa winning her election on a platform to halt data center construction. That state regulatory shock sent immediate institutional liquidations through artificial intelligence trades, dragging the Nasdaq more than 11 percent below its record high. CNBC reported that historic corrections over the past decade usually see rough selling continue for thirty days, but three months later, the Nasdaq has averaged a 9.41 percent recovery gain from the bottom. Follow for a new market story every day.",
-      "parent_title": "Is Your Tech Portfolio Exposed to This Institutional Insider Dump?",
-      "parent_video_id": "bn75cLm9vuY",
-      "parent_url": "https://youtu.be/bn75cLm9vuY",
-      "tags": [
-        "institutional tech stock plays",
-        "insider semiconductor trading strategy",
-        "nasdaq correction institutional positioning",
-        "tech stock correction strategy 2026",
-        "stock market institutional flows",
-        "semiconductor stock crash analysis",
-        "vix volatility index trading",
-        "fed funds rate stock market impact",
-        "portfolio defense strategy",
-        "market correction vs bear market"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "AuvD48UpMd8",
-          "at": "2026-11-08T15:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7705819051960207383",
-          "at": "2026-11-08T15:16+00:00"
-        }
-      },
-      "youtube_title": "Why Did Institutions Dump 12% of Chip Stocks?"
-    },
     {
       "id": "2026-11-08_s3",
       "created": "2026-11-08T07:20:36+00:00",
@@ -5692,21 +5648,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "aO5UyipZorw",
+          "at": "2026-12-19T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18020014610969953",
+          "at": "2026-12-19T15:14+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b269f74ba685e00fb14e4d0",
+          "at": "2026-12-19T15:15+00:00"
         }
       },
       "asset_id_es": 899971263,
       "title_es": "25 IA REEMPLAZAN ASESORES",
-      "caption_es": "Los grandes bancos están automatizando el asesoramiento financiero. ¿Justifica esto seguir pagando comisiones?"
+      "caption_es": "Los grandes bancos están automatizando el asesoramiento financiero. ¿Justifica esto seguir pagando comisiones?",
+      "youtube_title": "Why Your Wealth Advisor Is Getting Replaced By Software"
     },
     {
       "id": "2026-12-19_s1",
