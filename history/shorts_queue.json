@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T23:13:03+00:00",
-  "pending": 1,
+  "updated": "2026-12-19T07:51:58+00:00",
+  "pending": 4,
   "items": [
     {
       "id": "2026-11-08_s1",
@@ -5707,6 +5707,135 @@
       "asset_id_es": 899971263,
       "title_es": "25 IA REEMPLAZAN ASESORES",
       "caption_es": "Los grandes bancos están automatizando el asesoramiento financiero. ¿Justifica esto seguir pagando comisiones?"
+    },
+    {
+      "id": "2026-12-19_s1",
+      "created": "2026-12-19T07:51:50+00:00",
+      "date": "2026-12-19",
+      "asset_id": 904978942,
+      "size": 13926931,
+      "title": "Why AI is forcing the Fed to keep your mortgage rates high",
+      "text": "Your mortgage rates aren't high because of government spending. New York Fed President John Williams revealed that artificial intelligence investments are creating a persistent demand shock that drives up prices. With thirty-year mortgages at 7.15 percent, tech capital expenditure is acting as a direct tax on your future borrowing costs. Subscribe for more data-driven breakdowns. Follow for a new market story every day.",
+      "parent_title": "Before January, Check Your Mortgage Rate For This AI Trap",
+      "parent_video_id": "M56I-ZoJwoY",
+      "parent_url": "https://youtu.be/M56I-ZoJwoY",
+      "tags": [
+        "New York Fed John Williams AI inflation",
+        "AI driven inflation interest rates",
+        "Fed rate hike AI demand",
+        "sticky inflation 2026",
+        "mortgage rates 2026",
+        "Federal Reserve interest rates",
+        "AI infrastructure economy",
+        "John Williams CNBC",
+        "borrowing costs AI",
+        "consumer prices inflation",
+        "Fed rate decision January",
+        "treasury yield 10 year"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 904979010,
+      "title_es": "HIPOTECAS AL 7,15 %",
+      "caption_es": "La inteligencia artificial está encareciendo tu hipoteca y pocos se están dando cuenta de esto."
+    },
+    {
+      "id": "2026-12-19_s2",
+      "created": "2026-12-19T07:51:54+00:00",
+      "date": "2026-12-19",
+      "asset_id": 904979073,
+      "size": 19419097,
+      "title": "Why your 3.7 percent inflation rate is a trap for your mortgage",
+      "text": "Your 3.7 percent full-year inflation rate is hiding a much bigger problem driven entirely by technology. Full-year inflation sat at 3.7 percent in November, leaving a wide gap in how officials interpret the numbers. While the White House pushes for rate cuts because six-month inflation sits at 1.9 percent, the Federal Reserve is looking at a different culprit entirely. Artificial intelligence data centers are creating massive, persistent demand shocks that push up prices on specialized labor, power, and materials. That is why thirty-year mortgages average 7.15 percent while central bankers keep rates elevated. If tech spending keeps consumer prices high, your borrowing costs are not dropping anytime soon. Follow for a new market story every day.",
+      "parent_title": "Before January, Check Your Mortgage Rate For This AI Trap",
+      "parent_video_id": "M56I-ZoJwoY",
+      "parent_url": "https://youtu.be/M56I-ZoJwoY",
+      "tags": [
+        "New York Fed John Williams AI inflation",
+        "AI driven inflation interest rates",
+        "Fed rate hike AI demand",
+        "sticky inflation 2026",
+        "mortgage rates 2026",
+        "Federal Reserve interest rates",
+        "AI infrastructure economy",
+        "John Williams CNBC",
+        "borrowing costs AI",
+        "consumer prices inflation",
+        "Fed rate decision January",
+        "treasury yield 10 year"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 904979159,
+      "title_es": "HIPOTECAS AL 7,15 %",
+      "caption_es": "La inflación sigue alta por culpa de la inteligencia artificial y tus créditos no van a bajar."
+    },
+    {
+      "id": "2026-12-19_s3",
+      "created": "2026-12-19T07:51:58+00:00",
+      "date": "2026-12-19",
+      "asset_id": 904979250,
+      "size": 15794309,
+      "title": "How AI data centers are forcing a 7.15 percent mortgage rate on you",
+      "text": "Your thirty-year mortgages average 7.15 percent because artificial intelligence server farms are sucking up all the energy in the economy. New York Fed President John Williams told CNBC that AI investments are creating a persistent demand shock that drives up prices. Unlike traditional consumer demand, tech infrastructure requires massive amounts of power and specialized materials, creating a stubborn price floor. The central bank is using higher borrowing costs to squeeze ordinary housing and auto loans to offset the unyielding energy demands of the tech boom. When tech hyperscalers easily absorb higher capital costs, your local housing market takes the hit to fund Wall Street server farms. Follow for a new market story every day.",
+      "parent_title": "Before January, Check Your Mortgage Rate For This AI Trap",
+      "parent_video_id": "M56I-ZoJwoY",
+      "parent_url": "https://youtu.be/M56I-ZoJwoY",
+      "tags": [
+        "New York Fed John Williams AI inflation",
+        "AI driven inflation interest rates",
+        "Fed rate hike AI demand",
+        "sticky inflation 2026",
+        "mortgage rates 2026",
+        "Federal Reserve interest rates",
+        "AI infrastructure economy",
+        "John Williams CNBC",
+        "borrowing costs AI",
+        "consumer prices inflation",
+        "Fed rate decision January",
+        "treasury yield 10 year"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 904979396,
+      "title_es": "HIPOTECAS AL 7,15 %",
+      "caption_es": "La inteligencia artificial encarece tus préstamos y destruye el mercado inmobiliario."
     }
   ]
 }
