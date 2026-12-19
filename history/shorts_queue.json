@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-19T19:19:51+00:00",
-  "pending": 2,
+  "updated": "2026-12-19T19:46:46+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-09_s1",
-      "created": "2026-11-09T07:23:20+00:00",
-      "date": "2026-11-09",
-      "asset_id": 726602893,
-      "size": 16500342,
-      "title": "Warren Buffett vs Wall Street: The $9.6B Buyback Secret",
-      "text": "Berkshire Hathaway just deployed 9.6 billion dollars buying back its own stock in a single quarter. That is more than double the 4.5 billion dollars repurchased in the previous quarter. According to CNBC, this surge happened even though operating profits fell 5.8 percent to 12.705 billion dollars. While insurance underwriting dropped 43 percent, management saw their own stock as the best bargain on the market. Total buybacks for 2026 have now hit 14.4 billion dollars. When smart money accelerates buybacks into falling earnings, they are playing the long game. Follow for a new market story every day.",
-      "parent_title": "Warren Buffett vs Wall Street: How $9.6B Buybacks Expose Market Weakness",
-      "parent_video_id": "1O5PNiL8dhs",
-      "parent_url": "https://youtu.be/1O5PNiL8dhs",
-      "tags": [
-        "Warren Buffett vs Wall Street",
-        "Berkshire Hathaway buybacks",
-        "Warren Buffett cash hoard",
-        "BRK earnings Q3",
-        "Buffett defensive market strategy",
-        "Berkshire Hathaway Q3 earnings",
-        "Greg Abel Berkshire",
-        "Berkshire operating earnings",
-        "stock market rotation",
-        "Warren Buffett stock buybacks"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "lrjIol0iU0k",
-          "at": "2026-11-09T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18054149903811442",
-          "at": "2026-11-09T15:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7706189818119899158",
-          "at": "2026-11-09T15:15+00:00"
-        }
-      },
-      "youtube_title": "Warren Buffett vs Wall Street: How $9.6B Buybacks Expose Market Weakness - Part 1"
-    },
     {
       "id": "2026-11-09_s2",
       "created": "2026-11-09T07:23:22+00:00",
@@ -5709,8 +5664,8 @@
           "at": "2026-12-19T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 2,
+          "status": "failed",
+          "attempts": 3,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
