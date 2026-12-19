@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:15:07+00:00",
+  "updated": "2026-12-19T19:05:14+00:00",
   "n_videos": 81,
   "videos": [
     {
@@ -70,8 +70,12 @@
         8479055,
         5466772
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why AI is forcing the Fed to keep your mortgage rates high"
+      ],
+      "shorts_ids": [
+        "8--nz9mfwOg"
+      ],
       "publish_at": "2026-12-19T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Would you lock in your mortgage rate right now, or are you waiting for the Fed to pivot?",
@@ -81,9 +85,11 @@
       "comment_id": "UgzF-bziDHoCQY2c63x4AaABAg",
       "shorts_commented": [],
       "cta_done": [
+        "8--nz9mfwOg",
         "M56I-ZoJwoY"
       ],
       "tpl_done": [
+        "8--nz9mfwOg",
         "M56I-ZoJwoY"
       ]
     },

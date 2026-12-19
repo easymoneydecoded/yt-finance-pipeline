@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-19T15:15:06+00:00",
-  "pending": 3,
+  "updated": "2026-12-19T19:05:14+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-08_s3",
-      "created": "2026-11-08T07:20:36+00:00",
-      "date": "2026-11-08",
-      "asset_id": 723224118,
-      "size": 13012436,
-      "title": "What Do Institutional Desks Do After an 11% Drop?",
-      "text": "Institutional desks treat a 10 percent drop as a standard correction boundary, and the Nasdaq just closed more than 11 percent below its peak. CNBC data spanning ten correction episodes over the last decade shows smart money selling often continues for one month. However, after six months, the Nasdaq was back in rally mode for every single correction except January 2022. On average, the index gained 9.41 percent after three months and 17.03 percent after six months. While 2022 lost an extra 18.3 percent over six months, the vast majority of institutional selloffs reward patient capital. Follow for a new market story every day.",
-      "parent_title": "Is Your Tech Portfolio Exposed to This Institutional Insider Dump?",
-      "parent_video_id": "bn75cLm9vuY",
-      "parent_url": "https://youtu.be/bn75cLm9vuY",
-      "tags": [
-        "institutional tech stock plays",
-        "insider semiconductor trading strategy",
-        "nasdaq correction institutional positioning",
-        "tech stock correction strategy 2026",
-        "stock market institutional flows",
-        "semiconductor stock crash analysis",
-        "vix volatility index trading",
-        "fed funds rate stock market impact",
-        "portfolio defense strategy",
-        "market correction vs bear market"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "ufr4rvCghd4",
-          "at": "2026-11-08T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18091010870269516",
-          "at": "2026-11-08T23:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7705941940893927446",
-          "at": "2026-11-08T23:15+00:00"
-        }
-      },
-      "youtube_title": "What Do Institutional Desks Do After an 11% Drop?"
-    },
     {
       "id": "2026-11-09_s1",
       "created": "2026-11-09T07:23:20+00:00",
@@ -5698,21 +5653,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "8--nz9mfwOg",
+          "at": "2026-12-19T19:04+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18668056201056337",
+          "at": "2026-12-19T19:05+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b26d56575c0437ce058473a",
+          "at": "2026-12-19T19:05+00:00"
         }
       },
       "asset_id_es": 904979010,
       "title_es": "HIPOTECAS AL 7,15 %",
-      "caption_es": "La inteligencia artificial está encareciendo tu hipoteca y pocos se están dando cuenta de esto."
+      "caption_es": "La inteligencia artificial está encareciendo tu hipoteca y pocos se están dando cuenta de esto.",
+      "youtube_title": "Why AI is forcing the Fed to keep your mortgage rates high"
     },
     {
       "id": "2026-12-19_s2",
