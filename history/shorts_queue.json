@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-19T23:14:56+00:00",
-  "pending": 1,
+  "updated": "2026-12-20T01:51:03+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-09_s2",
-      "created": "2026-11-09T07:23:22+00:00",
-      "date": "2026-11-09",
-      "asset_id": 726602957,
-      "size": 14637939,
-      "title": "Warren Buffett vs Wall Street: Inside the $377B Cash Hoard",
-      "text": "Berkshire Hathaway's total cash balance just expanded to 377.435 billion dollars in the third quarter. That is up 3 percent from 365.514 billion dollars in the second quarter. But according to CNBC reports, excluding utility cash and T-bill payables leaves net cash at 352.3 billion dollars. Even after deploying 9.6 billion dollars into share buybacks, their top stock holdings remained unchanged with Apple, Alphabet, and Bank of America leading the portfolio. Holding over 350 billion dollars in clean cash allows Berkshire to survive any market shock. Follow for a new market story every day.",
-      "parent_title": "Warren Buffett vs Wall Street: How $9.6B Buybacks Expose Market Weakness",
-      "parent_video_id": "1O5PNiL8dhs",
-      "parent_url": "https://youtu.be/1O5PNiL8dhs",
-      "tags": [
-        "Warren Buffett vs Wall Street",
-        "Berkshire Hathaway buybacks",
-        "Warren Buffett cash hoard",
-        "BRK earnings Q3",
-        "Buffett defensive market strategy",
-        "Berkshire Hathaway Q3 earnings",
-        "Greg Abel Berkshire",
-        "Berkshire operating earnings",
-        "stock market rotation",
-        "Warren Buffett stock buybacks"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "s3q_Oo7-uTM",
-          "at": "2026-11-09T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18132369589694126",
-          "at": "2026-11-09T19:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7706251314435016726",
-          "at": "2026-11-09T19:14+00:00"
-        }
-      },
-      "youtube_title": "Warren Buffett vs Wall Street: How $9.6B Buybacks Expose Market Weakness - Part 2"
-    },
     {
       "id": "2026-11-09_s3",
       "created": "2026-11-09T07:23:24+00:00",
@@ -5713,9 +5668,11 @@
           "at": "2026-12-19T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18174667510479811",
+          "at": "2026-12-20T01:51+00:00"
         },
         "tiktok": {
           "status": "done",
