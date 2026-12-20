@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T19:15:42+00:00",
-  "pending": 2,
+  "updated": "2026-12-20T19:16:50+00:00",
+  "pending": 1,
   "items": [
     {
       "id": "2026-11-10_s1",
@@ -5667,21 +5667,24 @@
       "platforms": {
         "youtube": {
           "status": "done",
-          "attempts": 0,
+          "attempts": 1,
           "id": "NjpL-GPxNUw",
-          "at": "2026-12-20T19:14+00:00"
+          "at": "2026-12-20T19:14+00:00",
+          "last_error": "descarga: 404 Client Error: Not Found for url: https://api.github.com/repos/easymoneydecoded/yt-finance-pipeline/releases/assets/909512594"
         },
         "instagram": {
           "status": "done",
-          "attempts": 0,
+          "attempts": 1,
           "id": "18162472159522761",
-          "at": "2026-12-20T19:15+00:00"
+          "at": "2026-12-20T19:15+00:00",
+          "last_error": "descarga: 404 Client Error: Not Found for url: https://api.github.com/repos/easymoneydecoded/yt-finance-pipeline/releases/assets/909512594"
         },
         "tiktok": {
           "status": "done",
-          "attempts": 0,
+          "attempts": 1,
           "id": "zernio:6b282956342132aeeaa59b35",
-          "at": "2026-12-20T19:15+00:00"
+          "at": "2026-12-20T19:15+00:00",
+          "last_error": "descarga: 404 Client Error: Not Found for url: https://api.github.com/repos/easymoneydecoded/yt-finance-pipeline/releases/assets/909512594"
         }
       },
       "asset_id_es": 909512696,
@@ -5720,9 +5723,11 @@
           "at": "2026-12-20T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18129734623941400",
+          "at": "2026-12-20T19:16+00:00"
         },
         "tiktok": {
           "status": "done",
