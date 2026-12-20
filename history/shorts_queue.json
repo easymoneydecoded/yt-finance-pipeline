@@ -1,101 +1,7 @@
 {
-  "updated": "2026-12-20T19:16:50+00:00",
-  "pending": 1,
+  "updated": "2026-12-20T23:12:16+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-10_s1",
-      "created": "2026-11-10T07:48:14+00:00",
-      "date": "2026-11-10",
-      "asset_id": 730575279,
-      "size": 16352819,
-      "title": "Why Short Sellers Are Targeting Nvidia Chip Routing",
-      "text": "Short sellers claim the biggest AI trade on the planet has a massive leak nobody is talking about. Culper Research is doubling down on allegations of illicit chip routing that bypass federal export controls. With the Nasdaq 100 trading at 27,907.63, institutional desks are quietly hedging against regulatory shocks. Check your tech holdings for export exposure before the probe widens. Short sellers claim the biggest AI trade on the planet has a massive leak nobody is talking about. Follow for a new market story every day.",
-      "parent_title": "Culper Research Just Exposed This Hidden Nvidia Chip Leak",
-      "parent_video_id": "Qn731-EmEMU",
-      "parent_url": "https://youtu.be/Qn731-EmEMU",
-      "tags": [
-        "Nvidia chip short seller",
-        "Culper Research Nvidia scandal",
-        "AI chip export controls",
-        "tech stock risk 2026",
-        "Nasdaq 100",
-        "Nvidia export ban",
-        "short seller report",
-        "AI hardware compliance",
-        "tech portfolio risk",
-        "semiconductor routing probe",
-        "Wall Street short interest",
-        "market regulatory exposure"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "z_8oRXd28mQ",
-          "at": "2026-11-10T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17922319725240118",
-          "at": "2026-11-10T15:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7706561002846717974",
-          "at": "2026-11-10T15:15+00:00"
-        }
-      },
-      "youtube_title": "Why Short Sellers Are Targeting Nvidia Chip Routing"
-    },
-    {
-      "id": "2026-11-10_s2",
-      "created": "2026-11-10T07:48:16+00:00",
-      "date": "2026-11-10",
-      "asset_id": 730575359,
-      "size": 13729369,
-      "title": "How Export Controls Threaten Your Tech Portfolio",
-      "text": "As the 10-year Treasury yield climbs to 4.86, capital is becoming too expensive to park in high-risk names with unresolved regulatory overhangs. Compliance failures in semiconductor routing expose tech giants to sudden enforcement actions. Markets are beginning to price in the fallout while the VIX sits at 19.92. Verify your risk exposure today. As the 10-year Treasury yield climbs to 4.86, capital is becoming too expensive to park in high-risk names. Follow for a new market story every day.",
-      "parent_title": "Culper Research Just Exposed This Hidden Nvidia Chip Leak",
-      "parent_video_id": "Qn731-EmEMU",
-      "parent_url": "https://youtu.be/Qn731-EmEMU",
-      "tags": [
-        "Nvidia chip short seller",
-        "Culper Research Nvidia scandal",
-        "AI chip export controls",
-        "tech stock risk 2026",
-        "Nasdaq 100",
-        "Nvidia export ban",
-        "short seller report",
-        "AI hardware compliance",
-        "tech portfolio risk",
-        "semiconductor routing probe",
-        "Wall Street short interest",
-        "market regulatory exposure"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "Vx3as9MKT3I",
-          "at": "2026-11-10T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18054249989602646",
-          "at": "2026-11-10T19:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "solo-telegram",
-          "at": "2026-11-10T19:12+00:00"
-        }
-      },
-      "youtube_title": "How Export Controls Threaten Your Tech Portfolio"
-    },
     {
       "id": "2026-11-10_s3",
       "created": "2026-11-10T07:48:18+00:00",
@@ -5766,21 +5672,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "MuUSB3LWj4U",
+          "at": "2026-12-20T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18124720664069505",
+          "at": "2026-12-20T23:12+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2860ca93f8f4c23f407711",
+          "at": "2026-12-20T23:12+00:00"
         }
       },
       "asset_id_es": 909512949,
       "title_es": "MEDICAID: MULTAS DE HASTA 5 AÑOS",
-      "caption_es": "Cuidado con vender tu casa barata a familiares. Las nuevas reglas de Medicaid te pueden negar asistencia médica."
+      "caption_es": "Cuidado con vender tu casa barata a familiares. Las nuevas reglas de Medicaid te pueden negar asistencia médica.",
+      "youtube_title": "Why Medicaid Look-Back Periods Target Family Real Estate Deals"
     }
   ]
 }
