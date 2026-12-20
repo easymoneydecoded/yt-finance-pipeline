@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-20T15:15:00+00:00",
-  "pending": 3,
+  "updated": "2026-12-20T19:15:42+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-09_s3",
-      "created": "2026-11-09T07:23:24+00:00",
-      "date": "2026-11-09",
-      "asset_id": 726603026,
-      "size": 11845778,
-      "title": "Warren Buffett vs Wall Street: How Berkshire Beats the S&P 500",
-      "text": "Berkshire Hathaway Class A shares jumped over 12 percent in the past month while the S&P 500 dropped 5.5 percent. CNBC data shows Berkshire is up 13 percent year to date, comfortably beating the broader market's 7.8 percent gain. Even though overall quarterly earnings fell 28 percent to 22.112 billion dollars, investors ran to Berkshire's cash flow stability. With 10 Year Treasury yields at 4.86 percent, market capital is leaving risky tech stocks and returning to fundamental cash value. Follow for a new market story every day.",
-      "parent_title": "Warren Buffett vs Wall Street: How $9.6B Buybacks Expose Market Weakness",
-      "parent_video_id": "1O5PNiL8dhs",
-      "parent_url": "https://youtu.be/1O5PNiL8dhs",
-      "tags": [
-        "Warren Buffett vs Wall Street",
-        "Berkshire Hathaway buybacks",
-        "Warren Buffett cash hoard",
-        "BRK earnings Q3",
-        "Buffett defensive market strategy",
-        "Berkshire Hathaway Q3 earnings",
-        "Greg Abel Berkshire",
-        "Berkshire operating earnings",
-        "stock market rotation",
-        "Warren Buffett stock buybacks"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "gx6FRRNIO88",
-          "at": "2026-11-09T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18132156295699265",
-          "at": "2026-11-09T23:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7706313187767453698",
-          "at": "2026-11-09T23:14+00:00"
-        }
-      },
-      "youtube_title": "Warren Buffett vs Wall Street: How $9.6B Buybacks Expose Market Weakness - Part 3"
-    },
     {
       "id": "2026-11-10_s1",
       "created": "2026-11-10T07:48:14+00:00",
@@ -5687,6 +5642,54 @@
       "youtube_title": "How AI data centers are forcing a 7.15 percent mortgage rate on you"
     },
     {
+      "id": "2026-12-20_s2",
+      "created": "2026-12-20T07:18:05+00:00",
+      "date": "2026-12-20",
+      "asset_id": 909512594,
+      "size": 8834485,
+      "title": "Buying your family home below market value while your parents are alive",
+      "text": "Buying your family home below market value while your parents are alive sounds like a generous shortcut. But you lose the step up in basis you would get through standard inheritance. You inherit their low historical cost basis instead. When you eventually sell that property, your capital gains tax bill will wipe out any savings you made on the purchase price. Check your tax basis before signing any deeds. Subscribe to protect your future inheritance. Follow for a new market story every day.",
+      "parent_title": "$114,250: New 2026 New York DHS Medicaid Clawback Penalties",
+      "parent_video_id": "gZKDon0n1n4",
+      "parent_url": "https://youtu.be/gZKDon0n1n4",
+      "tags": [
+        "New York DHS Medicaid clawback 2026",
+        "discounted family home sale trap",
+        "Medicaid look back period property transfer",
+        "intrafamily real estate transfer risk",
+        "mortgage rates 2026",
+        "inheritance tax traps",
+        "family real estate transfer",
+        "selling home to children below market value",
+        "long term care asset protection",
+        "real estate tax strategy"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "done",
+          "attempts": 0,
+          "id": "NjpL-GPxNUw",
+          "at": "2026-12-20T19:14+00:00"
+        },
+        "instagram": {
+          "status": "done",
+          "attempts": 0,
+          "id": "18162472159522761",
+          "at": "2026-12-20T19:15+00:00"
+        },
+        "tiktok": {
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b282956342132aeeaa59b35",
+          "at": "2026-12-20T19:15+00:00"
+        }
+      },
+      "asset_id_es": 909512696,
+      "title_es": "PIERDES HASTA UN 40 %",
+      "caption_es": "Cuidado con comprar propiedades a tus padres antes de heredarlas. El impuesto puede destruirte.",
+      "youtube_title": "Buying your family home below market value while your parents are alive"
+    },
+    {
       "id": "2026-12-20_s1",
       "created": "2026-12-20T07:18:01+00:00",
       "date": "2026-12-20",
@@ -5718,7 +5721,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -5732,47 +5735,6 @@
       "title_es": "114.250 DÓLARES DE MULTA POR CASA",
       "caption_es": "Cuidado con las nuevas normas de Nueva York: vender la casa de tus padres barata puede costarte una fortuna en multas de Medicaid.",
       "youtube_title": "$114,250: New 2026 New York DHS Medicaid Clawback Penalties - Part 1"
-    },
-    {
-      "id": "2026-12-20_s2",
-      "created": "2026-12-20T07:18:05+00:00",
-      "date": "2026-12-20",
-      "asset_id": 909512594,
-      "size": 8834485,
-      "title": "Buying your family home below market value while your parents are alive",
-      "text": "Buying your family home below market value while your parents are alive sounds like a generous shortcut. But you lose the step up in basis you would get through standard inheritance. You inherit their low historical cost basis instead. When you eventually sell that property, your capital gains tax bill will wipe out any savings you made on the purchase price. Check your tax basis before signing any deeds. Subscribe to protect your future inheritance. Follow for a new market story every day.",
-      "parent_title": "$114,250: New 2026 New York DHS Medicaid Clawback Penalties",
-      "parent_video_id": "gZKDon0n1n4",
-      "parent_url": "https://youtu.be/gZKDon0n1n4",
-      "tags": [
-        "New York DHS Medicaid clawback 2026",
-        "discounted family home sale trap",
-        "Medicaid look back period property transfer",
-        "intrafamily real estate transfer risk",
-        "mortgage rates 2026",
-        "inheritance tax traps",
-        "family real estate transfer",
-        "selling home to children below market value",
-        "long term care asset protection",
-        "real estate tax strategy"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "instagram": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "tiktok": {
-          "status": "pending",
-          "attempts": 0
-        }
-      },
-      "asset_id_es": 909512696,
-      "title_es": "PIERDES HASTA UN 40 %",
-      "caption_es": "Cuidado con comprar propiedades a tus padres antes de heredarlas. El impuesto puede destruirte."
     },
     {
       "id": "2026-12-20_s3",
