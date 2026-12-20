@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:18:09+00:00",
+  "updated": "2026-12-20T15:15:00+00:00",
   "pending": 3,
   "items": [
     {
@@ -5711,21 +5711,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "sHUEXJex4GM",
+          "at": "2026-12-20T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b27f0f070c1c8f5fb00549e",
+          "at": "2026-12-20T15:15+00:00"
         }
       },
       "asset_id_es": 909512505,
       "title_es": "114.250 DÓLARES DE MULTA POR CASA",
-      "caption_es": "Cuidado con las nuevas normas de Nueva York: vender la casa de tus padres barata puede costarte una fortuna en multas de Medicaid."
+      "caption_es": "Cuidado con las nuevas normas de Nueva York: vender la casa de tus padres barata puede costarte una fortuna en multas de Medicaid.",
+      "youtube_title": "$114,250: New 2026 New York DHS Medicaid Clawback Penalties - Part 1"
     },
     {
       "id": "2026-12-20_s2",

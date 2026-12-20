@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:18:09+00:00",
+  "updated": "2026-12-20T15:15:01+00:00",
   "n_videos": 82,
   "videos": [
     {
@@ -65,14 +65,28 @@
         8061614,
         8426322
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "$114,250: New 2026 New York DHS Medicaid Clawback Penalties - Part 1"
+      ],
+      "shorts_ids": [
+        "sHUEXJex4GM"
+      ],
       "publish_at": "2026-12-20T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Has your family reviewed the new 2026 state-level Medicaid look-back guidelines before executing any property transfers?",
       "playlist": "Housing & Mortgages",
       "quality": 8.1,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgwrCnikpktjUKEt5214AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "gZKDon0n1n4",
+        "sHUEXJex4GM"
+      ],
+      "tpl_done": [
+        "gZKDon0n1n4",
+        "sHUEXJex4GM"
+      ]
     },
     {
       "date": "2026-12-19",
