@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T01:51:03+00:00",
-  "pending": 0,
+  "updated": "2026-12-20T07:18:09+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-09_s3",
@@ -5685,6 +5685,129 @@
       "title_es": "HIPOTECAS AL 7,15 %",
       "caption_es": "La inteligencia artificial encarece tus préstamos y destruye el mercado inmobiliario.",
       "youtube_title": "How AI data centers are forcing a 7.15 percent mortgage rate on you"
+    },
+    {
+      "id": "2026-12-20_s1",
+      "created": "2026-12-20T07:18:01+00:00",
+      "date": "2026-12-20",
+      "asset_id": 909512364,
+      "size": 10565901,
+      "title": "$114,250 New York Medicaid Clawback Penalty Explained",
+      "text": "Under updated 2026 New York Department of Health rules, selling your parents' home at a discount triggers an average $114,250 Medicaid clawback penalty. State look-back audits treat that price difference as an uncompensated transfer of assets. If your parents need medical care, the state will deny coverage for 19.4 months. You saved on the purchase price, but you inherited a massive financial penalty. Subscribe for more structural wealth breakdowns. Follow for a new market story every day.",
+      "parent_title": "$114,250: New 2026 New York DHS Medicaid Clawback Penalties",
+      "parent_video_id": "gZKDon0n1n4",
+      "parent_url": "https://youtu.be/gZKDon0n1n4",
+      "tags": [
+        "New York DHS Medicaid clawback 2026",
+        "discounted family home sale trap",
+        "Medicaid look back period property transfer",
+        "intrafamily real estate transfer risk",
+        "mortgage rates 2026",
+        "inheritance tax traps",
+        "family real estate transfer",
+        "selling home to children below market value",
+        "long term care asset protection",
+        "real estate tax strategy"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 909512505,
+      "title_es": "114.250 DÓLARES DE MULTA POR CASA",
+      "caption_es": "Cuidado con las nuevas normas de Nueva York: vender la casa de tus padres barata puede costarte una fortuna en multas de Medicaid."
+    },
+    {
+      "id": "2026-12-20_s2",
+      "created": "2026-12-20T07:18:05+00:00",
+      "date": "2026-12-20",
+      "asset_id": 909512594,
+      "size": 8834485,
+      "title": "Buying your family home below market value while your parents are alive",
+      "text": "Buying your family home below market value while your parents are alive sounds like a generous shortcut. But you lose the step up in basis you would get through standard inheritance. You inherit their low historical cost basis instead. When you eventually sell that property, your capital gains tax bill will wipe out any savings you made on the purchase price. Check your tax basis before signing any deeds. Subscribe to protect your future inheritance. Follow for a new market story every day.",
+      "parent_title": "$114,250: New 2026 New York DHS Medicaid Clawback Penalties",
+      "parent_video_id": "gZKDon0n1n4",
+      "parent_url": "https://youtu.be/gZKDon0n1n4",
+      "tags": [
+        "New York DHS Medicaid clawback 2026",
+        "discounted family home sale trap",
+        "Medicaid look back period property transfer",
+        "intrafamily real estate transfer risk",
+        "mortgage rates 2026",
+        "inheritance tax traps",
+        "family real estate transfer",
+        "selling home to children below market value",
+        "long term care asset protection",
+        "real estate tax strategy"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 909512696,
+      "title_es": "PIERDES HASTA UN 40 %",
+      "caption_es": "Cuidado con comprar propiedades a tus padres antes de heredarlas. El impuesto puede destruirte."
+    },
+    {
+      "id": "2026-12-20_s3",
+      "created": "2026-12-20T07:18:09+00:00",
+      "date": "2026-12-20",
+      "asset_id": 909512812,
+      "size": 11852732,
+      "title": "Why Medicaid Look-Back Periods Target Family Real Estate Deals",
+      "text": "Selling a family home below market value triggers strict government review windows under 2026 guidelines. State Medicaid agencies audit financial transactions to ensure assets were not given away to avoid nursing home costs. That discount you received becomes a severe penalty that delays medical assistance when your family needs it most. Real estate kindness requires legal foresight. Subscribe for unfiltered financial truths every week. Follow for a new market story every day.",
+      "parent_title": "$114,250: New 2026 New York DHS Medicaid Clawback Penalties",
+      "parent_video_id": "gZKDon0n1n4",
+      "parent_url": "https://youtu.be/gZKDon0n1n4",
+      "tags": [
+        "New York DHS Medicaid clawback 2026",
+        "discounted family home sale trap",
+        "Medicaid look back period property transfer",
+        "intrafamily real estate transfer risk",
+        "mortgage rates 2026",
+        "inheritance tax traps",
+        "family real estate transfer",
+        "selling home to children below market value",
+        "long term care asset protection",
+        "real estate tax strategy"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 909512949,
+      "title_es": "MEDICAID: MULTAS DE HASTA 5 AÑOS",
+      "caption_es": "Cuidado con vender tu casa barata a familiares. Las nuevas reglas de Medicaid te pueden negar asistencia médica."
     }
   ]
 }
