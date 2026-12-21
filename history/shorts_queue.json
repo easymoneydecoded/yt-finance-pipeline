@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-21T22:34:01+00:00",
-  "pending": 1,
+  "updated": "2026-12-21T23:12:07+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-11_s2",
-      "created": "2026-11-11T08:00:04+00:00",
-      "date": "2026-11-11",
-      "asset_id": 734666365,
-      "size": 16772372,
-      "title": "Inside Alibaba's New Zhenwu V900 AI Chip",
-      "text": "Alibaba's new Zhenwu V900 AI chip delivers three times the performance of its predecessor, the Zhenwu M890. Developed by semiconductor subsidiary T-Head, this homegrown processor is designed to bypass tightening U.S. restrictions. With Alibaba filing confidentially on Sept. 11 to list T-Head in Hong Kong, the race for domestic semiconductor dominance is heating up. Check your tech portfolio for international chip exposure today, and subscribe to stay ahead of Wall Street. Follow for a new market story every day.",
-      "parent_title": "Alibaba Just Filed To List Its Nvidia Chip Rival",
-      "parent_video_id": "mr-EPOBoIdk",
-      "parent_url": "https://youtu.be/mr-EPOBoIdk",
-      "tags": [
-        "Alibaba T-Head",
-        "Nvidia chip rival",
-        "Hong Kong stock exchange",
-        "semiconductor market share",
-        "Alibaba stock",
-        "NVDA stock",
-        "Chinese tech stocks",
-        "Alibaba AI chip",
-        "semiconductor news",
-        "Wall Street analysis"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "zu1GWa_1c1I",
-          "at": "2026-11-11T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18116617982032861",
-          "at": "2026-11-11T19:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7706993529800837142",
-          "at": "2026-11-11T19:14+00:00"
-        }
-      },
-      "youtube_title": "Inside Alibaba's New Zhenwu V900 AI Chip"
-    },
     {
       "id": "2026-11-11_s3",
       "created": "2026-11-11T08:00:06+00:00",
@@ -5731,21 +5686,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "yu8FPO7eGTU",
+          "at": "2026-12-21T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18132890597301334",
+          "at": "2026-12-21T23:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b29b24345bf2267bf7b6d4d",
+          "at": "2026-12-21T23:12+00:00"
         }
       },
       "asset_id_es": 914604394,
       "title_es": "GIRO HISTÓRICO: VOTO 7-2",
-      "caption_es": "El Banco de Japón sube tipos y amenaza la liquidez global. Protege tus fondos indexados antes de que sea tarde."
+      "caption_es": "El Banco de Japón sube tipos y amenaza la liquidez global. Protege tus fondos indexados antes de que sea tarde.",
+      "youtube_title": "How Tokyo's Central Bank Drains US Portfolios"
     }
   ]
 }
