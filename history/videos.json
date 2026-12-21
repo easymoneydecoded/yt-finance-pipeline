@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:34:19+00:00",
+  "updated": "2026-12-21T15:14:57+00:00",
   "n_videos": 83,
   "videos": [
     {
@@ -69,14 +69,28 @@
         10320500,
         10142349
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why Japan's 1,500 BPS Rate Hike Threatens Your Stocks"
+      ],
+      "shorts_ids": [
+        "gDWANcvT_NY"
+      ],
       "publish_at": "2026-12-21T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you adjusting your retirement portfolio exposure following global rate hikes, or holding steady?",
       "playlist": "Retirement & Your 401k",
       "quality": 7.1,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "Ugwz8uoAc320A5LhH-Z4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "gDWANcvT_NY",
+        "yEHKc0P7og4"
+      ],
+      "tpl_done": [
+        "gDWANcvT_NY",
+        "yEHKc0P7og4"
+      ]
     },
     {
       "date": "2026-12-20",

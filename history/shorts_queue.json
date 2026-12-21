@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:34:19+00:00",
+  "updated": "2026-12-21T15:14:56+00:00",
   "pending": 3,
   "items": [
     {
@@ -5722,21 +5722,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "gDWANcvT_NY",
+          "at": "2026-12-21T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b29426646930095c3566459",
+          "at": "2026-12-21T15:14+00:00"
         }
       },
       "asset_id_es": 914603845,
       "title_es": "JAPÓN SUBE TIPOS AL 1,5 %",
-      "caption_es": "El giro monetario en Japón sacude los mercados globales y afecta directamente a tus inversiones."
+      "caption_es": "El giro monetario en Japón sacude los mercados globales y afecta directamente a tus inversiones.",
+      "youtube_title": "Why Japan's 1,500 BPS Rate Hike Threatens Your Stocks"
     },
     {
       "id": "2026-12-21_s2",
