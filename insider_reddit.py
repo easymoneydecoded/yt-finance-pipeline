@@ -163,7 +163,12 @@ def mark_sent(key: str) -> None:
 
 
 def week_key(kind: str) -> str:
-    return f"{date.today():%G-W%V}-{kind}"
+    """Clave por el dia programado del post (el domingo o el miercoles mas reciente), no por la semana de hoy:
+    GitHub a veces lanza el cron del domingo con horas de retraso, ya en lunes, y con la semana ISO eso
+    gastaba la marca de la semana siguiente y el domingo siguiente no salia nada (13 y 20 de diciembre de 2026)."""
+    target = 2 if kind == "wednesday" else 6   # lunes=0 ... domingo=6
+    today = date.today()
+    return f"{today - timedelta(days=(today.weekday() - target) % 7):%Y-%m-%d}-{kind}"
 
 
 def main(preview: bool = False) -> None:

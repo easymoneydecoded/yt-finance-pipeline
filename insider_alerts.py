@@ -666,7 +666,8 @@ def performance_text(events: list[dict]) -> str | None:
 def performance() -> None:
     """Domingo: balance de los avisos en el canal premium (una vez por semana)."""
     state = load_state()
-    week = datetime.now(ET_TZ).strftime("%G-W%V")
+    now = datetime.now(ET_TZ)   # clave = el domingo al que toca (el cron del domingo a veces llega ya en lunes)
+    week = (now - timedelta(days=(now.weekday() + 1) % 7)).strftime("%Y-%m-%d")
     if week in state.setdefault("performance", []) and not DRY_RUN:
         print(f"El balance de la semana {week} ya se publico")
         return
