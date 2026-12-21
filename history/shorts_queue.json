@@ -1,54 +1,7 @@
 {
-  "updated": "2026-12-21T15:14:56+00:00",
-  "pending": 3,
+  "updated": "2026-12-21T19:18:25+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-10_s3",
-      "created": "2026-11-10T07:48:18+00:00",
-      "date": "2026-11-10",
-      "asset_id": 730575462,
-      "size": 14637283,
-      "title": "What the VIX Is Telling You About Tech Stocks",
-      "text": "With the VIX resting at 19.92, implied volatility remains low enough for institutional players to buy downside protection cheaply. Culper Research claims secondary distribution networks are routing advanced processors past export controls. When enforcement steps in, the valuation multiple compression will hit unprotected portfolios. With the VIX resting at 19.92, implied volatility remains low enough for protection. Follow for a new market story every day.",
-      "parent_title": "Culper Research Just Exposed This Hidden Nvidia Chip Leak",
-      "parent_video_id": "Qn731-EmEMU",
-      "parent_url": "https://youtu.be/Qn731-EmEMU",
-      "tags": [
-        "Nvidia chip short seller",
-        "Culper Research Nvidia scandal",
-        "AI chip export controls",
-        "tech stock risk 2026",
-        "Nasdaq 100",
-        "Nvidia export ban",
-        "short seller report",
-        "AI hardware compliance",
-        "tech portfolio risk",
-        "semiconductor routing probe",
-        "Wall Street short interest",
-        "market regulatory exposure"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "FliWPIaOzWs",
-          "at": "2026-11-10T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18033539216681519",
-          "at": "2026-11-10T23:11+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7706684174706673686",
-          "at": "2026-11-10T23:14+00:00"
-        }
-      },
-      "youtube_title": "What the VIX Is Telling You About Tech Stocks"
-    },
     {
       "id": "2026-11-11_s1",
       "created": "2026-11-11T08:00:01+00:00",
@@ -5696,6 +5649,56 @@
       "youtube_title": "Why Medicaid Look-Back Periods Target Family Real Estate Deals"
     },
     {
+      "id": "2026-12-21_s2",
+      "created": "2026-12-21T07:34:15+00:00",
+      "date": "2026-12-21",
+      "asset_id": 914603982,
+      "size": 9286601,
+      "title": "The Currency Trap Behind Japan's 31-Year High",
+      "text": "The yen is hovering around 161 to the dollar in intervention territory. Following the rate decision, the 10-year yield for Japanese Government Bonds climbed to 2.707%. Economists project further rate hikes in 2027 until monetary policy reaches a neutral stance. As the yen strengthens, foreign capital flees US tech stocks and returns to Japan. Check your 401k holdings for global liquidity exposure today. Follow for a new market story every day.",
+      "parent_title": "The 1,500 BPS RATE SHOCK That Just Broke Global Markets",
+      "parent_video_id": "yEHKc0P7og4",
+      "parent_url": "https://youtu.be/yEHKc0P7og4",
+      "tags": [
+        "Japan interest rates 2027",
+        "global liquidity crunch",
+        "401k portfolio risk",
+        "central bank rate hike",
+        "Bank of Japan",
+        "core inflation",
+        "S&P 500",
+        "Nasdaq 100",
+        "retirement account risk",
+        "monetary policy shift",
+        "capital flows",
+        "global equity funds"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "done",
+          "attempts": 0,
+          "id": "ktltylu68Ao",
+          "at": "2026-12-21T19:14+00:00"
+        },
+        "instagram": {
+          "status": "done",
+          "attempts": 0,
+          "id": "17993680344092958",
+          "at": "2026-12-21T19:18+00:00"
+        },
+        "tiktok": {
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b297b7da437f8365e126563",
+          "at": "2026-12-21T19:18+00:00"
+        }
+      },
+      "asset_id_es": 914604099,
+      "title_es": "EL YEN A 161",
+      "caption_es": "El yen en zona de intervención y el mercado reacciona. ¿Estás preparado?",
+      "youtube_title": "The Currency Trap Behind Japan's 31-Year High"
+    },
+    {
       "id": "2026-12-21_s1",
       "created": "2026-12-21T07:34:12+00:00",
       "date": "2026-12-21",
@@ -5729,7 +5732,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -5743,49 +5746,6 @@
       "title_es": "JAPÓN SUBE TIPOS AL 1,5 %",
       "caption_es": "El giro monetario en Japón sacude los mercados globales y afecta directamente a tus inversiones.",
       "youtube_title": "Why Japan's 1,500 BPS Rate Hike Threatens Your Stocks"
-    },
-    {
-      "id": "2026-12-21_s2",
-      "created": "2026-12-21T07:34:15+00:00",
-      "date": "2026-12-21",
-      "asset_id": 914603982,
-      "size": 9286601,
-      "title": "The Currency Trap Behind Japan's 31-Year High",
-      "text": "The yen is hovering around 161 to the dollar in intervention territory. Following the rate decision, the 10-year yield for Japanese Government Bonds climbed to 2.707%. Economists project further rate hikes in 2027 until monetary policy reaches a neutral stance. As the yen strengthens, foreign capital flees US tech stocks and returns to Japan. Check your 401k holdings for global liquidity exposure today. Follow for a new market story every day.",
-      "parent_title": "The 1,500 BPS RATE SHOCK That Just Broke Global Markets",
-      "parent_video_id": "yEHKc0P7og4",
-      "parent_url": "https://youtu.be/yEHKc0P7og4",
-      "tags": [
-        "Japan interest rates 2027",
-        "global liquidity crunch",
-        "401k portfolio risk",
-        "central bank rate hike",
-        "Bank of Japan",
-        "core inflation",
-        "S&P 500",
-        "Nasdaq 100",
-        "retirement account risk",
-        "monetary policy shift",
-        "capital flows",
-        "global equity funds"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "instagram": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "tiktok": {
-          "status": "pending",
-          "attempts": 0
-        }
-      },
-      "asset_id_es": 914604099,
-      "title_es": "EL YEN A 161",
-      "caption_es": "El yen en zona de intervención y el mercado reacciona. ¿Estás preparado?"
     },
     {
       "id": "2026-12-21_s3",
