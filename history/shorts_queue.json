@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-21T19:18:25+00:00",
-  "pending": 2,
+  "updated": "2026-12-21T22:34:01+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-11_s1",
-      "created": "2026-11-11T08:00:01+00:00",
-      "date": "2026-11-11",
-      "asset_id": 734666330,
-      "size": 13220458,
-      "title": "Alibaba just filed confidentially to list its Nvidia chip rival T-Head on",
-      "text": "Alibaba just filed confidentially to list its Nvidia chip rival T-Head on the Hong Kong Stock Exchange. While Wall Street ignores the move, Alibaba is pushing forward with its homegrown semiconductor strategy despite a 29% year-to-date stock drop. As U.S. export restrictions tighten, Chinese tech giants are spinning off captive hardware units. Watch how this domestic contender changes global chip competition, and subscribe for more deep dives into market shifts. Follow for a new market story every day.",
-      "parent_title": "Alibaba Just Filed To List Its Nvidia Chip Rival",
-      "parent_video_id": "mr-EPOBoIdk",
-      "parent_url": "https://youtu.be/mr-EPOBoIdk",
-      "tags": [
-        "Alibaba T-Head",
-        "Nvidia chip rival",
-        "Hong Kong stock exchange",
-        "semiconductor market share",
-        "Alibaba stock",
-        "NVDA stock",
-        "Chinese tech stocks",
-        "Alibaba AI chip",
-        "semiconductor news",
-        "Wall Street analysis"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "rz_wI__Arrs",
-          "at": "2026-11-11T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18415920358090938",
-          "at": "2026-11-11T15:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7706931774475601942",
-          "at": "2026-11-11T15:14+00:00"
-        }
-      },
-      "youtube_title": "Alibaba Just Filed To List Its Nvidia Chip Rival - Part 1"
-    },
     {
       "id": "2026-11-11_s2",
       "created": "2026-11-11T08:00:04+00:00",
@@ -5731,9 +5686,11 @@
           "at": "2026-12-21T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18103714934213563",
+          "at": "2026-12-21T22:34+00:00"
         },
         "tiktok": {
           "status": "done",
