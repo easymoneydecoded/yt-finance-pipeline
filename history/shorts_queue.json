@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T23:12:16+00:00",
-  "pending": 0,
+  "updated": "2026-12-21T07:34:19+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-10_s3",
@@ -5694,6 +5694,135 @@
       "title_es": "MEDICAID: MULTAS DE HASTA 5 AÑOS",
       "caption_es": "Cuidado con vender tu casa barata a familiares. Las nuevas reglas de Medicaid te pueden negar asistencia médica.",
       "youtube_title": "Why Medicaid Look-Back Periods Target Family Real Estate Deals"
+    },
+    {
+      "id": "2026-12-21_s1",
+      "created": "2026-12-21T07:34:12+00:00",
+      "date": "2026-12-21",
+      "asset_id": 914603712,
+      "size": 9454161,
+      "title": "Why Japan's 1,500 BPS Rate Hike Threatens Your Stocks",
+      "text": "The Bank of Japan just raised rates to a 31-year high of 1.5%. CNBC reports that core inflation hit 2.6% while energy prices jumped 7.7% year on year. When Japan tightens monetary policy, the legendary carry trade unwinds instantly. Institutional investors pull capital out of global equity funds to cover domestic debt. That automated selling drains liquidity straight from American retirement accounts without warning. Follow for more macro breakdowns. Follow for a new market story every day.",
+      "parent_title": "The 1,500 BPS RATE SHOCK That Just Broke Global Markets",
+      "parent_video_id": "yEHKc0P7og4",
+      "parent_url": "https://youtu.be/yEHKc0P7og4",
+      "tags": [
+        "Japan interest rates 2027",
+        "global liquidity crunch",
+        "401k portfolio risk",
+        "central bank rate hike",
+        "Bank of Japan",
+        "core inflation",
+        "S&P 500",
+        "Nasdaq 100",
+        "retirement account risk",
+        "monetary policy shift",
+        "capital flows",
+        "global equity funds"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 914603845,
+      "title_es": "JAPÓN SUBE TIPOS AL 1,5 %",
+      "caption_es": "El giro monetario en Japón sacude los mercados globales y afecta directamente a tus inversiones."
+    },
+    {
+      "id": "2026-12-21_s2",
+      "created": "2026-12-21T07:34:15+00:00",
+      "date": "2026-12-21",
+      "asset_id": 914603982,
+      "size": 9286601,
+      "title": "The Currency Trap Behind Japan's 31-Year High",
+      "text": "The yen is hovering around 161 to the dollar in intervention territory. Following the rate decision, the 10-year yield for Japanese Government Bonds climbed to 2.707%. Economists project further rate hikes in 2027 until monetary policy reaches a neutral stance. As the yen strengthens, foreign capital flees US tech stocks and returns to Japan. Check your 401k holdings for global liquidity exposure today. Follow for a new market story every day.",
+      "parent_title": "The 1,500 BPS RATE SHOCK That Just Broke Global Markets",
+      "parent_video_id": "yEHKc0P7og4",
+      "parent_url": "https://youtu.be/yEHKc0P7og4",
+      "tags": [
+        "Japan interest rates 2027",
+        "global liquidity crunch",
+        "401k portfolio risk",
+        "central bank rate hike",
+        "Bank of Japan",
+        "core inflation",
+        "S&P 500",
+        "Nasdaq 100",
+        "retirement account risk",
+        "monetary policy shift",
+        "capital flows",
+        "global equity funds"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 914604099,
+      "title_es": "EL YEN A 161",
+      "caption_es": "El yen en zona de intervención y el mercado reacciona. ¿Estás preparado?"
+    },
+    {
+      "id": "2026-12-21_s3",
+      "created": "2026-12-21T07:34:19+00:00",
+      "date": "2026-12-21",
+      "asset_id": 914604200,
+      "size": 8571794,
+      "title": "How Tokyo's Central Bank Drains US Portfolios",
+      "text": "The Bank of Japan voted 7-2 to raise rates, signaling a permanent end to decades of monetary stagnation. Headline inflation climbed to 2.5%, forcing the central bank to abandon cheap money. When global central banks pivot together, automated margin calls trigger massive equity liquidations. Your passive index funds absorb the shock as liquidity dries up worldwide. Stay ahead of the shift and protect your portfolio. Follow for a new market story every day.",
+      "parent_title": "The 1,500 BPS RATE SHOCK That Just Broke Global Markets",
+      "parent_video_id": "yEHKc0P7og4",
+      "parent_url": "https://youtu.be/yEHKc0P7og4",
+      "tags": [
+        "Japan interest rates 2027",
+        "global liquidity crunch",
+        "401k portfolio risk",
+        "central bank rate hike",
+        "Bank of Japan",
+        "core inflation",
+        "S&P 500",
+        "Nasdaq 100",
+        "retirement account risk",
+        "monetary policy shift",
+        "capital flows",
+        "global equity funds"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 914604394,
+      "title_es": "GIRO HISTÓRICO: VOTO 7-2",
+      "caption_es": "El Banco de Japón sube tipos y amenaza la liquidez global. Protege tus fondos indexados antes de que sea tarde."
     }
   ]
 }
