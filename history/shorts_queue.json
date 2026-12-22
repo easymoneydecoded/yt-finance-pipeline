@@ -1,97 +1,7 @@
 {
-  "updated": "2026-12-22T15:14:50+00:00",
-  "pending": 3,
+  "updated": "2026-12-22T19:16:57+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-11_s3",
-      "created": "2026-11-11T08:00:06+00:00",
-      "date": "2026-11-11",
-      "asset_id": 734666437,
-      "size": 11933945,
-      "title": "Why Baidu and Alibaba Are Taking Opposite Paths",
-      "text": "While Baidu has reportedly delayed the listing of its AI chip entity Kunlunxin amid rising regulatory scrutiny, Alibaba is charging ahead. Alibaba filed confidentially on Sept. 11 to spin off its semiconductor subsidiary T-Head on the Hong Kong Stock Exchange. Chinese financial regulators have increased their scrutiny on tech IPOs, making Alibaba's move a high-stakes gamble. Track your international tech exposure closely, and subscribe for the financial analysis Wall Street misses. Follow for a new market story every day.",
-      "parent_title": "Alibaba Just Filed To List Its Nvidia Chip Rival",
-      "parent_video_id": "mr-EPOBoIdk",
-      "parent_url": "https://youtu.be/mr-EPOBoIdk",
-      "tags": [
-        "Alibaba T-Head",
-        "Nvidia chip rival",
-        "Hong Kong stock exchange",
-        "semiconductor market share",
-        "Alibaba stock",
-        "NVDA stock",
-        "Chinese tech stocks",
-        "Alibaba AI chip",
-        "semiconductor news",
-        "Wall Street analysis"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "9zjLswWjxFE",
-          "at": "2026-11-11T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17969484081230728",
-          "at": "2026-11-11T23:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7707055143023691779",
-          "at": "2026-11-11T23:14+00:00"
-        }
-      },
-      "youtube_title": "Why Baidu and Alibaba Are Taking Opposite Paths"
-    },
-    {
-      "id": "2026-11-12_s1",
-      "created": "2026-11-12T07:26:15+00:00",
-      "date": "2026-11-12",
-      "asset_id": 738505065,
-      "size": 12803414,
-      "title": "How Nvidia's 8% Crash Hits Your Index Fund",
-      "text": "Nvidia stock plunged eight percent in after-hours trading after board talks leaked. According to MarketWatch, the board of directors met late Wednesday to determine CEO Jensen Huang's fate. That sudden drop dragged down Nasdaq futures overnight, exposing a major flaw in passive index funds. Most investors believe index funds provide safety through diversification, but weighted benchmark tracking concentrates heavy risk into single tech giants. When executive turmoil hits the leader of the AI trade, index funds pass that key person risk straight into your portfolio. That is why Nvidia stock plunged eight percent in after-hours trading after board talks leaked. Follow for a new market story every day.",
-      "parent_title": "Nvidia Board Moves To Remove CEO Jensen Huang",
-      "parent_video_id": "gwBpno_-myk",
-      "parent_url": "https://youtu.be/gwBpno_-myk",
-      "tags": [
-        "nvidia stock crash",
-        "jensen huang removed",
-        "nvidia board",
-        "nasdaq futures drop",
-        "nvidia news",
-        "tech stock selloff",
-        "index fund risk",
-        "market concentration",
-        "semiconductor stocks",
-        "nasdaq 100 analysis"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "i5hj5ehTf6I",
-          "at": "2026-11-12T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17925200613225231",
-          "at": "2026-11-12T15:14+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7707303528209336342",
-          "at": "2026-11-12T15:17+00:00"
-        }
-      },
-      "youtube_title": "How Nvidia's 8% Crash Hits Your Index Fund"
-    },
     {
       "id": "2026-11-12_s2",
       "created": "2026-11-12T07:26:16+00:00",
@@ -5740,9 +5650,11 @@
           "at": "2026-12-22T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18097824653210578",
+          "at": "2026-12-22T19:13+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -5781,21 +5693,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "VxfaFm1mV9c",
+          "at": "2026-12-22T19:13+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18405881293203279",
+          "at": "2026-12-22T19:16+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2acca533f98705b10d0a97",
+          "at": "2026-12-22T19:16+00:00"
         }
       },
       "asset_id_es": 920206183,
       "title_es": "COREWEAVE -40 % EN EL NASDAQ",
-      "caption_es": "CoreWeave se desploma y sale del Nasdaq-100 mientras los fondos buscan refugio en empresas tradicionales."
+      "caption_es": "CoreWeave se desploma y sale del Nasdaq-100 mientras los fondos buscan refugio en empresas tradicionales.",
+      "youtube_title": "How Wall Street Dumped CoreWeave Stock Before The Crash"
     },
     {
       "id": "2026-12-22_s3",
