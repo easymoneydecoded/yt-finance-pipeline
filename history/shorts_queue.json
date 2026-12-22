@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T23:12:07+00:00",
-  "pending": 0,
+  "updated": "2026-12-22T07:26:35+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-11_s3",
@@ -5708,6 +5708,129 @@
       "title_es": "GIRO HISTÓRICO: VOTO 7-2",
       "caption_es": "El Banco de Japón sube tipos y amenaza la liquidez global. Protege tus fondos indexados antes de que sea tarde.",
       "youtube_title": "How Tokyo's Central Bank Drains US Portfolios"
+    },
+    {
+      "id": "2026-12-22_s1",
+      "created": "2026-12-22T07:26:27+00:00",
+      "date": "2026-12-22",
+      "asset_id": 920205835,
+      "size": 15902450,
+      "title": "Why Anthropic's $18.7B Nasdaq-100 Buy In Is A Retail Trap",
+      "text": "Passive index funds are forced to buy billions of Anthropic shares. But while passive buyers push prices up, early employees and hedge funds are dumping stock as lock-ups expire. JPMorgan estimates eighteen point seven billion dollars in automatic inflows will enter the Nasdaq-100 to give Anthropic a two point four percent index weighting. Meanwhile, quantitative estimates show one point three billion tradable shares hit the market. Retail index holders absorb this supply so early insiders can cash out on sixty-eight percent gains made since the November nineteenth launch. That is why passive index funds are forced to buy. Follow for a new market story every day.",
+      "parent_title": "Anthropic's Nasdaq-100 Entry Will Squeeze Retail",
+      "parent_video_id": "TGyUphgQqjE",
+      "parent_url": "https://youtu.be/TGyUphgQqjE",
+      "tags": [
+        "Anthropic Nasdaq-100",
+        "AI stock lock-up",
+        "Nasdaq index addition risk",
+        "hedge fund dumping",
+        "Nasdaq 100 rebalance",
+        "Anthropic stock",
+        "Invesco QQQ inflows",
+        "index fund liquidity trap",
+        "CoreWeave stock",
+        "passive investing risks"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 920205959,
+      "title_es": "18.700 MILLONES EN LA TRAMPA",
+      "caption_es": "Los fondos compran sin parar mientras los directivos venden todo. ¿Quién pierde en esta trampa del índice?"
+    },
+    {
+      "id": "2026-12-22_s2",
+      "created": "2026-12-22T07:26:31+00:00",
+      "date": "2026-12-22",
+      "asset_id": 920206086,
+      "size": 12103501,
+      "title": "How Wall Street Dumped CoreWeave Stock Before The Crash",
+      "text": "CoreWeave just got kicked out of the Nasdaq-100 after crashing forty percent. The debt-laden data center operator lost forty percent of its value in the fourth quarter, forcing index managers to remove it during the December recomposition. To replace unstable tech debt, index providers are adding established non-tech names like General Motors, Kimberly-Clark, and Hilton Hotels alongside AI giant Anthropic. Even as the Nasdaq-100 trades twelve percent off its high, passive funds are forced to liquidate failing tech assets after retail investors take the loss. That is how CoreWeave just got kicked out. Follow for a new market story every day.",
+      "parent_title": "Anthropic's Nasdaq-100 Entry Will Squeeze Retail",
+      "parent_video_id": "TGyUphgQqjE",
+      "parent_url": "https://youtu.be/TGyUphgQqjE",
+      "tags": [
+        "Anthropic Nasdaq-100",
+        "AI stock lock-up",
+        "Nasdaq index addition risk",
+        "hedge fund dumping",
+        "Nasdaq 100 rebalance",
+        "Anthropic stock",
+        "Invesco QQQ inflows",
+        "index fund liquidity trap",
+        "CoreWeave stock",
+        "passive investing risks"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 920206183,
+      "title_es": "COREWEAVE -40 % EN EL NASDAQ",
+      "caption_es": "CoreWeave se desploma y sale del Nasdaq-100 mientras los fondos buscan refugio en empresas tradicionales."
+    },
+    {
+      "id": "2026-12-22_s3",
+      "created": "2026-12-22T07:26:35+00:00",
+      "date": "2026-12-22",
+      "asset_id": 920206265,
+      "size": 11382217,
+      "title": "Why 63% Of Companies Are Cutting AI Spend For Anthropic",
+      "text": "Corporate America is shifting AI budgets to Anthropic at record speed. A Bank of America survey reveals sixty-three percent of businesses expect Anthropic to capture the largest share of AI spending increases. Furthermore, seventy-six percent of enterprise respondents plan to boost their active relationship with the company. This enterprise demand pushed Anthropic stock up twenty-nine percent in December, outperforming the broader tech market while the Nasdaq-100 remains twelve percent below its record high. Companies are locking in partnerships to protect against cyberattacks and security threats. That is why corporate America is shifting. Follow for a new market story every day.",
+      "parent_title": "Anthropic's Nasdaq-100 Entry Will Squeeze Retail",
+      "parent_video_id": "TGyUphgQqjE",
+      "parent_url": "https://youtu.be/TGyUphgQqjE",
+      "tags": [
+        "Anthropic Nasdaq-100",
+        "AI stock lock-up",
+        "Nasdaq index addition risk",
+        "hedge fund dumping",
+        "Nasdaq 100 rebalance",
+        "Anthropic stock",
+        "Invesco QQQ inflows",
+        "index fund liquidity trap",
+        "CoreWeave stock",
+        "passive investing risks"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 920206444,
+      "title_es": "ANTHROPIC CONQUISTA EL 63 %",
+      "caption_es": "Anthropic capta el 63 % del presupuesto de IA en empresas y su acción sube un 29 % en diciembre."
     }
   ]
 }
