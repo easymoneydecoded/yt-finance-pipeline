@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:16:58+00:00",
+  "updated": "2026-12-22T23:14:51+00:00",
   "n_videos": 84,
   "videos": [
     {
@@ -72,11 +72,13 @@
       ],
       "shorts_titles": [
         "Anthropic's Nasdaq-100 Entry Will Squeeze Retail - Part 1",
-        "How Wall Street Dumped CoreWeave Stock Before The Crash"
+        "How Wall Street Dumped CoreWeave Stock Before The Crash",
+        "Why 63% Of Companies Are Cutting AI Spend For Anthropic"
       ],
       "shorts_ids": [
         "e8yilWWnpKs",
-        "VxfaFm1mV9c"
+        "VxfaFm1mV9c",
+        "B-yhq-AM3PU"
       ],
       "publish_at": "2026-12-22T14:00+00:00",
       "shorts_publish_at": [],
@@ -87,11 +89,13 @@
       "comment_id": "UgyOTiu6HGet7n2ygB54AaABAg",
       "shorts_commented": [],
       "cta_done": [
+        "B-yhq-AM3PU",
         "TGyUphgQqjE",
         "VxfaFm1mV9c",
         "e8yilWWnpKs"
       ],
       "tpl_done": [
+        "B-yhq-AM3PU",
         "TGyUphgQqjE",
         "VxfaFm1mV9c",
         "e8yilWWnpKs"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:16:57+00:00",
+  "updated": "2026-12-22T23:14:50+00:00",
   "pending": 1,
   "items": [
     {
@@ -5741,21 +5741,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "B-yhq-AM3PU",
+          "at": "2026-12-22T23:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2b0465b7e20485e95038b1",
+          "at": "2026-12-22T23:14+00:00"
         }
       },
       "asset_id_es": 920206444,
       "title_es": "ANTHROPIC CONQUISTA EL 63 %",
-      "caption_es": "Anthropic capta el 63 % del presupuesto de IA en empresas y su acción sube un 29 % en diciembre."
+      "caption_es": "Anthropic capta el 63 % del presupuesto de IA en empresas y su acción sube un 29 % en diciembre.",
+      "youtube_title": "Why 63% Of Companies Are Cutting AI Spend For Anthropic"
     }
   ]
 }
