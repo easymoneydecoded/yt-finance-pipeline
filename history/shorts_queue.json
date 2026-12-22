@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:26:35+00:00",
+  "updated": "2026-12-22T15:14:50+00:00",
   "pending": 3,
   "items": [
     {
@@ -5734,21 +5734,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "e8yilWWnpKs",
+          "at": "2026-12-22T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2a93e7c8b92c666956d9a9",
+          "at": "2026-12-22T15:14+00:00"
         }
       },
       "asset_id_es": 920205959,
       "title_es": "18.700 MILLONES EN LA TRAMPA",
-      "caption_es": "Los fondos compran sin parar mientras los directivos venden todo. ¿Quién pierde en esta trampa del índice?"
+      "caption_es": "Los fondos compran sin parar mientras los directivos venden todo. ¿Quién pierde en esta trampa del índice?",
+      "youtube_title": "Anthropic's Nasdaq-100 Entry Will Squeeze Retail - Part 1"
     },
     {
       "id": "2026-12-22_s2",
