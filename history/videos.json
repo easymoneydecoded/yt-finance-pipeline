@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:24:05+00:00",
+  "updated": "2026-12-23T15:14:53+00:00",
   "n_videos": 85,
   "videos": [
     {
@@ -70,14 +70,28 @@
         38892332,
         37962424
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "How Tencent and Alibaba Bypassed US Chip Curbs"
+      ],
+      "shorts_ids": [
+        "TujXttCSQRs"
+      ],
       "publish_at": "2026-12-23T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Would you buy Intel stock given these multi-billion dollar export workarounds, or is the regulatory risk too high?",
       "playlist": "Stock Market Explained",
       "quality": 7.9,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgwYoTNx6FFUALw2xAx4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "TujXttCSQRs",
+        "rz5B5sNm6FU"
+      ],
+      "tpl_done": [
+        "TujXttCSQRs",
+        "rz5B5sNm6FU"
+      ]
     },
     {
       "date": "2026-12-22",

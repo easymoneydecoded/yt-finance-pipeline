@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:24:05+00:00",
+  "updated": "2026-12-23T15:14:52+00:00",
   "pending": 3,
   "items": [
     {
@@ -5745,21 +5745,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "TujXttCSQRs",
+          "at": "2026-12-23T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2be569973a83160cf50c1f",
+          "at": "2026-12-23T15:14+00:00"
         }
       },
       "asset_id_es": 926482738,
       "title_es": "INTEL: 22.000 MILLONES EN CHIPS",
-      "caption_es": "Tencent y Alibaba buscan un acuerdo millonario por chips de Intel pese a las restricciones de Estados Unidos."
+      "caption_es": "Tencent y Alibaba buscan un acuerdo millonario por chips de Intel pese a las restricciones de Estados Unidos.",
+      "youtube_title": "How Tencent and Alibaba Bypassed US Chip Curbs"
     },
     {
       "id": "2026-12-23_s2",
