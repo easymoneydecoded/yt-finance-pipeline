@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T03:41:01+00:00",
-  "pending": 0,
+  "updated": "2026-12-23T07:24:05+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-12_s3",
@@ -5718,6 +5718,132 @@
       "title_es": "ANTHROPIC CONQUISTA EL 63 %",
       "caption_es": "Anthropic capta el 63 % del presupuesto de IA en empresas y su acción sube un 29 % en diciembre.",
       "youtube_title": "Why 63% Of Companies Are Cutting AI Spend For Anthropic"
+    },
+    {
+      "id": "2026-12-23_s1",
+      "created": "2026-12-23T07:23:57+00:00",
+      "date": "2026-12-23",
+      "asset_id": 926482582,
+      "size": 17831873,
+      "title": "How Tencent and Alibaba Bypassed US Chip Curbs",
+      "text": "Tencent and Alibaba are reportedly plotting a massive twenty-two billion dollar deal for Intel artificial intelligence chips. United States export controls were designed to lock Chinese tech giants out of advanced hardware. Yet capital always finds a workaround. According to Investing.com, this transaction highlights the complex chess match of global semiconductor supply chains. Check your tech stock exposure before the next regulatory update. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Intel Shares For This $22B Trap",
+      "parent_video_id": "rz5B5sNm6FU",
+      "parent_url": "https://youtu.be/rz5B5sNm6FU",
+      "tags": [
+        "Tencent Alibaba Intel chip deal",
+        "US chip export curbs China",
+        "Intel AI semiconductor stock",
+        "INTC stock analysis",
+        "BABA news",
+        "TCEHY stock",
+        "artificial intelligence hardware",
+        "semiconductor supply chain",
+        "tech stocks 2026",
+        "export controls china",
+        "intel earnings AI"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 926482738,
+      "title_es": "INTEL: 22.000 MILLONES EN CHIPS",
+      "caption_es": "Tencent y Alibaba buscan un acuerdo millonario por chips de Intel pese a las restricciones de Estados Unidos."
+    },
+    {
+      "id": "2026-12-23_s2",
+      "created": "2026-12-23T07:24:00+00:00",
+      "date": "2026-12-23",
+      "asset_id": 926482817,
+      "size": 9611660,
+      "title": "Why Intel Stock Just Surged on China Chip Reports",
+      "text": "Intel needs a revenue catalyst, and a twenty-two billion dollar agreement changes its balance sheet narrative overnight. When tech giants secure critical infrastructure, hardware suppliers see an immediate jump in market confidence. Shares climbed on reports of the potential deal with Tencent and Alibaba. Watch your ticker INTC allocations closely as global trade rules continue to evolve. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Intel Shares For This $22B Trap",
+      "parent_video_id": "rz5B5sNm6FU",
+      "parent_url": "https://youtu.be/rz5B5sNm6FU",
+      "tags": [
+        "Tencent Alibaba Intel chip deal",
+        "US chip export curbs China",
+        "Intel AI semiconductor stock",
+        "INTC stock analysis",
+        "BABA news",
+        "TCEHY stock",
+        "artificial intelligence hardware",
+        "semiconductor supply chain",
+        "tech stocks 2026",
+        "export controls china",
+        "intel earnings AI"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 926482951,
+      "title_es": "INTEL: 22.000 MILLONES EN JUEGO",
+      "caption_es": "Intel negocia un acuerdo de 22.000 millones con Tencent y Alibaba. ¿Es hora de comprar o vender INTC?"
+    },
+    {
+      "id": "2026-12-23_s3",
+      "created": "2026-12-23T07:24:05+00:00",
+      "date": "2026-12-23",
+      "asset_id": 926483095,
+      "size": 14273944,
+      "title": "Why Tencent and Alibaba are risking a $22B Intel chip deal right now",
+      "text": "Tencent and Alibaba are reportedly plotting a massive twenty-two billion dollar deal for Intel artificial intelligence chips. United States export controls were designed to lock Chinese tech titans out of advanced hardware, yet capital always finds a workaround. According to reports from Investing.com, these tech giants are moving past regulatory friction to secure vital computing power. This transaction is a masterclass in exploiting loopholes in international trade policy. Before 2027, check your Intel shares for this twenty-two billion dollar trap because Tencent and Alibaba are reportedly plotting a massive twenty-two billion dollar deal for Intel artificial intelligence chips. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Intel Shares For This $22B Trap",
+      "parent_video_id": "rz5B5sNm6FU",
+      "parent_url": "https://youtu.be/rz5B5sNm6FU",
+      "tags": [
+        "Tencent Alibaba Intel chip deal",
+        "US chip export curbs China",
+        "Intel AI semiconductor stock",
+        "INTC stock analysis",
+        "BABA news",
+        "TCEHY stock",
+        "artificial intelligence hardware",
+        "semiconductor supply chain",
+        "tech stocks 2026",
+        "export controls china",
+        "intel earnings AI"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 926483280,
+      "title_es": "¡22.000 MILLONES POR INTEL!",
+      "caption_es": "Tencent y Alibaba buscan chips de Intel por 22.000 millones de dólares pese a las normas de Estados Unidos."
     }
   ]
 }
