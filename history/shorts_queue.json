@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:40:17+00:00",
+  "updated": "2026-12-23T23:15:02+00:00",
   "pending": 1,
   "items": [
     {
@@ -5754,21 +5754,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "DN-K9W_30oE",
+          "at": "2026-12-23T23:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2c55f27a216e0b834b65fa",
+          "at": "2026-12-23T23:15+00:00"
         }
       },
       "asset_id_es": 926483280,
       "title_es": "¡22.000 MILLONES POR INTEL!",
-      "caption_es": "Tencent y Alibaba buscan chips de Intel por 22.000 millones de dólares pese a las normas de Estados Unidos."
+      "caption_es": "Tencent y Alibaba buscan chips de Intel por 22.000 millones de dólares pese a las normas de Estados Unidos.",
+      "youtube_title": "Before 2027, Check Your Intel Shares For This $22B Trap - Part 3"
     }
   ]
 }
