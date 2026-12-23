@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-23T15:14:52+00:00",
-  "pending": 3,
+  "updated": "2026-12-23T19:15:42+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-12_s3",
-      "created": "2026-11-12T07:26:19+00:00",
-      "date": "2026-11-12",
-      "asset_id": 738505208,
-      "size": 12834502,
-      "title": "How Key Person Risk Can Threaten Your Portfolio",
-      "text": "Nvidia shares plummeted eight percent as board members met on Wednesday. According to MarketWatch reports, directors convened late in the evening to prepare the potential removal of CEO Jensen Huang. When one executive represents the core strategy of a multi-trillion dollar market move, any boardroom conflict ripples through broad indices like the Nasdaq 100, which had closed at 28,374.25 earlier that day. High market concentration means retail portfolios carry hidden corporate governance risk without even realizing it. That is why Nvidia shares plummeted eight percent as board members met on Wednesday. Follow for a new market story every day.",
-      "parent_title": "Nvidia Board Moves To Remove CEO Jensen Huang",
-      "parent_video_id": "gwBpno_-myk",
-      "parent_url": "https://youtu.be/gwBpno_-myk",
-      "tags": [
-        "nvidia stock crash",
-        "jensen huang removed",
-        "nvidia board",
-        "nasdaq futures drop",
-        "nvidia news",
-        "tech stock selloff",
-        "index fund risk",
-        "market concentration",
-        "semiconductor stocks",
-        "nasdaq 100 analysis"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "_GW_mxR0r-s",
-          "at": "2026-11-12T23:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7707427141906057238",
-          "at": "2026-11-12T23:17+00:00"
-        }
-      },
-      "youtube_title": "How Key Person Risk Can Threaten Your Portfolio"
-    },
     {
       "id": "2026-11-13_s1",
       "created": "2026-11-13T08:09:18+00:00",
@@ -5720,6 +5676,55 @@
       "youtube_title": "Why 63% Of Companies Are Cutting AI Spend For Anthropic"
     },
     {
+      "id": "2026-12-23_s2",
+      "created": "2026-12-23T07:24:00+00:00",
+      "date": "2026-12-23",
+      "asset_id": 926482817,
+      "size": 9611660,
+      "title": "Why Intel Stock Just Surged on China Chip Reports",
+      "text": "Intel needs a revenue catalyst, and a twenty-two billion dollar agreement changes its balance sheet narrative overnight. When tech giants secure critical infrastructure, hardware suppliers see an immediate jump in market confidence. Shares climbed on reports of the potential deal with Tencent and Alibaba. Watch your ticker INTC allocations closely as global trade rules continue to evolve. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Intel Shares For This $22B Trap",
+      "parent_video_id": "rz5B5sNm6FU",
+      "parent_url": "https://youtu.be/rz5B5sNm6FU",
+      "tags": [
+        "Tencent Alibaba Intel chip deal",
+        "US chip export curbs China",
+        "Intel AI semiconductor stock",
+        "INTC stock analysis",
+        "BABA news",
+        "TCEHY stock",
+        "artificial intelligence hardware",
+        "semiconductor supply chain",
+        "tech stocks 2026",
+        "export controls china",
+        "intel earnings AI"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "done",
+          "attempts": 0,
+          "id": "Ja-N-xZckq4",
+          "at": "2026-12-23T19:14+00:00"
+        },
+        "instagram": {
+          "status": "done",
+          "attempts": 0,
+          "id": "18138720232705040",
+          "at": "2026-12-23T19:15+00:00"
+        },
+        "tiktok": {
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2c1dda71a6e7195e7ca966",
+          "at": "2026-12-23T19:15+00:00"
+        }
+      },
+      "asset_id_es": 926482951,
+      "title_es": "INTEL: 22.000 MILLONES EN JUEGO",
+      "caption_es": "Intel negocia un acuerdo de 22.000 millones con Tencent y Alibaba. ¿Es hora de comprar o vender INTC?",
+      "youtube_title": "Why Intel Stock Just Surged on China Chip Reports"
+    },
+    {
       "id": "2026-12-23_s1",
       "created": "2026-12-23T07:23:57+00:00",
       "date": "2026-12-23",
@@ -5752,7 +5757,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -5766,48 +5771,6 @@
       "title_es": "INTEL: 22.000 MILLONES EN CHIPS",
       "caption_es": "Tencent y Alibaba buscan un acuerdo millonario por chips de Intel pese a las restricciones de Estados Unidos.",
       "youtube_title": "How Tencent and Alibaba Bypassed US Chip Curbs"
-    },
-    {
-      "id": "2026-12-23_s2",
-      "created": "2026-12-23T07:24:00+00:00",
-      "date": "2026-12-23",
-      "asset_id": 926482817,
-      "size": 9611660,
-      "title": "Why Intel Stock Just Surged on China Chip Reports",
-      "text": "Intel needs a revenue catalyst, and a twenty-two billion dollar agreement changes its balance sheet narrative overnight. When tech giants secure critical infrastructure, hardware suppliers see an immediate jump in market confidence. Shares climbed on reports of the potential deal with Tencent and Alibaba. Watch your ticker INTC allocations closely as global trade rules continue to evolve. Follow for a new market story every day.",
-      "parent_title": "Before 2027, Check Your Intel Shares For This $22B Trap",
-      "parent_video_id": "rz5B5sNm6FU",
-      "parent_url": "https://youtu.be/rz5B5sNm6FU",
-      "tags": [
-        "Tencent Alibaba Intel chip deal",
-        "US chip export curbs China",
-        "Intel AI semiconductor stock",
-        "INTC stock analysis",
-        "BABA news",
-        "TCEHY stock",
-        "artificial intelligence hardware",
-        "semiconductor supply chain",
-        "tech stocks 2026",
-        "export controls china",
-        "intel earnings AI"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "instagram": {
-          "status": "pending",
-          "attempts": 0
-        },
-        "tiktok": {
-          "status": "pending",
-          "attempts": 0
-        }
-      },
-      "asset_id_es": 926482951,
-      "title_es": "INTEL: 22.000 MILLONES EN JUEGO",
-      "caption_es": "Intel negocia un acuerdo de 22.000 millones con Tencent y Alibaba. ¿Es hora de comprar o vender INTC?"
     },
     {
       "id": "2026-12-23_s3",
