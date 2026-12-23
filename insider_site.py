@@ -54,6 +54,13 @@ CONTACT    = "tickerpressyt@gmail.com"
 # (empresa, directivo, dia); la portada, las listas, About, Tools y las paginas legales quedan sin anuncios para no
 # restar altas al Telegram premium.
 ADSENSE    = os.getenv("ADSENSE_CLIENT", "").strip()
+# Google Analytics 4 (2026-12-24, para poder pedir Mediavine Journey, que mide las sesiones con GA4): el ID de medicion
+# ("G-...") va en la variable de GitHub GA4_ID. Sin el, la web no lleva GA4. Consent Mode v2: anuncios siempre denegados;
+# analitica denegada por defecto en EEE, Reino Unido y Suiza hasta que el visitante acepte en el aviso (que solo sale
+# si su zona horaria es europea); en el resto del mundo, concedida.
+GA4_ID     = os.getenv("GA4_ID", "").strip()
+GA4_REGIONS = ("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE "
+               "IS LI NO GB CH").split()
 TOOLS      = [  # plantillas de la tienda de Etsy que encajan con quien invierte (pagina /tools/)
     ("Net Worth Tracker", "4607296392", "Track every account, investment and debt month by month and watch your net worth grow."),
     ("Personal Finance Planner 2027", "4607213097", "Budget, expense tracker, debt payoff, savings goals and net worth in one file."),
@@ -497,13 +504,53 @@ border:1px solid rgba(0,214,125,.35);border-radius:14px;padding:18px 20px;margin
 .grid{columns:4 180px;column-gap:24px}.grid a{display:block;padding:3px 0;break-inside:avoid}
 .prose{max-width:760px}.prose p{color:#d5dbe5}
 footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0;color:var(--muted);font-size:13.5px}
+#cc{position:fixed;left:12px;right:12px;bottom:12px;max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line);
+border-radius:12px;padding:14px 16px;font-size:14px;z-index:50;box-shadow:0 8px 30px rgba(0,0,0,.45)}#cc[hidden]{display:none}
+#cc p{margin:0 0 10px}#cc button{font:inherit;font-weight:600;border-radius:8px;padding:7px 14px;margin-right:8px;cursor:pointer;
+border:1px solid var(--line);background:var(--bg2);color:inherit}#cc button.ok{background:var(--green);border-color:var(--green);color:#04120b}
 @media(max-width:640px){header nav{display:none}h2{font-size:19px}}
 """
+
+
+def ga4_head() -> str:
+    """Etiqueta de GA4 con Consent Mode v2 (vacia si no hay GA4_ID)."""
+    if not GA4_ID:
+        return ""
+    gid = esc(GA4_ID)
+    regions = ",".join(f"'{r}'" for r in GA4_REGIONS)
+    no_ads = "ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'"
+    return f"""
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
+gtag('consent','default',{{{no_ads},analytics_storage:'granted'}});
+gtag('consent','default',{{{no_ads},analytics_storage:'denied',region:[{regions}],wait_for_update:500}});
+try{{if(localStorage.getItem('tp_consent')==='granted')gtag('consent','update',{{analytics_storage:'granted'}});}}catch(e){{}}
+gtag('js',new Date());gtag('config','{gid}');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>"""
+
+
+def ga4_banner() -> str:
+    """Aviso de cookies: solo si hay GA4, el visitante no ha decidido y su zona horaria es europea."""
+    if not GA4_ID:
+        return ""
+    return """
+<div id="cc" role="dialog" aria-label="Cookie consent" hidden><p>We use Google Analytics cookies to count visits and
+see which pages are useful. No ads, no tracking for advertising. <a href="/privacy/">Privacy policy</a></p>
+<button class="ok" data-c="granted">Accept</button><button data-c="denied">Reject</button></div>
+<script>(function(){var b=document.getElementById('cc'),s=null,tz='';
+try{s=localStorage.getItem('tp_consent')}catch(e){}
+try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+if(!s&&/^(Europe\\/|Atlantic\\/(Canary|Madeira|Azores|Reykjavik|Faroe))/.test(tz))b.hidden=false;
+b.addEventListener('click',function(e){var c=e.target.getAttribute('data-c');if(!c)return;
+try{localStorage.setItem('tp_consent',c)}catch(x){}gtag('consent','update',{analytics_storage:c});b.hidden=true});
+var o=document.getElementById('ccopen');if(o)o.addEventListener('click',function(e){e.preventDefault();b.hidden=false});
+})();</script>"""
 
 
 def page(path: str, title: str, description: str, body: str, *, noindex: bool = False, ads: bool = False) -> None:
     canonical = f"{SITE_URL}/{path}" if path else f"{SITE_URL}/"
     robots = '<meta name="robots" content="noindex,follow">' if noindex else ""
+    robots += ga4_head()
+    cookie_link = ' · <a href="#" id="ccopen">Cookie settings</a>' if GA4_ID else ""
     if ADSENSE:
         robots += f'\n<meta name="google-adsense-account" content="{esc(ADSENSE)}">'
         if ads:
@@ -533,7 +580,7 @@ and can be wrong. © {date.today().year} Ticker Press · <a href="/about/">Metho
 <a href="/guides/">Guides</a> ·
 <a href="/tools/">Spreadsheet tools</a> ·
 <a href="{TELEGRAM}" rel="nofollow">Telegram</a> · <a href="/contact/">Contact</a> ·
-<a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></div></footer>
+<a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>{cookie_link}</div></footer>{ga4_banner()}
 </body></html>
 """
     out = DIST / path / "index.html" if path else DIST / "index.html"
@@ -778,8 +825,17 @@ def insider_table(rows: list[tuple[str, list[dict]]]) -> str:
 
 def legal_pages(sitemap: list, today) -> None:
     """Contacto, privacidad y terminos: AdSense (y cualquier visitante) espera encontrarlos."""
-    updated = "November 5, 2026"
+    updated = "December 24, 2026" if GA4_ID else "November 5, 2026"
     mail = f'<a href="mailto:{CONTACT}">{CONTACT}</a>'
+    ga4_text = ("""<h2>Google Analytics</h2>
+<p>We also use Google Analytics 4 to understand how many people visit and which pages they read. It sets first-party
+cookies (such as <code>_ga</code>) and Google processes data such as pages viewed, approximate location, device and
+browser. We do not send Google your name or email, we do not use Analytics data for advertising, and Google signals and
+ad personalisation are off. Visitors from the European Economic Area, the UK and Switzerland are asked for consent
+first; until they accept, no Analytics cookies are set. You can change your choice at any time with the
+<a href="#" id="ccopen2" onclick="document.getElementById('cc').hidden=false;return false">cookie settings</a> link at
+the bottom of every page, and learn more at <a href="https://policies.google.com/technologies/partner-sites"
+rel="nofollow">How Google uses information from sites that use its services</a>.</p>""" if GA4_ID else "")
     ads_text = ("""<h2>Advertising and cookies</h2>
 <p>We use Google AdSense to show ads on some pages. Google and its partners use cookies to serve ads based on your
 visits to this and other websites. Google's use of advertising cookies lets it and its partners serve ads based on
@@ -813,6 +869,7 @@ to us by email, we use your message only to answer it.</p>
 <p>The site is hosted on Cloudflare, which processes technical data such as your IP address to deliver pages and
 protect the site. We use Cloudflare Web Analytics to count visits; it does not use cookies and does not track you
 across websites.</p>
+{ga4_text}
 {ads_text}
 <h2>Third-party links</h2>
 <p>Pages link to the SEC, Telegram, Etsy and other sites. Their own privacy policies apply when you visit them.</p>
