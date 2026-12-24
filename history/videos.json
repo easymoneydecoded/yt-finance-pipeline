@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:37:12+00:00",
+  "updated": "2026-12-24T15:11:58+00:00",
   "n_videos": 86,
   "videos": [
     {
@@ -70,14 +70,28 @@
         27617055,
         35379336
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "27,865 Nasdaq Points: Sam Altman Wants Congress to Cap AI Intelligence - Part 1"
+      ],
+      "shorts_ids": [
+        "XrNc7JHat8Q"
+      ],
       "publish_at": "2026-12-24T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Do you think federal AI guardrails protect everyday users or just secure a monopoly for tech giants?",
       "playlist": "Stock Market Explained",
       "quality": 7.6,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgwdRYMAA9qI7adv_Px4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "62dh__y875M",
+        "XrNc7JHat8Q"
+      ],
+      "tpl_done": [
+        "62dh__y875M",
+        "XrNc7JHat8Q"
+      ]
     },
     {
       "date": "2026-12-23",

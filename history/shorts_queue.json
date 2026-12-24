@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-24T07:37:12+00:00",
-  "pending": 3,
+  "updated": "2026-12-24T15:11:57+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-13_s3",
-      "created": "2026-11-13T08:09:20+00:00",
-      "date": "2026-11-13",
-      "asset_id": 742835455,
-      "size": 10843974,
-      "title": "Stop ignoring the bond market because crypto just lost billions in a",
-      "text": "Stop ignoring the bond market because crypto just lost billions in a single day. As Treasury yields jumped to five point one zero percent today, Bitcoin plunged six point nine four percent down to sixty eight thousand eight hundred thirty two point zero nine dollars. Ethereum dropped six point one six percent to nineteen hundred twenty nine point thirty one dollars. When government bonds pay five point one percent risk-free, money flees speculative assets instantly. Follow for a new market story every day.",
-      "parent_title": "Fed Chair Warsh: The 5.10% Bond Surge That Resets Your Debt",
-      "parent_video_id": "Oi548Ol8UfY",
-      "parent_url": "https://youtu.be/Oi548Ol8UfY",
-      "tags": [
-        "fed chair warsh",
-        "bond yields surge 2026",
-        "10 year treasury yield",
-        "mortgage rates 7.11",
-        "federal reserve rate decisions",
-        "interest rate hikes 2026",
-        "treasury bond shock",
-        "bitcoin crash bond yields",
-        "housing market rates",
-        "stock market volatility VIX"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "6JP9AkAHJdM",
-          "at": "2026-11-13T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18128720278901640",
-          "at": "2026-11-13T23:14+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7707798023000131606",
-          "at": "2026-11-13T23:16+00:00"
-        }
-      },
-      "youtube_title": "Stop ignoring the bond market because crypto just lost billions in a"
-    },
     {
       "id": "2026-11-14_s1",
       "created": "2026-11-14T07:48:29+00:00",
@@ -5758,21 +5713,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "XrNc7JHat8Q",
+          "at": "2026-12-24T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18118760432335603",
+          "at": "2026-12-24T15:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2d3638ae398b73f6a5ca62",
+          "at": "2026-12-24T15:11+00:00"
         }
       },
       "asset_id_es": 933069994,
       "title_es": "OPENAI PIDE LIMITAR LA IA",
-      "caption_es": "Sam Altman quiere poner límites legales a la inteligencia artificial. ¿Cómo afectará esto a tus inversiones tecnológicas?"
+      "caption_es": "Sam Altman quiere poner límites legales a la inteligencia artificial. ¿Cómo afectará esto a tus inversiones tecnológicas?",
+      "youtube_title": "27,865 Nasdaq Points: Sam Altman Wants Congress to Cap AI Intelligence - Part 1"
     },
     {
       "id": "2026-12-24_s2",
