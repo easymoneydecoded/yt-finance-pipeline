@@ -1,53 +1,7 @@
 {
-  "updated": "2026-12-24T19:14:44+00:00",
-  "pending": 2,
+  "updated": "2026-12-24T20:37:08+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-14_s1",
-      "created": "2026-11-14T07:48:29+00:00",
-      "date": "2026-11-14",
-      "asset_id": 746737799,
-      "size": 18902144,
-      "title": "The Six Point Five Percent Shock",
-      "text": "Wholesale prices rose zero point three percent in October according to CNBC, pushing the annual rate to six point five percent. That marks the highest annual rate since November two thousand twenty two. Markets expected a zero point four percent increase, but the actual print still caught economists off guard, forcing everyone to rethink their models. The Bureau of Labor Statistics data confirms that pipeline pressures remain intensely active before goods ever reach the cash register, building a massive wall of embedded costs. Stripping out food and energy, core producer prices posted a zero point three percent gain. But here is what nobody priced in for your household budget. While monthly numbers seemed slightly tamer than consensus estimates, the twelve month trajectory shows inflation broadening out across sectors that have nothing to do with oil. Chicago Fed President Austan Goolsbee noted that progress has completely stalled, pointing out that categories independent of energy are moving backward. Meanwhile, core producer prices stripping out food, energy, and trade services posted a sharp increase of zero point five percent in October alone, exposing deep structural vulnerabilities. Market participants tracking the ten year treasury yield, currently sitting at five point fifteen percent following a one percent daily jump, realize that bond vigilantes are demanding higher term premiums. Stay tuned, because the real shock is hidden inside the transportation and warehousing categories, threatening your entire financial plan.",
-      "parent_title": "6.5% PPI: Why Wholesale Inflation Just Broke Fed Targets",
-      "parent_video_id": "T4lakAuo9CQ",
-      "parent_url": "https://youtu.be/T4lakAuo9CQ",
-      "tags": [
-        "wholesale prices inflation",
-        "PPI index annual rate",
-        "consumer purchasing power",
-        "inflation data 2026",
-        "producer price index",
-        "Federal Reserve rate hike",
-        "grocery bill inflation",
-        "CNBC economy news",
-        "treasury yields",
-        "core PPI inflation",
-        "economic deep dive",
-        "cost of living crisis"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "n_TJVFUOtOg",
-          "at": "2026-11-14T15:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7708045570744731670",
-          "at": "2026-11-14T15:17+00:00"
-        }
-      },
-      "youtube_title": "The Six Point Five Percent Shock"
-    },
     {
       "id": "2026-11-14_s2",
       "created": "2026-11-14T07:48:31+00:00",
@@ -5767,9 +5721,11 @@
           "at": "2026-12-24T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18007326059801852",
+          "at": "2026-12-24T20:37+00:00"
         },
         "tiktok": {
           "status": "done",
