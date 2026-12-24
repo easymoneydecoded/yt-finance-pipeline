@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:11:58+00:00",
+  "updated": "2026-12-24T19:14:45+00:00",
   "n_videos": 86,
   "videos": [
     {
@@ -71,10 +71,12 @@
         35379336
       ],
       "shorts_titles": [
-        "27,865 Nasdaq Points: Sam Altman Wants Congress to Cap AI Intelligence - Part 1"
+        "27,865 Nasdaq Points: Sam Altman Wants Congress to Cap AI Intelligence - Part 1",
+        "5.03 Yield: Why Tech Monopolies Love Government Regulations and Federal Limits"
       ],
       "shorts_ids": [
-        "XrNc7JHat8Q"
+        "XrNc7JHat8Q",
+        "pNFwSlGfI58"
       ],
       "publish_at": "2026-12-24T14:00+00:00",
       "shorts_publish_at": [],
@@ -86,11 +88,13 @@
       "shorts_commented": [],
       "cta_done": [
         "62dh__y875M",
-        "XrNc7JHat8Q"
+        "XrNc7JHat8Q",
+        "pNFwSlGfI58"
       ],
       "tpl_done": [
         "62dh__y875M",
-        "XrNc7JHat8Q"
+        "XrNc7JHat8Q",
+        "pNFwSlGfI58"
       ]
     },
     {
