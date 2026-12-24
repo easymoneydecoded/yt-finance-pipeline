@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-23T23:15:02+00:00",
-  "pending": 1,
+  "updated": "2026-12-24T03:11:46+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-13_s2",
-      "created": "2026-11-13T08:09:19+00:00",
-      "date": "2026-11-13",
-      "asset_id": 742835353,
-      "size": 8448195,
-      "title": "Fed Chair Warsh is quietly breaking the bond market",
-      "text": "Fed Chair Warsh is quietly breaking the bond market. Even with the Fed Funds Rate sitting at three point eight eight percent, ten year Treasury yields surged to five point one zero percent today. MarketWatch reports Warsh's quiet communication style is sparking wild volatility while CPI inflation sits at three hundred thirty seven point four seven six. Audit your credit card rates right now before lenders pass these spikes to you. Follow for a new market story every day.",
-      "parent_title": "Fed Chair Warsh: The 5.10% Bond Surge That Resets Your Debt",
-      "parent_video_id": "Oi548Ol8UfY",
-      "parent_url": "https://youtu.be/Oi548Ol8UfY",
-      "tags": [
-        "fed chair warsh",
-        "bond yields surge 2026",
-        "10 year treasury yield",
-        "mortgage rates 7.11",
-        "federal reserve rate decisions",
-        "interest rate hikes 2026",
-        "treasury bond shock",
-        "bitcoin crash bond yields",
-        "housing market rates",
-        "stock market volatility VIX"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "twC4Otr3vHk",
-          "at": "2026-11-13T19:12+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18042177818841782",
-          "at": "2026-11-13T19:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7707735849513011222",
-          "at": "2026-11-13T19:14+00:00"
-        }
-      },
-      "youtube_title": "Fed Chair Warsh is quietly breaking the bond market"
-    },
     {
       "id": "2026-11-13_s3",
       "created": "2026-11-13T08:09:20+00:00",
@@ -5760,9 +5715,11 @@
           "at": "2026-12-23T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18360227830284294",
+          "at": "2026-12-24T03:11+00:00"
         },
         "tiktok": {
           "status": "done",
