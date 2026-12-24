@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T03:11:46+00:00",
-  "pending": 0,
+  "updated": "2026-12-24T07:37:12+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-13_s3",
@@ -5732,6 +5732,129 @@
       "title_es": "¡22.000 MILLONES POR INTEL!",
       "caption_es": "Tencent y Alibaba buscan chips de Intel por 22.000 millones de dólares pese a las normas de Estados Unidos.",
       "youtube_title": "Before 2027, Check Your Intel Shares For This $22B Trap - Part 3"
+    },
+    {
+      "id": "2026-12-24_s1",
+      "created": "2026-12-24T07:37:05+00:00",
+      "date": "2026-12-24",
+      "asset_id": 933069877,
+      "size": 11509105,
+      "title": "27,865 Nasdaq Points: Sam Altman Wants Congress to Put a Legal Ceiling on AI Intelligence",
+      "text": "OpenAI CEO Sam Altman is officially petitioning the Senate Subcommittee on Technology to put a legal ceiling on how smart artificial intelligence is allowed to get relative to people. As a new session of Congress prepares to take over, the pitch involves creating a federal agency to place hard limits on machine capabilities. While framed as safety, this regulatory lobby creates a massive corporate moat that locks retail disruptors out of the market entirely. Check your tech stock exposure before Washington redraws the rules. This is education, not financial advice. Follow for a new market story every day.",
+      "parent_title": "27,865 Nasdaq Points: Sam Altman Wants Congress to Cap AI Intelligence",
+      "parent_video_id": "62dh__y875M",
+      "parent_url": "https://youtu.be/62dh__y875M",
+      "tags": [
+        "sam altman federal guardrails ai",
+        "openai regulatory lobbying retail risk",
+        "ai limits congress tech stocks",
+        "artificial intelligence federal agency",
+        "nasdaq 100 tech news",
+        "sam altman congress ai warning",
+        "openai lobby federal rules",
+        "tech stock regulation 2026",
+        "ai market risks retail investors",
+        "sp 500 tech sector analysis"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 933069994,
+      "title_es": "OPENAI PIDE LIMITAR LA IA",
+      "caption_es": "Sam Altman quiere poner límites legales a la inteligencia artificial. ¿Cómo afectará esto a tus inversiones tecnológicas?"
+    },
+    {
+      "id": "2026-12-24_s2",
+      "created": "2026-12-24T07:37:08+00:00",
+      "date": "2026-12-24",
+      "asset_id": 933070560,
+      "size": 14444747,
+      "title": "5.03 Yield: Why Tech Monopolies Love Government Regulations and Federal Limits",
+      "text": "When the biggest tech companies in the world ask the government for strict regulations under House Bill HR 4192, your portfolio is the target. Sam Altman is pitching a new federal agency to cap how smart AI can grow relative to human beings. Compliance costs destroy small competitors and agile retail startups while leaving mega-cap incumbents untouched. The Nasdaq 100 sits at 27,865.04 while insiders build legal walls to keep everyone else out. Know what you own before policy becomes your biggest risk. Not financial advice. Follow for a new market story every day.",
+      "parent_title": "27,865 Nasdaq Points: Sam Altman Wants Congress to Cap AI Intelligence",
+      "parent_video_id": "62dh__y875M",
+      "parent_url": "https://youtu.be/62dh__y875M",
+      "tags": [
+        "sam altman federal guardrails ai",
+        "openai regulatory lobbying retail risk",
+        "ai limits congress tech stocks",
+        "artificial intelligence federal agency",
+        "nasdaq 100 tech news",
+        "sam altman congress ai warning",
+        "openai lobby federal rules",
+        "tech stock regulation 2026",
+        "ai market risks retail investors",
+        "sp 500 tech sector analysis"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 933070704,
+      "title_es": "EL NASDAQ 100 EN 27.865,04",
+      "caption_es": "Las grandes tecnológicas usan la regulación del gobierno para destruir a la competencia y blindar sus ganancias."
+    },
+    {
+      "id": "2026-12-24_s3",
+      "created": "2026-12-24T07:37:12+00:00",
+      "date": "2026-12-24",
+      "asset_id": 933070825,
+      "size": 12678325,
+      "title": "7,378 S&P 500: The Hidden Corporate Capture Behind Sam Altman's AI Regulation Push",
+      "text": "Sam Altman's push for federal AI guardrails is a calculated maneuver to secure a monopoly for enterprise tech giants. By lobbying the Senate Subcommittee on Technology for artificial intelligence licensing caps, legacy companies are pulling up the ladder on open-source disruptors. As the S&P 500 trades at 7,378.44 and the VIX holds at 15.68, retail investors must recognize that regulatory moats destroy competitive innovation. Evaluate your portfolio exposure before policy dictates market winners. Not financial advice. Follow for a new market story every day.",
+      "parent_title": "27,865 Nasdaq Points: Sam Altman Wants Congress to Cap AI Intelligence",
+      "parent_video_id": "62dh__y875M",
+      "parent_url": "https://youtu.be/62dh__y875M",
+      "tags": [
+        "sam altman federal guardrails ai",
+        "openai regulatory lobbying retail risk",
+        "ai limits congress tech stocks",
+        "artificial intelligence federal agency",
+        "nasdaq 100 tech news",
+        "sam altman congress ai warning",
+        "openai lobby federal rules",
+        "tech stock regulation 2026",
+        "ai market risks retail investors",
+        "sp 500 tech sector analysis"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 933070959,
+      "title_es": "MONOPOLIO DE IA: ¿FIN DE LA INNOVACIÓN?",
+      "caption_es": "Sam Altman busca un monopolio en IA con nuevas regulaciones. ¿Afectará esto a tus inversiones?"
     }
   ]
 }
