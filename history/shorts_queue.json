@@ -1,95 +1,7 @@
 {
-  "updated": "2026-12-25T15:14:58+00:00",
-  "pending": 3,
+  "updated": "2026-12-25T19:13:55+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-14_s3",
-      "created": "2026-11-14T07:48:33+00:00",
-      "date": "2026-11-14",
-      "asset_id": 746737978,
-      "size": 24346919,
-      "title": "Freight and Transportation Bottlenecks",
-      "text": "Inflation is not just about raw commodities anymore, as logistics and structural supply chain friction take over the narrative. Final demand services prices increased zero point two percent in October, and most of that increase was directly linked to transportation and warehousing services. Within that specific category, truck transportation of freight jumped three point nine percent in a single month, creating an immediate cost burden for operators. When it costs significantly more to move inventory across state lines, every single retailer passes that exact expense straight down to you at the checkout counter. Stripping out food, energy, and trade services, the producer price index saw a sharp increase of zero point five percent. Meanwhile, consumer inflation at the cash register reported earlier in the week showed headline consumer price index up zero point four percent, while core rose zero point three percent. Both figures came in zero point one percentage point higher than expected, signaling a systemic failure in cooling efforts. This leaves the Federal Reserve staring at data well outside their comfort zone ahead of their December eighth to ninth policy meeting. With thirty year mortgage rates hovering at seven point eleven percent and oil prices stabilizing around eighty eight dollars and fifty six cents per barrel, businesses face a toxic mix of high borrowing expenses and unyielding logistical friction that prevents any meaningful price relief.",
-      "parent_title": "6.5% PPI: Why Wholesale Inflation Just Broke Fed Targets",
-      "parent_video_id": "T4lakAuo9CQ",
-      "parent_url": "https://youtu.be/T4lakAuo9CQ",
-      "tags": [
-        "wholesale prices inflation",
-        "PPI index annual rate",
-        "consumer purchasing power",
-        "inflation data 2026",
-        "producer price index",
-        "Federal Reserve rate hike",
-        "grocery bill inflation",
-        "CNBC economy news",
-        "treasury yields",
-        "core PPI inflation",
-        "economic deep dive",
-        "cost of living crisis"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "SOr_gE7Juus",
-          "at": "2026-11-14T23:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7708169560431544342",
-          "at": "2026-11-14T23:17+00:00"
-        }
-      },
-      "youtube_title": "Freight and Transportation Bottlenecks"
-    },
-    {
-      "id": "2026-11-15_s1",
-      "created": "2026-11-15T07:16:42+00:00",
-      "date": "2026-11-15",
-      "asset_id": 750181711,
-      "size": 11706815,
-      "title": "7.11% Mortgage Rates Just Shattered Home Buying",
-      "text": "Mortgage rates just reached 7.11 percent according to Federal Reserve data from November 12, 2026. That spike is driven directly by the 10-year Treasury yield hitting 5.15 percent. When government borrowing costs rise, banks automatically charge home buyers more to protect their margins. With consumer sentiment sitting down at 48.1, high interest expenses are taking a huge bite out of household budgets. Before signing any contract, make sure you can afford the home at 7.11 percent indefinitely, because mortgage rates just reached 7.11 percent. Follow for a new market story every day.",
-      "parent_title": "7.11% Mortgages Just Broke the Housing Market Forever",
-      "parent_video_id": "umPnAOnxn88",
-      "parent_url": "https://youtu.be/umPnAOnxn88",
-      "tags": [
-        "mortgage rates 2026",
-        "7 percent mortgage math",
-        "FRED mortgage data",
-        "housing market affordability",
-        "10 year treasury yield housing",
-        "mortgage rate breakdown 2026",
-        "fed funds rate housing impact",
-        "us real estate market update"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "6Py-J93Tilw",
-          "at": "2026-11-15T15:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7708416700094908438",
-          "at": "2026-11-15T15:16+00:00"
-        }
-      },
-      "youtube_title": "7.11% Mortgage Rates Just Shattered Home Buying"
-    },
     {
       "id": "2026-11-15_s2",
       "created": "2026-11-15T07:16:44+00:00",
@@ -5773,9 +5685,11 @@
           "at": "2026-12-25T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18157581637589493",
+          "at": "2026-12-25T19:12+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -5815,21 +5729,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "096izAcqJ9o",
+          "at": "2026-12-25T19:13+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "17964842028266352",
+          "at": "2026-12-25T19:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2ec06e8eb273479bb6af8b",
+          "at": "2026-12-25T19:13+00:00"
         }
       },
       "asset_id_es": 939189966,
       "title_es": "EMPLEADO DE GOOGLE A JUICIOS",
-      "caption_es": "Un extrabajador de Google enfrenta cargos penales por usar datos internos en apuestas. ¿El fin de los vacíos legales?"
+      "caption_es": "Un extrabajador de Google enfrenta cargos penales por usar datos internos en apuestas. ¿El fin de los vacíos legales?",
+      "youtube_title": "Why federal prosecutors are targeting Google Polymarket trades"
     },
     {
       "id": "2026-12-25_s3",
