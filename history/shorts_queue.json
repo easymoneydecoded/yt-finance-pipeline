@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T23:15:00+00:00",
-  "pending": 0,
+  "updated": "2026-12-25T07:19:43+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-14_s3",
@@ -5740,6 +5740,132 @@
       "title_es": "MONOPOLIO DE IA: ¿FIN DE LA INNOVACIÓN?",
       "caption_es": "Sam Altman busca un monopolio en IA con nuevas regulaciones. ¿Afectará esto a tus inversiones?",
       "youtube_title": "7,378 S&P 500: The Hidden Corporate Capture Behind Sam Altman's AI Regulation Push"
+    },
+    {
+      "id": "2026-12-25_s1",
+      "created": "2026-12-25T07:19:33+00:00",
+      "date": "2026-12-25",
+      "asset_id": 939188385,
+      "size": 15764999,
+      "title": "How an Army soldier made $400,000 trading Polymarket secrets",
+      "text": "A Special Forces soldier made over four hundred thousand dollars betting on a classified U.S. military raid before it occurred. Gannon Ken Van Dyke placed trades on the prediction market Polymarket ahead of the operation targeting Venezuelan leader Nicolás Maduro. While he claimed he only relied on public news reports, prosecutors charged him with using classified intelligence. A federal jury in Manhattan acquitted him on four counts, including commodities fraud, but convicted him of wire fraud. This marks the first prosecuted insider trading case on a prediction market platform. If you use nonpublic information to trade prediction markets, federal wire fraud laws apply to your wallet. A Special Forces soldier made over four hundred thousand dollars betting on a classified U.S. military raid before it occurred. Follow for a new market story every day.",
+      "parent_title": "The $400,000 Polymarket Bet That Triggered Wire Fraud",
+      "parent_video_id": "49kD1HAVmFk",
+      "parent_url": "https://youtu.be/49kD1HAVmFk",
+      "tags": [
+        "Polymarket insider trading",
+        "prediction markets regulation",
+        "Gannon Ken Van Dyke",
+        "crypto betting legal risk",
+        "wire fraud conviction",
+        "Polymarket lawsuit",
+        "Michele Spagnuolo Google",
+        "prediction market insider trading",
+        "decentralized finance regulation",
+        "crypto wire fraud",
+        "Maduro raid Polymarket"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 939189705,
+      "title_es": "400.000 DÓLARES CON INFORMACIÓN SECRETA",
+      "caption_es": "Un exsoldado ganó 400.000 dólares en una plataforma de apuestas y terminó condenado por fraude electrónico."
+    },
+    {
+      "id": "2026-12-25_s2",
+      "created": "2026-12-25T07:19:37+00:00",
+      "date": "2026-12-25",
+      "asset_id": 939189820,
+      "size": 23933524,
+      "title": "Why federal prosecutors are targeting Google Polymarket trades",
+      "text": "A Google employee faces criminal charges for allegedly trading Polymarket contracts using internal company search data. Prosecutors charged Michele Spagnuolo with money laundering, commodities fraud, and wire fraud after he allegedly placed bets based on Google's nonpublic most searched lists. His trial is scheduled for June twenty twenty-seven, following the recent wire fraud conviction of an Army soldier who traded on classified military info. These cases prove that federal prosecutors do not view crypto prediction markets as lawless gambling sites. If you trade smart contracts using nonpublic information from your employer, you face the exact same wire fraud risks as Wall Street insider trading. A Google employee faces criminal charges for allegedly trading Polymarket contracts using internal company search data. Follow for a new market story every day.",
+      "parent_title": "The $400,000 Polymarket Bet That Triggered Wire Fraud",
+      "parent_video_id": "49kD1HAVmFk",
+      "parent_url": "https://youtu.be/49kD1HAVmFk",
+      "tags": [
+        "Polymarket insider trading",
+        "prediction markets regulation",
+        "Gannon Ken Van Dyke",
+        "crypto betting legal risk",
+        "wire fraud conviction",
+        "Polymarket lawsuit",
+        "Michele Spagnuolo Google",
+        "prediction market insider trading",
+        "decentralized finance regulation",
+        "crypto wire fraud",
+        "Maduro raid Polymarket"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 939189966,
+      "title_es": "EMPLEADO DE GOOGLE A JUICIOS",
+      "caption_es": "Un extrabajador de Google enfrenta cargos penales por usar datos internos en apuestas. ¿El fin de los vacíos legales?"
+    },
+    {
+      "id": "2026-12-25_s3",
+      "created": "2026-12-25T07:19:43+00:00",
+      "date": "2026-12-25",
+      "asset_id": 939190119,
+      "size": 25073904,
+      "title": "Trading prediction markets with nonpublic company information can land you",
+      "text": "Trading prediction markets with nonpublic company information can land you in federal prison for wire fraud. When Special Forces soldier Gannon Ken Van Dyke made over four hundred thousand dollars on Polymarket using classified military raid data, a jury convicted him of wire fraud despite acquitting him on four other charges. Wire fraud does not require traditional stock market rules, only the electronic transfer of money linked to confidential information misuse. As federal prosecutors increase surveillance on blockchain transactions, placing bets on private workplace data carries massive criminal risks. Trading prediction markets with nonpublic company information can land you in federal prison for wire fraud. Follow for a new market story every day.",
+      "parent_title": "The $400,000 Polymarket Bet That Triggered Wire Fraud",
+      "parent_video_id": "49kD1HAVmFk",
+      "parent_url": "https://youtu.be/49kD1HAVmFk",
+      "tags": [
+        "Polymarket insider trading",
+        "prediction markets regulation",
+        "Gannon Ken Van Dyke",
+        "crypto betting legal risk",
+        "wire fraud conviction",
+        "Polymarket lawsuit",
+        "Michele Spagnuolo Google",
+        "prediction market insider trading",
+        "decentralized finance regulation",
+        "crypto wire fraud",
+        "Maduro raid Polymarket"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 939190340,
+      "title_es": "400.000 DÓLARES Y PRISIÓN FEDERAL",
+      "caption_es": "Usar secretos para apostar en internet te puede llevar directo a la cárcel."
     }
   ]
 }
