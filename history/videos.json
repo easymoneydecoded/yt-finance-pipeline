@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:13:56+00:00",
+  "updated": "2026-12-25T23:13:26+00:00",
   "n_videos": 87,
   "videos": [
     {
@@ -71,11 +71,13 @@
       ],
       "shorts_titles": [
         "The $400,000 Polymarket Bet That Triggered Wire Fraud - Part 1",
-        "Why federal prosecutors are targeting Google Polymarket trades"
+        "Why federal prosecutors are targeting Google Polymarket trades",
+        "Trading prediction markets with nonpublic company information can land you"
       ],
       "shorts_ids": [
         "KMZ_z2wa7q0",
-        "096izAcqJ9o"
+        "096izAcqJ9o",
+        "Dce1IGpRtFU"
       ],
       "publish_at": "2026-12-25T14:00+00:00",
       "shorts_publish_at": [],
@@ -88,11 +90,13 @@
       "cta_done": [
         "096izAcqJ9o",
         "49kD1HAVmFk",
+        "Dce1IGpRtFU",
         "KMZ_z2wa7q0"
       ],
       "tpl_done": [
         "096izAcqJ9o",
         "49kD1HAVmFk",
+        "Dce1IGpRtFU",
         "KMZ_z2wa7q0"
       ]
     },

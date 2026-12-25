@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-25T19:13:55+00:00",
-  "pending": 1,
+  "updated": "2026-12-25T23:13:25+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-15_s2",
-      "created": "2026-11-15T07:16:44+00:00",
-      "date": "2026-11-15",
-      "asset_id": 750181785,
-      "size": 9474012,
-      "title": "How the 10-Year Bond Yield Hijacked Your House",
-      "text": "The 10-year Treasury yield surged to 5.15 percent, jumping 1.00 percent in a single day. That one number controls what you pay for housing. Lenders benchmark 30-year fixed loans against government bonds, pushing current mortgage rates up to 7.11 percent. Even with the Fed Funds rate at 3.88 percent, bond yields dictate your real monthly bill. If yields stay high, your house payment stays high. That is why the 10-year Treasury yield surged to 5.15 percent. Follow for a new market story every day.",
-      "parent_title": "7.11% Mortgages Just Broke the Housing Market Forever",
-      "parent_video_id": "umPnAOnxn88",
-      "parent_url": "https://youtu.be/umPnAOnxn88",
-      "tags": [
-        "mortgage rates 2026",
-        "7 percent mortgage math",
-        "FRED mortgage data",
-        "housing market affordability",
-        "10 year treasury yield housing",
-        "mortgage rate breakdown 2026",
-        "fed funds rate housing impact",
-        "us real estate market update"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "kBRMPTjCvGg",
-          "at": "2026-11-15T19:14+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "17871380553659096",
-          "at": "2026-11-15T20:25+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7708479502619478039",
-          "at": "2026-11-15T19:20+00:00"
-        }
-      },
-      "youtube_title": "How the 10-Year Bond Yield Hijacked Your House"
-    },
     {
       "id": "2026-11-15_s3",
       "created": "2026-11-15T07:16:46+00:00",
@@ -5778,21 +5734,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "Dce1IGpRtFU",
+          "at": "2026-12-25T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "17920481013517181",
+          "at": "2026-12-25T23:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2ef8902f1c20ba91f99ec6",
+          "at": "2026-12-25T23:13+00:00"
         }
       },
       "asset_id_es": 939190340,
       "title_es": "400.000 DÓLARES Y PRISIÓN FEDERAL",
-      "caption_es": "Usar secretos para apostar en internet te puede llevar directo a la cárcel."
+      "caption_es": "Usar secretos para apostar en internet te puede llevar directo a la cárcel.",
+      "youtube_title": "Trading prediction markets with nonpublic company information can land you"
     }
   ]
 }
