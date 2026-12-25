@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:19:43+00:00",
+  "updated": "2026-12-25T15:14:58+00:00",
   "pending": 3,
   "items": [
     {
@@ -5767,21 +5767,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "KMZ_z2wa7q0",
+          "at": "2026-12-25T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2e886ec4e614999ee92583",
+          "at": "2026-12-25T15:14+00:00"
         }
       },
       "asset_id_es": 939189705,
       "title_es": "400.000 DÓLARES CON INFORMACIÓN SECRETA",
-      "caption_es": "Un exsoldado ganó 400.000 dólares en una plataforma de apuestas y terminó condenado por fraude electrónico."
+      "caption_es": "Un exsoldado ganó 400.000 dólares en una plataforma de apuestas y terminó condenado por fraude electrónico.",
+      "youtube_title": "The $400,000 Polymarket Bet That Triggered Wire Fraud - Part 1"
     },
     {
       "id": "2026-12-25_s2",

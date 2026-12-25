@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:19:43+00:00",
+  "updated": "2026-12-25T15:14:59+00:00",
   "n_videos": 87,
   "videos": [
     {
@@ -69,14 +69,28 @@
         8426051,
         7841671
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "The $400,000 Polymarket Bet That Triggered Wire Fraud - Part 1"
+      ],
+      "shorts_ids": [
+        "KMZ_z2wa7q0"
+      ],
       "publish_at": "2026-12-25T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Do you think prediction markets should face the exact same insider trading laws as Wall Street stocks?",
       "playlist": "Crypto & Alternative Assets",
       "quality": 8.4,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgzxxnT8mxxHkqCfLU54AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "49kD1HAVmFk",
+        "KMZ_z2wa7q0"
+      ],
+      "tpl_done": [
+        "49kD1HAVmFk",
+        "KMZ_z2wa7q0"
+      ]
     },
     {
       "date": "2026-12-24",
