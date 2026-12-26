@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-26T15:12:21+00:00",
-  "pending": 2,
+  "updated": "2026-12-26T19:13:18+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-16_s1",
-      "created": "2026-11-16T07:28:51+00:00",
-      "date": "2026-11-16",
-      "asset_id": 753902467,
-      "size": 12432774,
-      "title": "Check Your 401k Before Tomorrow's Market Open",
-      "text": "Check your retirement account right now before Wall Street algorithmically liquidates your positions. Ten-year Treasury yields just slammed into 5.15 percent, triggering instant institutional dumping across equities. The Nasdaq 100 fell 1.22 percent in a single session to 27,943.74 as big money fled to risk-free sovereign debt. With Fed Funds at 3.88 percent as of November 12, 2026, long-term yields are demanding a brutal valuation reset. Don't let your target-date fund become institutional exit liquidity. Follow for a new market story every day.",
-      "parent_title": "5.15% Risk-Free Treasuries vs 401k Stocks: Wall Street's Sudden Liquidation",
-      "parent_video_id": "pyWllZRS_5Y",
-      "parent_url": "https://youtu.be/pyWllZRS_5Y",
-      "tags": [
-        "10Y Treasury yield 5.15",
-        "5.15 percent bond yield",
-        "401k liquidation",
-        "target date fund crash",
-        "Treasury yield surge 2026",
-        "stock market repricing",
-        "Fed funds rate 3.88",
-        "30 year mortgage rate 7.11",
-        "retirement portfolio crisis",
-        "institutional selling"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "9rTfrH5hx78",
-          "at": "2026-11-16T15:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7708787705635915798",
-          "at": "2026-11-16T15:17+00:00"
-        }
-      },
-      "youtube_title": "Check Your 401k Before Tomorrow's Market Open"
-    },
     {
       "id": "2026-11-16_s2",
       "created": "2026-11-16T07:28:53+00:00",
@@ -5790,21 +5746,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "4t4e_aqTCTk",
+          "at": "2026-12-26T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18122473913107731",
+          "at": "2026-12-26T19:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b3011c9a2aab1929683e6d2",
+          "at": "2026-12-26T19:13+00:00"
         }
       },
       "asset_id_es": 945196524,
       "title_es": "HIPOTECAS AL 7,21 %",
-      "caption_es": "Las hipotecas alcanzan el 7,21 % mientras la deuda y la inflación ahogan tu bolsillo cada día."
+      "caption_es": "Las hipotecas alcanzan el 7,21 % mientras la deuda y la inflación ahogan tu bolsillo cada día.",
+      "youtube_title": "How a 7.21% mortgage rate and 4% unemployment are breaking your budget"
     },
     {
       "id": "2026-12-26_s3",
