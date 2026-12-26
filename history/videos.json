@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:54:01+00:00",
+  "updated": "2026-12-26T15:12:22+00:00",
   "n_videos": 88,
   "videos": [
     {
@@ -70,14 +70,28 @@
         1326864,
         5119239
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why Synchrony Financial's 18% delinquency spike proves consumers are broke"
+      ],
+      "shorts_ids": [
+        "HE274fbarW0"
+      ],
       "publish_at": "2026-12-26T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you noticing Synchrony or other major card issuers tightening credit limits in your account?",
       "playlist": "Savings, Rates & Banks",
       "quality": 7.7,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgxKGe6qosnwdpg68Qx4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "HE274fbarW0",
+        "MrmRzLaCgBU"
+      ],
+      "tpl_done": [
+        "HE274fbarW0",
+        "MrmRzLaCgBU"
+      ]
     },
     {
       "date": "2026-12-25",

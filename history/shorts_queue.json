@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-26T07:54:01+00:00",
-  "pending": 3,
+  "updated": "2026-12-26T15:12:21+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-15_s3",
-      "created": "2026-11-15T07:16:46+00:00",
-      "date": "2026-11-15",
-      "asset_id": 750181857,
-      "size": 10870174,
-      "title": "Why Housing Affordability Is Broken Right Now",
-      "text": "Consumer sentiment sits at a low 48.1 while 30-year mortgage rates hold at 7.11 percent according to FRED data. Meanwhile, unemployment sits at 4.1 percent, meaning people have jobs but lack purchasing power. When interest expenses consume over half your monthly housing check, building home equity takes decades longer. Relying on quick rate cuts to refinance is a major gamble in this high-yield environment, which explains why consumer sentiment sits at a low 48.1. Follow for a new market story every day.",
-      "parent_title": "7.11% Mortgages Just Broke the Housing Market Forever",
-      "parent_video_id": "umPnAOnxn88",
-      "parent_url": "https://youtu.be/umPnAOnxn88",
-      "tags": [
-        "mortgage rates 2026",
-        "7 percent mortgage math",
-        "FRED mortgage data",
-        "housing market affordability",
-        "10 year treasury yield housing",
-        "mortgage rate breakdown 2026",
-        "fed funds rate housing impact",
-        "us real estate market update"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "6fllBW2dRrs",
-          "at": "2026-11-15T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18101423018392958",
-          "at": "2026-11-16T03:06+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7708540419705030678",
-          "at": "2026-11-15T23:16+00:00"
-        }
-      },
-      "youtube_title": "Why Housing Affordability Is Broken Right Now"
-    },
     {
       "id": "2026-11-16_s1",
       "created": "2026-11-16T07:28:51+00:00",
@@ -5784,21 +5740,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "HE274fbarW0",
+          "at": "2026-12-26T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18481307575191507",
+          "at": "2026-12-26T15:12+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b2fd94fafc8c951d9ec512a",
+          "at": "2026-12-26T15:12+00:00"
         }
       },
       "asset_id_es": 945196282,
       "title_es": "¡IMPAGOS +18 %!",
-      "caption_es": "La deuda de las familias alcanza niveles peligrosos mientras Wall Street mira hacia otro lado."
+      "caption_es": "La deuda de las familias alcanza niveles peligrosos mientras Wall Street mira hacia otro lado.",
+      "youtube_title": "Why Synchrony Financial's 18% delinquency spike proves consumers are broke"
     },
     {
       "id": "2026-12-26_s2",
