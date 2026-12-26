@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-26T23:15:02+00:00",
-  "pending": 1,
+  "updated": "2026-12-26T23:33:37+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-16_s2",
-      "created": "2026-11-16T07:28:53+00:00",
-      "date": "2026-11-16",
-      "asset_id": 753902540,
-      "size": 11941066,
-      "title": "Stop Buying Gold Until You See 5.15% Yields",
-      "text": "Stop buying gold as a safe haven until you see what Treasury yields just did to institutional desks. With ten-year Treasuries paying 5.15 percent guaranteed, holding non-yielding metals carries a devastating opportunity cost. Gold fell 1.09 percent yesterday down to 3,844.10 as capital flooded into US sovereign bonds. Meanwhile, the euro slipped 0.30 percent against the dollar to 1.10. When risk-free paper pays over five percent, traditional hedges get dumped immediately. Follow for a new market story every day.",
-      "parent_title": "5.15% Risk-Free Treasuries vs 401k Stocks: Wall Street's Sudden Liquidation",
-      "parent_video_id": "pyWllZRS_5Y",
-      "parent_url": "https://youtu.be/pyWllZRS_5Y",
-      "tags": [
-        "10Y Treasury yield 5.15",
-        "5.15 percent bond yield",
-        "401k liquidation",
-        "target date fund crash",
-        "Treasury yield surge 2026",
-        "stock market repricing",
-        "Fed funds rate 3.88",
-        "30 year mortgage rate 7.11",
-        "retirement portfolio crisis",
-        "institutional selling"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "YRjxA-kGKrk",
-          "at": "2026-11-16T19:14+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "descarga: 404 Client Error: Not Found for url: https://api.github.com/repos/easymoneydecoded/yt-finance-pipeline/releases/assets/753902540"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7708850657578551298",
-          "at": "2026-11-16T19:20+00:00"
-        }
-      },
-      "youtube_title": "Stop Buying Gold Until You See 5.15% Yields"
-    },
     {
       "id": "2026-11-16_s3",
       "created": "2026-11-16T07:28:54+00:00",
@@ -5802,9 +5758,11 @@
           "at": "2026-12-26T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18105214766554155",
+          "at": "2026-12-26T23:33+00:00"
         },
         "tiktok": {
           "status": "done",
