@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:13:18+00:00",
+  "updated": "2026-12-26T23:15:02+00:00",
   "pending": 1,
   "items": [
     {
@@ -5796,21 +5796,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "uYc9okqS7qQ",
+          "at": "2026-12-26T23:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b304a71bddff749a84aa264",
+          "at": "2026-12-26T23:15+00:00"
         }
       },
       "asset_id_es": 945196682,
       "title_es": "CONSUMIDOR EN MÍNIMOS: 51.5",
-      "caption_es": "Las bolsas suben, pero las cuentas corrientes están vacías. ¿Cómo estás aguantando esta crisis?"
+      "caption_es": "Las bolsas suben, pero las cuentas corrientes están vacías. ¿Cómo estás aguantando esta crisis?",
+      "youtube_title": "Your high-yield savings account is hiding a 51.5 consumer crisis"
     }
   ]
 }

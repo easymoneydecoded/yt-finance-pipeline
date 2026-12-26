@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:13:19+00:00",
+  "updated": "2026-12-26T23:15:03+00:00",
   "n_videos": 88,
   "videos": [
     {
@@ -72,11 +72,13 @@
       ],
       "shorts_titles": [
         "Why Synchrony Financial's 18% delinquency spike proves consumers are broke",
-        "How a 7.21% mortgage rate and 4% unemployment are breaking your budget"
+        "How a 7.21% mortgage rate and 4% unemployment are breaking your budget",
+        "Your high-yield savings account is hiding a 51.5 consumer crisis"
       ],
       "shorts_ids": [
         "HE274fbarW0",
-        "4t4e_aqTCTk"
+        "4t4e_aqTCTk",
+        "uYc9okqS7qQ"
       ],
       "publish_at": "2026-12-26T14:00+00:00",
       "shorts_publish_at": [],
@@ -89,12 +91,14 @@
       "cta_done": [
         "4t4e_aqTCTk",
         "HE274fbarW0",
-        "MrmRzLaCgBU"
+        "MrmRzLaCgBU",
+        "uYc9okqS7qQ"
       ],
       "tpl_done": [
         "4t4e_aqTCTk",
         "HE274fbarW0",
-        "MrmRzLaCgBU"
+        "MrmRzLaCgBU",
+        "uYc9okqS7qQ"
       ]
     },
     {
