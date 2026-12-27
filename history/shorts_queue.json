@@ -1,53 +1,7 @@
 {
-  "updated": "2026-12-27T08:02:16+00:00",
-  "pending": 3,
+  "updated": "2026-12-27T15:13:15+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-16_s3",
-      "created": "2026-11-16T07:28:54+00:00",
-      "date": "2026-11-16",
-      "asset_id": 753902591,
-      "size": 14148608,
-      "title": "7.11% Mortgage Rates Are Trashing Retirement Accounts",
-      "text": "If you think 7.11 percent mortgage rates only hurt home buyers, your 401k is walking blind into a disaster. Official Fed data from November 12, 2026, sets mortgage rates at 7.11 percent, driving consumer sentiment down to 48.1 as of September 1. High debt service costs are squeezing corporate profit margins across the board, pulling the S&P 500 down 0.40 percent to 7,561.67. Expensive credit is crushing both housing and corporate balance sheets—audit your stock risk today. Follow for a new market story every day.",
-      "parent_title": "5.15% Risk-Free Treasuries vs 401k Stocks: Wall Street's Sudden Liquidation",
-      "parent_video_id": "pyWllZRS_5Y",
-      "parent_url": "https://youtu.be/pyWllZRS_5Y",
-      "tags": [
-        "10Y Treasury yield 5.15",
-        "5.15 percent bond yield",
-        "401k liquidation",
-        "target date fund crash",
-        "Treasury yield surge 2026",
-        "stock market repricing",
-        "Fed funds rate 3.88",
-        "30 year mortgage rate 7.11",
-        "retirement portfolio crisis",
-        "institutional selling"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "GF9k3KsdZHM",
-          "at": "2026-11-16T23:18+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18136186264741808",
-          "at": "2026-11-17T00:11+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7708913298112055318",
-          "at": "2026-11-16T23:22+00:00"
-        }
-      },
-      "youtube_title": "7.11% Mortgage Rates Are Trashing Retirement Accounts"
-    },
     {
       "id": "2026-11-17_s1",
       "created": "2026-11-17T07:43:21+00:00",
@@ -5801,21 +5755,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "nV0med5Di3A",
+          "at": "2026-12-27T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18018807215763684",
+          "at": "2026-12-27T15:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b312b04819d67b3f2358fff",
+          "at": "2026-12-27T15:13+00:00"
         }
       },
       "asset_id_es": 951054577,
       "title_es": "INFLACIÓN AL 3,8 %",
-      "caption_es": "La inflación sorprende al alza y la Reserva Federal podría subir los tipos de interés de nuevo. ¿Qué pasará con tus deudas?"
+      "caption_es": "La inflación sorprende al alza y la Reserva Federal podría subir los tipos de interés de nuevo. ¿Qué pasará con tus deudas?",
+      "youtube_title": "The Insider Leak"
     },
     {
       "id": "2026-12-27_s2",

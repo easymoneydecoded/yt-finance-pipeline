@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T08:02:16+00:00",
+  "updated": "2026-12-27T15:13:16+00:00",
   "n_videos": 89,
   "videos": [
     {
@@ -69,14 +69,28 @@
         38440688,
         38422605
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "The Insider Leak"
+      ],
+      "shorts_ids": [
+        "nV0med5Di3A"
+      ],
       "publish_at": "2026-12-27T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you rotating out of vulnerable asset classes before institutional desks reprice? Let us know below.",
       "playlist": "Inflation & The Economy",
       "quality": 5.1,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgzVAIybf98_kdpzh5d4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "nV0med5Di3A",
+        "tPiW835wENg"
+      ],
+      "tpl_done": [
+        "nV0med5Di3A",
+        "tPiW835wENg"
+      ]
     },
     {
       "date": "2026-12-26",
