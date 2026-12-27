@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:13:23+00:00",
+  "updated": "2026-12-27T23:14:56+00:00",
   "n_videos": 89,
   "videos": [
     {
@@ -71,11 +71,13 @@
       ],
       "shorts_titles": [
         "The Insider Leak",
-        "The Borrowing Wall"
+        "The Borrowing Wall",
+        "The GDP Shield"
       ],
       "shorts_ids": [
         "nV0med5Di3A",
-        "vg1yl2UKta8"
+        "vg1yl2UKta8",
+        "uKmPOzjO-Nw"
       ],
       "publish_at": "2026-12-27T14:00+00:00",
       "shorts_publish_at": [],
@@ -88,11 +90,13 @@
       "cta_done": [
         "nV0med5Di3A",
         "tPiW835wENg",
+        "uKmPOzjO-Nw",
         "vg1yl2UKta8"
       ],
       "tpl_done": [
         "nV0med5Di3A",
         "tPiW835wENg",
+        "uKmPOzjO-Nw",
         "vg1yl2UKta8"
       ]
     },

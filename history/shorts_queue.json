@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:13:22+00:00",
+  "updated": "2026-12-27T23:14:55+00:00",
   "pending": 1,
   "items": [
     {
@@ -5804,21 +5804,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "uKmPOzjO-Nw",
+          "at": "2026-12-27T23:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b319be99b5f4b6fc80c5249",
+          "at": "2026-12-27T23:14+00:00"
         }
       },
       "asset_id_es": 951056977,
       "title_es": "PIB del 4,3 %: adiós a bajar los tipos",
-      "caption_es": "La economía sigue demasiado fuerte y los tipos de interés no van a bajar. ¿Cómo afecta esto a tus inversiones?"
+      "caption_es": "La economía sigue demasiado fuerte y los tipos de interés no van a bajar. ¿Cómo afecta esto a tus inversiones?",
+      "youtube_title": "The GDP Shield"
     }
   ]
 }
