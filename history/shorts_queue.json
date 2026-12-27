@@ -1,54 +1,7 @@
 {
-  "updated": "2026-12-27T15:13:15+00:00",
-  "pending": 2,
+  "updated": "2026-12-27T19:13:22+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-17_s1",
-      "created": "2026-11-17T07:43:21+00:00",
-      "date": "2026-11-17",
-      "asset_id": 758117122,
-      "size": 15365499,
-      "title": "Nasdaq-100 Liquidity Trap: Why 27,197 Is a Dangerous Institutional Level",
-      "text": "Smart money is dumping tech as the Nasdaq-100 crashes down to 27,197.15, leaving retail buyers holding a toxic bag. At the same time, the VIX volatility index spiked 18.70 percent to 22.91 as fear swept through Wall Street trading desks. When volatility jumps this fast, institutional desks rebalance out of risk assets immediately. Check your portfolio support levels before the next opening bell hits. Smart money is dumping tech as the Nasdaq-100 crashes down to 27,197.15. Follow for a new market story every day.",
-      "parent_title": "Nasdaq-100 Liquidity Evaporates. Why 27,197 Is a Deadly Institutional Trap",
-      "parent_video_id": "S38F4pGXPLs",
-      "parent_url": "https://youtu.be/S38F4pGXPLs",
-      "tags": [
-        "Nasdaq 100 bottom charts",
-        "Nasdaq technical analysis 2026",
-        "S&P 500 support levels",
-        "VIX volatility market drop",
-        "Nasdaq 100 index today",
-        "stock market correction 2026",
-        "tech stocks drop analysis",
-        "Wall Street institutional positioning",
-        "S&P 500 7416",
-        "VIX 22.91 spike",
-        "Nasdaq 27197",
-        "trading support levels"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "1dyey1yd-Qs",
-          "at": "2026-11-17T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18123230627474302",
-          "at": "2026-11-17T15:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7709158672315811863",
-          "at": "2026-11-17T15:15+00:00"
-        }
-      },
-      "youtube_title": "Nasdaq-100 Liquidity Evaporates. Why 27,197 Is a Deadly Institutional Trap - Part 1"
-    },
     {
       "id": "2026-11-17_s2",
       "created": "2026-11-17T07:43:23+00:00",
@@ -5803,21 +5756,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "vg1yl2UKta8",
+          "at": "2026-12-27T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18122591777136867",
+          "at": "2026-12-27T19:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b31634d3ea67203714cd18d",
+          "at": "2026-12-27T19:13+00:00"
         }
       },
       "asset_id_es": 951056642,
       "title_es": "HIPOTECA AL 7,21 %",
-      "caption_es": "Las tasas siguen subiendo y tu dinero pierde valor cada mes. ¿Estás preparado para lo que viene?"
+      "caption_es": "Las tasas siguen subiendo y tu dinero pierde valor cada mes. ¿Estás preparado para lo que viene?",
+      "youtube_title": "The Borrowing Wall"
     },
     {
       "id": "2026-12-27_s3",
