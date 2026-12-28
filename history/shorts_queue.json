@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T03:15:56+00:00",
-  "pending": 0,
+  "updated": "2026-12-28T08:01:24+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-17_s3",
@@ -5780,6 +5780,129 @@
       "title_es": "PIB del 4,3 %: adiós a bajar los tipos",
       "caption_es": "La economía sigue demasiado fuerte y los tipos de interés no van a bajar. ¿Cómo afecta esto a tus inversiones?",
       "youtube_title": "The GDP Shield"
+    },
+    {
+      "id": "2026-12-28_s1",
+      "created": "2026-12-28T08:01:01+00:00",
+      "date": "2026-12-28",
+      "asset_id": 957065699,
+      "size": 11516547,
+      "title": "Why replacing your SUV breaks your insurance rates",
+      "text": "Changing your vehicle could double your annual car insurance costs instantly. MarketWatch reported on a driver facing a doubled policy after trying to replace an SUV under a rate lock. Keeping a 1,700 dollar annual policy relies on maintaining your exact vehicle contract. Once you trade in, insurance carriers reset rates to match current market inflation. When combined with elevated loan rates, your monthly transit budget breaks immediately. Check carrier terms before replacing your car to avoid the 1,700 dollar rate lock trap. Follow for a new market story every day.",
+      "parent_title": "$993M: Capital One’s Stealth Trap for Your Next Car Loan",
+      "parent_video_id": "puGk8VxzdOQ",
+      "parent_url": "https://youtu.be/puGk8VxzdOQ",
+      "tags": [
+        "Capital One Cars.com acquisition",
+        "auto loan rate lock",
+        "car insurance increase 2027",
+        "auto financing risk",
+        "Capital One auto loan",
+        "Cars com acquisition",
+        "car buying costs",
+        "auto loan rates",
+        "car insurance rates",
+        "Capital One stock COF"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 957065884,
+      "title_es": "SEGURO DE AUTO: TRAMPA DE 1.700 DÓLARES",
+      "caption_es": "Cambiar de coche te puede costar mucho más de lo que imaginas por culpa de las aseguradoras."
+    },
+    {
+      "id": "2026-12-28_s2",
+      "created": "2026-12-28T08:01:07+00:00",
+      "date": "2026-12-28",
+      "asset_id": 957066053,
+      "size": 10861520,
+      "title": "Capital One spent 993 million dollars to control car buyers",
+      "text": "Capital One spent 993 million dollars buying Cars dot com. That mega acquisition places one of America's largest lenders directly inside the search bar where you browse for vehicles. Instead of waiting for you to apply for credit at a dealership, the bank controls inventory listings and pre-approval offers at step one. Controlling vehicle search allows lenders to steer financing terms before you compare options. That is how a 993 million dollar deal locks down auto financing. Follow for a new market story every day.",
+      "parent_title": "$993M: Capital One’s Stealth Trap for Your Next Car Loan",
+      "parent_video_id": "puGk8VxzdOQ",
+      "parent_url": "https://youtu.be/puGk8VxzdOQ",
+      "tags": [
+        "Capital One Cars.com acquisition",
+        "auto loan rate lock",
+        "car insurance increase 2027",
+        "auto financing risk",
+        "Capital One auto loan",
+        "Cars com acquisition",
+        "car buying costs",
+        "auto loan rates",
+        "car insurance rates",
+        "Capital One stock COF"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 957066329,
+      "title_es": "993 MILLONES POR CARS.COM",
+      "caption_es": "Capital One acaba de gastar 993 millones de dólares para controlar la búsqueda de autos y tus opciones de crédito."
+    },
+    {
+      "id": "2026-12-28_s3",
+      "created": "2026-12-28T08:01:24+00:00",
+      "date": "2026-12-28",
+      "asset_id": 957066530,
+      "size": 8911064,
+      "title": "Why high interest rates lock auto buyers into bad deals",
+      "text": "A 5.03 percent Treasury yield is crushing everyday vehicle shopping budgets. Federal Reserve data puts the Fed funds rate at 4.14 percent, forcing auto lenders to maintain high financing floors. Meanwhile, official consumer sentiment dropped to 51.5 as households struggle with debt. High interest rates mean buyers rely on dealer financing, right when banks acquire search portals to steer loan offers. Understand borrowing benchmark yields so a 5.03 percent rate benchmark does not destroy your monthly payment. Follow for a new market story every day.",
+      "parent_title": "$993M: Capital One’s Stealth Trap for Your Next Car Loan",
+      "parent_video_id": "puGk8VxzdOQ",
+      "parent_url": "https://youtu.be/puGk8VxzdOQ",
+      "tags": [
+        "Capital One Cars.com acquisition",
+        "auto loan rate lock",
+        "car insurance increase 2027",
+        "auto financing risk",
+        "Capital One auto loan",
+        "Cars com acquisition",
+        "car buying costs",
+        "auto loan rates",
+        "car insurance rates",
+        "Capital One stock COF"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 957067700,
+      "title_es": "RENDIMIENTO AL 5,03 %",
+      "caption_es": "Los altos tipos de interés y el rendimiento del 5,03 % encarecen la compra de tu coche."
     }
   ]
 }
