@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-28T19:13:20+00:00",
-  "pending": 1,
+  "updated": "2026-12-28T23:15:18+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-18_s1",
-      "created": "2026-11-18T07:30:37+00:00",
-      "date": "2026-11-18",
-      "asset_id": 762391780,
-      "size": 21240761,
-      "title": "Why the Fed labeled AI the top danger to Wall Street",
-      "text": "Eighty-seven percent of institutional market participants in a new Federal Reserve survey just voted artificial intelligence as the greatest risk to the financial system. That is up from fifty percent in the spring survey, surpassing a risk asset correction at fifty-two percent. The central bank warned about complex debt financing, elevated stock valuations, and hedge fund leverage at its highest level since two thousand thirteen. Wall Street big banks financed massive data center buildouts assuming profits were guaranteed. If corporate earnings disappoint, leveraged credit unspools. Eighty-seven percent of institutional market participants in a new Federal Reserve survey just voted artificial intelligence as the greatest risk to the financial system. Follow for a new market story every day.",
-      "parent_title": "Before December 1st, Check Your Portfolio for This Fed Risk",
-      "parent_video_id": "65ZJDMVkOrY",
-      "parent_url": "https://youtu.be/65ZJDMVkOrY",
-      "tags": [
-        "Fed AI risk survey",
-        "financial system threat AI",
-        "AI data center debt bubble",
-        "Federal Reserve systemic risk",
-        "market correction risk",
-        "hedge fund leverage 2013",
-        "tech stock valuation risk",
-        "S&P 500 tech debt",
-        "data center energy crisis",
-        "Federal Reserve survey 2026"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "_c6z0E__SB4",
-          "at": "2026-11-18T15:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7709530135661496342",
-          "at": "2026-11-18T15:17+00:00"
-        }
-      },
-      "youtube_title": "Why the Fed labeled AI the top danger to Wall Street"
-    },
     {
       "id": "2026-11-18_s3",
       "created": "2026-11-18T07:30:41+00:00",
@@ -5809,21 +5765,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "jHjBJnpBIsA",
+          "at": "2026-12-28T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18521087458096287",
+          "at": "2026-12-28T23:15+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b32ed805ad327e5217ce4ac",
+          "at": "2026-12-28T23:15+00:00"
         }
       },
       "asset_id_es": 957067700,
       "title_es": "RENDIMIENTO AL 5,03 %",
-      "caption_es": "Los altos tipos de interés y el rendimiento del 5,03 % encarecen la compra de tu coche."
+      "caption_es": "Los altos tipos de interés y el rendimiento del 5,03 % encarecen la compra de tu coche.",
+      "youtube_title": "Why high interest rates lock auto buyers into bad deals"
     }
   ]
 }
