@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:15:08+00:00",
+  "updated": "2026-12-28T19:13:21+00:00",
   "n_videos": 90,
   "videos": [
     {
@@ -72,10 +72,12 @@
         7154226
       ],
       "shorts_titles": [
-        "Why replacing your SUV breaks your insurance rates"
+        "Why replacing your SUV breaks your insurance rates",
+        "Capital One spent 993 million dollars to control car buyers"
       ],
       "shorts_ids": [
-        "zDqufUY59R0"
+        "zDqufUY59R0",
+        "6mpeHvdyn1o"
       ],
       "publish_at": "2026-12-28T14:00+00:00",
       "shorts_publish_at": [],
@@ -86,10 +88,12 @@
       "comment_id": "Ugy2UiT1jBQA9JTBqTR4AaABAg",
       "shorts_commented": [],
       "cta_done": [
+        "6mpeHvdyn1o",
         "puGk8VxzdOQ",
         "zDqufUY59R0"
       ],
       "tpl_done": [
+        "6mpeHvdyn1o",
         "puGk8VxzdOQ",
         "zDqufUY59R0"
       ]
