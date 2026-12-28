@@ -1,55 +1,7 @@
 {
-  "updated": "2026-12-28T08:01:24+00:00",
-  "pending": 3,
+  "updated": "2026-12-28T15:15:07+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-17_s3",
-      "created": "2026-11-17T07:43:24+00:00",
-      "date": "2026-11-17",
-      "asset_id": 758117284,
-      "size": 13297032,
-      "title": "Gold Vaults to $3,876: Institutional Desks Abandon Growth for Hard Assets",
-      "text": "Wall Street is ditching growth stocks for hard assets as gold climbs 0.62 percent to reach 3,876.80 dollars per ounce today. Smart money is rotating away from high-beta equities and into hard safe havens as the 10-year Treasury yield hovers at 5.12 percent. When gold and volatility rise while stocks drop, institutional capital is signaling defensive positioning. Check your asset allocation before the trend accelerates. Wall Street is ditching growth stocks for hard assets as gold climbs 0.62 percent to reach 3,876.80 dollars per ounce today. Follow for a new market story every day.",
-      "parent_title": "Nasdaq-100 Liquidity Evaporates. Why 27,197 Is a Deadly Institutional Trap",
-      "parent_video_id": "S38F4pGXPLs",
-      "parent_url": "https://youtu.be/S38F4pGXPLs",
-      "tags": [
-        "Nasdaq 100 bottom charts",
-        "Nasdaq technical analysis 2026",
-        "S&P 500 support levels",
-        "VIX volatility market drop",
-        "Nasdaq 100 index today",
-        "stock market correction 2026",
-        "tech stocks drop analysis",
-        "Wall Street institutional positioning",
-        "S&P 500 7416",
-        "VIX 22.91 spike",
-        "Nasdaq 27197",
-        "trading support levels"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "MUwiJg_-2-Y",
-          "at": "2026-11-17T23:14+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18376278466213619",
-          "at": "2026-11-17T23:15+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7709282476115658775",
-          "at": "2026-11-17T23:17+00:00"
-        }
-      },
-      "youtube_title": "Gold Vaults to $3,876: Institutional Desks Abandon Growth for Hard Assets"
-    },
     {
       "id": "2026-11-18_s2",
       "created": "2026-11-18T07:30:39+00:00",
@@ -5806,21 +5758,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zDqufUY59R0",
+          "at": "2026-12-28T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "17871564711677623",
+          "at": "2026-12-28T15:14+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b327cf5f5b4c7a14e0e354e",
+          "at": "2026-12-28T15:15+00:00"
         }
       },
       "asset_id_es": 957065884,
       "title_es": "SEGURO DE AUTO: TRAMPA DE 1.700 DÓLARES",
-      "caption_es": "Cambiar de coche te puede costar mucho más de lo que imaginas por culpa de las aseguradoras."
+      "caption_es": "Cambiar de coche te puede costar mucho más de lo que imaginas por culpa de las aseguradoras.",
+      "youtube_title": "Why replacing your SUV breaks your insurance rates"
     },
     {
       "id": "2026-12-28_s2",

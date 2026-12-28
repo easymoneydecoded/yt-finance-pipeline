@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:01:24+00:00",
+  "updated": "2026-12-28T15:15:08+00:00",
   "n_videos": 90,
   "videos": [
     {
@@ -71,14 +71,28 @@
         38854021,
         7154226
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why replacing your SUV breaks your insurance rates"
+      ],
+      "shorts_ids": [
+        "zDqufUY59R0"
+      ],
       "publish_at": "2026-12-28T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Would you switch auto insurance providers if buying a new car doubled your annual rate?",
       "playlist": "Savings, Rates & Banks",
       "quality": 6.3,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "Ugy2UiT1jBQA9JTBqTR4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "puGk8VxzdOQ",
+        "zDqufUY59R0"
+      ],
+      "tpl_done": [
+        "puGk8VxzdOQ",
+        "zDqufUY59R0"
+      ]
     },
     {
       "date": "2026-12-27",
