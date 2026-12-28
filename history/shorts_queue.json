@@ -1,54 +1,7 @@
 {
-  "updated": "2026-12-28T02:50:14+00:00",
-  "pending": 1,
+  "updated": "2026-12-28T03:15:56+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-17_s2",
-      "created": "2026-11-17T07:43:23+00:00",
-      "date": "2026-11-17",
-      "asset_id": 758117191,
-      "size": 17289633,
-      "title": "CBOE Volatility Surge: 22.91 VIX Exposes Major Margin Pressures",
-      "text": "Options desks are panicking as the VIX volatility index surges 18.70 percent to 22.91, exposing extreme leverage across prime brokerage accounts. Mercado yfinance data shows the S&P 500 sliding 1.92 percent down to 7,416.59 while tech stocks took heavy losses. Institutional investors are scrambling to hedge their positions as risk-off sentiment takes over. Keep your eyes on these exact support levels before making your next trade. Options desks are panicking as the VIX volatility index surges 18.70 percent to 22.91. Follow for a new market story every day.",
-      "parent_title": "Nasdaq-100 Liquidity Evaporates. Why 27,197 Is a Deadly Institutional Trap",
-      "parent_video_id": "S38F4pGXPLs",
-      "parent_url": "https://youtu.be/S38F4pGXPLs",
-      "tags": [
-        "Nasdaq 100 bottom charts",
-        "Nasdaq technical analysis 2026",
-        "S&P 500 support levels",
-        "VIX volatility market drop",
-        "Nasdaq 100 index today",
-        "stock market correction 2026",
-        "tech stocks drop analysis",
-        "Wall Street institutional positioning",
-        "S&P 500 7416",
-        "VIX 22.91 spike",
-        "Nasdaq 27197",
-        "trading support levels"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "ukI2XBVGmCw",
-          "at": "2026-11-17T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17917300227558885",
-          "at": "2026-11-17T19:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7709220462694041622",
-          "at": "2026-11-17T19:15+00:00"
-        }
-      },
-      "youtube_title": "CBOE Volatility Surge: 22.91 VIX Exposes Major Margin Pressures"
-    },
     {
       "id": "2026-11-17_s3",
       "created": "2026-11-17T07:43:24+00:00",
@@ -5810,9 +5763,11 @@
           "at": "2026-12-27T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18185842270437301",
+          "at": "2026-12-28T03:15+00:00"
         },
         "tiktok": {
           "status": "done",
