@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T23:15:18+00:00",
-  "pending": 0,
+  "updated": "2026-12-29T07:56:48+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-18_s3",
@@ -5787,6 +5787,144 @@
       "title_es": "RENDIMIENTO AL 5,03 %",
       "caption_es": "Los altos tipos de interés y el rendimiento del 5,03 % encarecen la compra de tu coche.",
       "youtube_title": "Why high interest rates lock auto buyers into bad deals"
+    },
+    {
+      "id": "2026-12-29_s1",
+      "created": "2026-12-29T07:56:32+00:00",
+      "date": "2026-12-29",
+      "asset_id": 963680782,
+      "size": 5204814,
+      "title": "The Fed Rate and Global Liquidity Shift You Missed",
+      "text": "With the fed funds rate at 4.14, traditional Western banks are locking down their balance sheets. But Japanese institutions are moving in the opposite direction. They are financing India's expanding credit sector while sentiment lags at 51.5. Capital always flows where it is treated best. Make sure your portfolio accounts for this global liquidity re-routing. Follow for a new market story every day.",
+      "parent_title": "THE $42B INDIA BET",
+      "parent_video_id": "MYGpasnxESM",
+      "parent_url": "https://youtu.be/MYGpasnxESM",
+      "tags": [
+        "Japan megabanks",
+        "India credit boom",
+        "global liquidity",
+        "emerging market debt",
+        "10Y Yield",
+        "USDINR",
+        "Fed Funds Rate",
+        "macro economics",
+        "cross border capital",
+        "banking news",
+        "credit markets",
+        "Asian banking",
+        "foreign investment",
+        "debt exposure",
+        "global markets"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 963680912,
+      "title_es": "TIPOS DE LA FED AL 4,14",
+      "caption_es": "Los bancos occidentales se congelan mientras Japón mueve fichas hacia India. ¿Estás preparado?"
+    },
+    {
+      "id": "2026-12-29_s2",
+      "created": "2026-12-29T07:56:37+00:00",
+      "date": "2026-12-29",
+      "asset_id": 963681027,
+      "size": 17732296,
+      "title": "How Japanese banks dumped $42 billion into India while Wall Street panicked",
+      "text": "Japanese megabanks just bypassed Western clearinghouses entirely, dumping forty two billion dollars into India in a single quarter. While traditional lenders across New York and London are battening down the hatches with consumer sentiment pinned at fifty one point five, Tokyo is moving in the opposite direction. These Japanese giants are sitting on massive pools of domestic savings earning virtually nothing. They had to export capital across international borders to survive. When institutional smart money quietly reallocates into Asian debt markets, Japanese megabanks are taking massive bets on India while Western lenders retreat. Follow for a new market story every day.",
+      "parent_title": "THE $42B INDIA BET",
+      "parent_video_id": "MYGpasnxESM",
+      "parent_url": "https://youtu.be/MYGpasnxESM",
+      "tags": [
+        "Japan megabanks",
+        "India credit boom",
+        "global liquidity",
+        "emerging market debt",
+        "10Y Yield",
+        "USDINR",
+        "Fed Funds Rate",
+        "macro economics",
+        "cross border capital",
+        "banking news",
+        "credit markets",
+        "Asian banking",
+        "foreign investment",
+        "debt exposure",
+        "global markets"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 963681236,
+      "title_es": "42.000 MILLONES A INDIA",
+      "caption_es": "Los bancos de Japón ignoran a Occidente y mueven una millonada histórica hacia Asia."
+    },
+    {
+      "id": "2026-12-29_s3",
+      "created": "2026-12-29T07:56:48+00:00",
+      "date": "2026-12-29",
+      "asset_id": 963681443,
+      "size": 11524793,
+      "title": "Why Wall Street is ignoring the 5.04 ten year yield cross-border shift",
+      "text": "The ten year yield hovers at five point zero four, and traditional financing corridors are fracturing globally. Western institutions are retreating from risk as the fed funds rate rests at four point one four. But liquidity always abhors a vacuum in the global financial plumbing. Japanese banks are stepping into the vast void left by retreating Western commercial banks. With domestic banking books starved of organic profitability, they must chase external horizons. You now see why Japan's megabanks are taking massive bets on India while Western lenders retreat. Follow for a new market story every day.",
+      "parent_title": "THE $42B INDIA BET",
+      "parent_video_id": "MYGpasnxESM",
+      "parent_url": "https://youtu.be/MYGpasnxESM",
+      "tags": [
+        "Japan megabanks",
+        "India credit boom",
+        "global liquidity",
+        "emerging market debt",
+        "10Y Yield",
+        "USDINR",
+        "Fed Funds Rate",
+        "macro economics",
+        "cross border capital",
+        "banking news",
+        "credit markets",
+        "Asian banking",
+        "foreign investment",
+        "debt exposure",
+        "global markets"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 963681574,
+      "title_es": "RENDIMIENTO AL 5,04",
+      "caption_es": "Los bancos de Japón aprovechan la retirada occidental para apostar fuerte por la India."
     }
   ]
 }
