@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-29T21:58:13+00:00",
-  "pending": 1,
+  "updated": "2026-12-29T23:12:08+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-19_s2",
-      "created": "2026-11-19T07:28:14+00:00",
-      "date": "2026-11-19",
-      "asset_id": 766695409,
-      "size": 9951969,
-      "title": "Why Nvidia's Options Volatility Just Hit 68",
-      "text": "Nvidia used to be the most reliable winner in the AI boom. Now, according to CNBC data, its implied volatility has surged to 68 from under 40 in early October. That makes it more volatile than all but 35 companies in the entire S&P 500. With 5 million options traded in a single day and 1.2 billion dollars tied to puts, derivatives markets are bracing for a massive shock. Are you prepared for the fallout? Follow for a new market story every day.",
-      "parent_title": "$2 Trillion Wiped: What Nvidia Options Traders Know Now",
-      "parent_video_id": "ZDB0s7DtuBs",
-      "parent_url": "https://youtu.be/ZDB0s7DtuBs",
-      "tags": [
-        "Nvidia stock drop",
-        "Nvidia options trading",
-        "NVDA market value",
-        "tech stock volatility",
-        "Nvidia earnings",
-        "options market",
-        "stock market news",
-        "Nasdaq 100",
-        "VIX volatility",
-        "Wall Street news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "dohJntmFlM0",
-          "at": "2026-11-19T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18120550988588005",
-          "at": "2026-11-19T19:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7709962284055463958",
-          "at": "2026-11-19T19:14+00:00"
-        }
-      },
-      "youtube_title": "Why Nvidia's Options Volatility Just Hit 68"
-    },
     {
       "id": "2026-11-19_s3",
       "created": "2026-11-19T07:28:16+00:00",
@@ -5834,21 +5789,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "2m50naOEa5c",
+          "at": "2026-12-29T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18464235406192418",
+          "at": "2026-12-29T23:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b343e42404e8d9266ad27be",
+          "at": "2026-12-29T23:12+00:00"
         }
       },
       "asset_id_es": 963681574,
       "title_es": "RENDIMIENTO AL 5,04",
-      "caption_es": "Los bancos de Japón aprovechan la retirada occidental para apostar fuerte por la India."
+      "caption_es": "Los bancos de Japón aprovechan la retirada occidental para apostar fuerte por la India.",
+      "youtube_title": "Why Wall Street is ignoring the 5.04 ten year yield cross-border shift"
     }
   ]
 }
