@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:12:02+00:00",
+  "updated": "2026-12-29T19:14:49+00:00",
   "pending": 2,
   "items": [
     {
@@ -5827,21 +5827,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "xGyTfxxcQtk",
+          "at": "2026-12-29T19:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b3406a510a37b9295770ab9",
+          "at": "2026-12-29T19:14+00:00"
         }
       },
       "asset_id_es": 963681236,
       "title_es": "42.000 MILLONES A INDIA",
-      "caption_es": "Los bancos de Japón ignoran a Occidente y mueven una millonada histórica hacia Asia."
+      "caption_es": "Los bancos de Japón ignoran a Occidente y mueven una millonada histórica hacia Asia.",
+      "youtube_title": "THE $42B INDIA BET - Part 2"
     },
     {
       "id": "2026-12-29_s3",
