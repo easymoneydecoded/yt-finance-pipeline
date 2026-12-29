@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:56:48+00:00",
+  "updated": "2026-12-29T15:12:04+00:00",
   "n_videos": 91,
   "videos": [
     {
@@ -65,14 +65,28 @@
         30445100,
         38055933
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "The Fed Rate and Global Liquidity Shift You Missed"
+      ],
+      "shorts_ids": [
+        "5CBmZEBaQ2o"
+      ],
       "publish_at": "2026-12-29T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Would you allocate capital to emerging market credit right now, or are you staying close to home?",
       "playlist": "Savings, Rates & Banks",
       "quality": 6.4,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgyxrAvuBAYtKoh0tot4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "5CBmZEBaQ2o",
+        "MYGpasnxESM"
+      ],
+      "tpl_done": [
+        "5CBmZEBaQ2o",
+        "MYGpasnxESM"
+      ]
     },
     {
       "date": "2026-12-28",

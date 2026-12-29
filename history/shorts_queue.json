@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-29T07:56:48+00:00",
-  "pending": 3,
+  "updated": "2026-12-29T15:12:02+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-18_s3",
-      "created": "2026-11-18T07:30:41+00:00",
-      "date": "2026-11-18",
-      "asset_id": 762391934,
-      "size": 21861768,
-      "title": "Hedge fund leverage has just spiked to its highest point since two",
-      "text": "Hedge fund leverage has just spiked to its highest point since two thousand thirteen, concentrated heavily in a small group of players backing AI infrastructure. A Federal Reserve report released Friday revealed that eighty-seven percent of financial insiders view artificial intelligence as a salient threat to systemic stability. Elevated equity valuations mean even slightly lower earnings could trigger forced liquidations. With the VIX jumping eleven point thirteen percent to twenty-five point forty-six, systemic liquidity is rapidly thinning out. Hedge fund leverage has just spiked to its highest point since two thousand thirteen, concentrated heavily in a small group of players backing AI infrastructure. Follow for a new market story every day.",
-      "parent_title": "Before December 1st, Check Your Portfolio for This Fed Risk",
-      "parent_video_id": "65ZJDMVkOrY",
-      "parent_url": "https://youtu.be/65ZJDMVkOrY",
-      "tags": [
-        "Fed AI risk survey",
-        "financial system threat AI",
-        "AI data center debt bubble",
-        "Federal Reserve systemic risk",
-        "market correction risk",
-        "hedge fund leverage 2013",
-        "tech stock valuation risk",
-        "S&P 500 tech debt",
-        "data center energy crisis",
-        "Federal Reserve survey 2026"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "GX2fL6dxrko",
-          "at": "2026-11-18T23:11+00:00"
-        },
-        "instagram": {
-          "status": "failed",
-          "attempts": 3,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7709653546292250646",
-          "at": "2026-11-18T23:17+00:00"
-        }
-      },
-      "youtube_title": "Hedge fund leverage has just spiked to its highest point since two"
-    },
     {
       "id": "2026-11-19_s1",
       "created": "2026-11-19T07:28:13+00:00",
@@ -5818,21 +5774,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "5CBmZEBaQ2o",
+          "at": "2026-12-29T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18090066749721079",
+          "at": "2026-12-29T15:11+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b33cdbe940643823ed0925f",
+          "at": "2026-12-29T15:12+00:00"
         }
       },
       "asset_id_es": 963680912,
       "title_es": "TIPOS DE LA FED AL 4,14",
-      "caption_es": "Los bancos occidentales se congelan mientras Japón mueve fichas hacia India. ¿Estás preparado?"
+      "caption_es": "Los bancos occidentales se congelan mientras Japón mueve fichas hacia India. ¿Estás preparado?",
+      "youtube_title": "The Fed Rate and Global Liquidity Shift You Missed"
     },
     {
       "id": "2026-12-29_s2",
