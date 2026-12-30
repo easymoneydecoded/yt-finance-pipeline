@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T23:12:08+00:00",
-  "pending": 0,
+  "updated": "2026-12-30T08:09:34+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-19_s3",
@@ -5811,6 +5811,135 @@
       "title_es": "RENDIMIENTO AL 5,04",
       "caption_es": "Los bancos de Japón aprovechan la retirada occidental para apostar fuerte por la India.",
       "youtube_title": "Why Wall Street is ignoring the 5.04 ten year yield cross-border shift"
+    },
+    {
+      "id": "2026-12-30_s1",
+      "created": "2026-12-30T08:08:38+00:00",
+      "date": "2026-12-30",
+      "asset_id": 970335122,
+      "size": 18688903,
+      "title": "Why Chinese citizens are hoarding bonds instead of buying stocks",
+      "text": "Chinese bond yields just hit record lows as households hoard debt. Terrified families across China are freezing their consumer spending and rushing into government bonds to preserve capital. Instead of purchasing equities or expanding businesses, every spare yuan is going into government bonds. That domestic spending freeze is driving global energy prices lower, pushing crude oil down to 78.09 dollars per barrel. When the world's second largest economy stops buying, commodity markets break down fast. Defensive assets reflect this stress, with gold rising to 3,576.70 dollars per ounce. Keep a close eye on global commodity funds as this trap unfolds, because Chinese bond yields just hit record lows as households hoard debt. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Portfolio for China's Zero Yield Trap",
+      "parent_video_id": "RAgVOf2ODJ4",
+      "parent_url": "https://youtu.be/RAgVOf2ODJ4",
+      "tags": [
+        "china bond yields record low",
+        "japan style stagnation China",
+        "chinese economic slowdown",
+        "global liquidity crisis",
+        "china economic trap",
+        "macro economics explained",
+        "oil prices crash",
+        "bond market liquidity",
+        "fed funds rate",
+        "stock market crash risk",
+        "global commodities crash",
+        "balance sheet recession"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 970335527,
+      "title_es": "PETRÓLEO CAE A 78,09 DÓLARES",
+      "caption_es": "El desplome del consumo en China está destrozando el precio de las materias primas. ¿Ves venir una crisis global?"
+    },
+    {
+      "id": "2026-12-30_s2",
+      "created": "2026-12-30T08:09:10+00:00",
+      "date": "2026-12-30",
+      "asset_id": 970335684,
+      "size": 15932998,
+      "title": "How China's economic trap is pushing oil prices lower",
+      "text": "Oil prices just fell as China enters a classic stagnation trap. Crude oil dropped down to 78.09 dollars per barrel as factory demand inside China collapses. When domestic consumers stop spending, industrial output stalls, cutting off raw material imports. Meanwhile, American borrowing costs remain high, with the US ten year yield holding at 5.06 percent and 30-year mortgage rates sitting at 7.21 percent. That widening rate gap forces global capital out of emerging markets and back into high yield dollar assets. If you hold energy stocks or international index funds, you must track this trend, especially since oil prices just fell as China enters a classic stagnation trap. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Portfolio for China's Zero Yield Trap",
+      "parent_video_id": "RAgVOf2ODJ4",
+      "parent_url": "https://youtu.be/RAgVOf2ODJ4",
+      "tags": [
+        "china bond yields record low",
+        "japan style stagnation China",
+        "chinese economic slowdown",
+        "global liquidity crisis",
+        "china economic trap",
+        "macro economics explained",
+        "oil prices crash",
+        "bond market liquidity",
+        "fed funds rate",
+        "stock market crash risk",
+        "global commodities crash",
+        "balance sheet recession"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 970336891,
+      "title_es": "PETRÓLEO A 78 DÓLARES",
+      "caption_es": "El desplome del petróleo y las altas tasas en EE. UU. están cambiando el rumbo de las inversiones globales."
+    },
+    {
+      "id": "2026-12-30_s3",
+      "created": "2026-12-30T08:09:34+00:00",
+      "date": "2026-12-30",
+      "asset_id": 970338331,
+      "size": 20063584,
+      "title": "Why tech stocks are vulnerable to China's liquidity crisis",
+      "text": "Tech stocks face a hidden threat as Asian consumer demand plummets. The Nasdaq 100 pulled back to 27,755.77 while market volatility picked up, sending the VIX index up to 15.55. Asian manufacturers are attempting to export their way out of a balance sheet recession by dumping cheap goods into Western markets. With US consumer sentiment down at 51.5, Western corporations cannot easily absorb surplus inventory without taking earnings cuts. That liquidity squeeze is already impacting earnings expectations across major tech supply chains, which is why tech stocks face a hidden threat as Asian consumer demand plummets. Follow for a new market story every day.",
+      "parent_title": "Before 2027, Check Your Portfolio for China's Zero Yield Trap",
+      "parent_video_id": "RAgVOf2ODJ4",
+      "parent_url": "https://youtu.be/RAgVOf2ODJ4",
+      "tags": [
+        "china bond yields record low",
+        "japan style stagnation China",
+        "chinese economic slowdown",
+        "global liquidity crisis",
+        "china economic trap",
+        "macro economics explained",
+        "oil prices crash",
+        "bond market liquidity",
+        "fed funds rate",
+        "stock market crash risk",
+        "global commodities crash",
+        "balance sheet recession"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 970339371,
+      "title_es": "NASDAQ CAE A 27.755 PTS",
+      "caption_es": "El desplome del consumo asiático amenaza a tus tecnológicas favoritas. ¿Qué harás con tus acciones?"
     }
   ]
 }
