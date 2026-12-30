@@ -1,96 +1,7 @@
 {
-  "updated": "2026-12-30T19:18:14+00:00",
-  "pending": 3,
+  "updated": "2026-12-30T21:20:30+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-19_s3",
-      "created": "2026-11-19T07:28:16+00:00",
-      "date": "2026-11-19",
-      "asset_id": 766695488,
-      "size": 7370200,
-      "title": "As bears take profits on their put options, a dangerous gap is opening up",
-      "text": "As bears take profits on their put options, a dangerous gap is opening up in Nvidia's market structure. According to SpotGamma data, there are very few open put contracts at or below the 157 dollar level where the stock closed Monday. That means any negative surprise from earnings will trigger a cascading drop with zero downside protection for retail holders. Check your risk exposure today. Follow for a new market story every day.",
-      "parent_title": "$2 Trillion Wiped: What Nvidia Options Traders Know Now",
-      "parent_video_id": "ZDB0s7DtuBs",
-      "parent_url": "https://youtu.be/ZDB0s7DtuBs",
-      "tags": [
-        "Nvidia stock drop",
-        "Nvidia options trading",
-        "NVDA market value",
-        "tech stock volatility",
-        "Nvidia earnings",
-        "options market",
-        "stock market news",
-        "Nasdaq 100",
-        "VIX volatility",
-        "Wall Street news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "Z9CIdHCM60o",
-          "at": "2026-11-19T23:00+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18112437809578431",
-          "at": "2026-11-19T23:00+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7710021285887313942",
-          "at": "2026-11-19T23:02+00:00"
-        }
-      },
-      "youtube_title": "As bears take profits on their put options, a dangerous gap is opening up"
-    },
-    {
-      "id": "2026-11-20_s1",
-      "created": "2026-11-20T07:20:47+00:00",
-      "date": "2026-11-20",
-      "asset_id": 770868094,
-      "size": 15545027,
-      "title": "Why Anthropic's $81B IPO Failed to Save Tech Stocks",
-      "text": "Anthropic raised over eighty one billion dollars in the largest initial public offering in American history, but technology stocks still tanked. The S and P five hundred fell two percent while the Nasdaq composite dropped over two percent. A price war between Anthropic and OpenAI caused their combined quarterly losses to reach eight point four billion dollars in the third quarter. Meanwhile, quarterly revenue growth slowed from seventy five percent down to forty eight percent. Investors realize that buying the dip blindly no longer works when top companies burn billions in aggressive price wars. Check your tech allocations carefully. Follow for a new market story every day.",
-      "parent_title": "The $81B IPO That Triggered a Tech Selloff",
-      "parent_video_id": "kLHz8mp84RA",
-      "parent_url": "https://youtu.be/kLHz8mp84RA",
-      "tags": [
-        "Anthropic IPO",
-        "tech stock rout",
-        "AI stock valuation",
-        "technology sector crash",
-        "Nasdaq selloff",
-        "AMD stock news",
-        "AI price war",
-        "tech portfolio management",
-        "stock market news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "UXRHtf-J8EI",
-          "at": "2026-11-21T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18089457173316540",
-          "at": "2026-11-21T15:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7710642795941218326",
-          "at": "2026-11-21T15:14+00:00"
-        }
-      },
-      "youtube_title": "The $81B IPO That Triggered a Tech Selloff - Part 1"
-    },
     {
       "id": "2026-11-20_s2",
       "created": "2026-11-20T07:20:49+00:00",
@@ -5845,9 +5756,11 @@
           "at": "2026-12-30T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "17924837979537557",
+          "at": "2026-12-30T21:18+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -5894,9 +5807,11 @@
           "at": "2026-12-30T19:14+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18127066531985643",
+          "at": "2026-12-30T21:20+00:00"
         },
         "tiktok": {
           "status": "done",
