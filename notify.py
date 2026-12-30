@@ -110,6 +110,8 @@ STAGES = [
 
 def failed_stage(dry_run: bool) -> str:
     stages = STAGES[:-1] if dry_run else STAGES
+    if os.getenv("LONG_VIDEO", "on").lower() == "off":   # sin montaje ni miniatura del video largo
+        stages = [s for s in stages if not s[1].startswith(("5 ", "7 "))]
     for path, name in stages:
         if not path.exists():
             return name
@@ -145,6 +147,11 @@ def pipeline_message() -> tuple[str, Path | None]:
         return "\n".join(l for l in lines if l), thumb
 
     long_video = uploaded.get("long_video")
+    if uploaded.get("shorts_only"):
+        return ("✅ <b>Shorts del dia en cola</b> (video largo desactivado)\n"
+                f"🎬 Tema: {esc(script.get('youtube_title'))}\n"
+                f"⭐ Calidad del guion: {quality}/10\n"
+                f"📱 {uploaded.get('shorts_queued', shorts)} Shorts (salen a las 15, 19 y 23 UTC)", None)
     if not long_video:
         return ("ℹ️ <b>Pipeline terminado sin subir video</b>\n"
                 "Hoy ya habia un video publicado (proteccion contra duplicados).", None)

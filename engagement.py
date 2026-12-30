@@ -71,6 +71,8 @@ def template_cta(playlist: str = "", title: str = "") -> str:
 
 def playlist_of(video_id: str) -> str:
     """Lista del video largo (los Shorts de la cola no la guardan)."""
+    if not video_id:
+        return ""
     return next((v.get("playlist", "") for v in ch.load_history() if v.get("video_id") == video_id), "")
 
 

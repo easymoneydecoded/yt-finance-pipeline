@@ -35,6 +35,9 @@ env:
   GEMINI_MODEL_SMART: ${{ vars.GEMINI_MODEL_SMART || 'gemini-3.5-flash' }}
   GEMINI_MODEL_FAST:  ${{ vars.GEMINI_MODEL_FAST || 'gemini-3.5-flash-lite' }}
   KOKORO_VOICE:       ${{ vars.KOKORO_VOICE || 'af_heart' }}
+  # Video largo apagado desde el 30-dic-2026 (2-10 vistas al dia): solo salen los 3 Shorts.
+  # Variable del repo LONG_VIDEO=on para volver a montarlo y subirlo.
+  LONG_VIDEO:         ${{ vars.LONG_VIDEO || 'off' }}
 
 jobs:
   # Comprobacion rapida (~10s): si hoy ya se publico (p. ej. esta es la ejecucion
@@ -121,6 +124,7 @@ jobs:
         run: python b_roll.py
 
       - name: Etapa 5 - Montar video largo con visuales de datos
+        if: env.LONG_VIDEO == 'on'
         timeout-minutes: 45
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
@@ -141,13 +145,14 @@ jobs:
         run: python shorts_es.py
 
       - name: Etapa 7 - Generar thumbnail con datos
+        if: env.LONG_VIDEO == 'on'
         timeout-minutes: 10
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           FRED_API_KEY:   ${{ secrets.FRED_API_KEY }}
         run: python thumbnail_maker.py
 
-      - name: Etapa 8 - Subir y programar en YouTube (+ encolar Shorts)
+      - name: Etapa 8 - Subir y programar en YouTube (+ encolar Shorts; solo Shorts si LONG_VIDEO=off)
         timeout-minutes: 30
         if: env.DRY_RUN != 'true'
         env:

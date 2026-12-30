@@ -73,9 +73,10 @@ def _merge_queue_shorts(videos: list[dict]) -> None:
     except (json.JSONDecodeError, OSError):
         return
     by_id = {v.get("video_id"): v for v in videos if v.get("video_id")}
+    by_key = {v.get("parent_key"): v for v in videos if v.get("parent_key")}   # dias solo con Shorts
     for it in items:
         yt = it.get("platforms", {}).get("youtube", {})
-        parent = by_id.get(it.get("parent_video_id"))
+        parent = by_id.get(it.get("parent_video_id")) or by_key.get(it.get("parent_key"))
         if yt.get("status") != "done" or not parent or yt.get("id") in parent.get("shorts_ids", []):
             continue
         parent.setdefault("shorts_ids", []).append(yt["id"])
@@ -108,7 +109,8 @@ def already_uploaded_on(date: str, history: list[dict] | None = None) -> dict | 
     programado para el dia siguiente y ese dia no hay que subir otro a la misma hora."""
     for v in history if history is not None else load_history():
         sched = str(v.get("publish_at") or "")[:10]
-        if (v.get("date") == date or sched == date) and v.get("video_id") and not v.get("seed"):
+        if (v.get("date") == date or sched == date) and (v.get("video_id") or v.get("shorts_only")) \
+                and not v.get("seed"):
             return v
     return None
 

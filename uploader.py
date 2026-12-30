@@ -69,6 +69,10 @@ MIN_LEAD_MIN     = 20                   # YouTube necesita margen para procesar
 
 HASHTAGS = "#finance #investing #money"
 
+# Video largo apagado desde el 30-dic-2026 (2-10 vistas al dia): solo se encolan los 3 Shorts.
+# Variable de GitHub LONG_VIDEO=on para volver a subirlo.
+LONG_VIDEO = os.getenv("LONG_VIDEO", "on").strip().lower() != "off"
+
 
 # ---------------------------------------------------------------------------
 # Programacion y capitulos
@@ -150,11 +154,13 @@ def load_data() -> tuple[dict, dict, Path, Path]:
 
     video_path = OUTPUT_DIR / f"video_{TODAY}.mp4"
     if not video_path.exists():
+        video_path = None
         candidates = sorted(OUTPUT_DIR.glob("video_*.mp4"), reverse=True)
         candidates = [c for c in candidates if not c.name.startswith("video_clean")]
-        if not candidates:
+        if candidates:
+            video_path = candidates[0]
+        elif LONG_VIDEO:
             raise FileNotFoundError("No hay video_*.mp4 en output/")
-        video_path = candidates[0]
 
     # Thumbnail (opcional pero recomendada) - puede ser PNG o JPG
     thumb_path = OUTPUT_DIR / f"thumbnail_{TODAY}.png"
@@ -168,7 +174,7 @@ def load_data() -> tuple[dict, dict, Path, Path]:
         thumb_path = candidates[0] if candidates else None
 
     print(f"   . script:    {script_path.name}")
-    print(f"   . video:     {video_path.name}")
+    print(f"   . video:     {video_path.name if video_path else '(sin video largo)'}")
     if shorts_manifest:
         print(f"   . shorts:    {len(shorts_manifest.get('shorts', []))} clips")
     if thumb_path and thumb_path.exists():
@@ -420,6 +426,10 @@ def main() -> None:
             f"{dup[0].get('url', '')}). No se sube nada."
         )
 
+    if not LONG_VIDEO:
+        shorts_only(script_data, shorts_manifest)
+        return
+
     print("\n2/5  Autenticando en YouTube API...")
     youtube = get_youtube_client()
     print(f"      cliente creado")
@@ -523,6 +533,36 @@ def main() -> None:
         for e in uploaded["errors"]:
             print(f"    - {e}")
     print()
+
+
+def shorts_only(script_data: dict, shorts_manifest: dict | None) -> None:
+    """LONG_VIDEO=off: no sube nada a YouTube; encola los Shorts y deja el dia marcado en el historial
+    (shorts_only) para que la ejecucion de respaldo no repita el trabajo ni se repita el tema."""
+    print("\n  . Video largo desactivado (LONG_VIDEO=off): solo se encolan los Shorts")
+    title = script_data.get("youtube_title", "")
+    parent = {"video_id": "", "url": "", "title": title, "publish_at": "", "parent_key": f"shorts-{TODAY}"}
+    uploaded = {"date": TODAY, "youtube_title": title, "long_video": None, "shorts_only": True,
+                "shorts": [], "errors": []}
+    n = 0
+    if not shorts_manifest or not shorts_manifest.get("shorts"):
+        uploaded["errors"].append("No hay Shorts para encolar")
+        print("      ! no hay Shorts para encolar")
+    else:
+        try:
+            n = shorts_queue.enqueue(shorts_manifest["shorts"], OUTPUT_DIR, {**script_data, "date": TODAY}, parent)
+        except Exception as e:
+            uploaded["errors"].append(f"Fallo encolando Shorts: {e}")
+            print(f"      ! fallo encolando Shorts: {e}")
+    uploaded["shorts_queued"] = n
+    if n:   # solo se marca el dia si de verdad hay Shorts en cola (si no, el respaldo lo reintenta)
+        ch.append_video(build_history_entry(script_data, parent, []) | {"shorts_only": True,
+                                                                         "parent_key": parent["parent_key"]})
+        print(f"  Historial actualizado: {ch.HISTORY_FILE}")
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    (OUTPUT_DIR / f"uploaded_{TODAY}.json").write_text(json.dumps(uploaded, indent=2, ensure_ascii=False),
+                                                       encoding="utf-8")
+    if uploaded["errors"]:
+        raise RuntimeError("; ".join(uploaded["errors"]))
 
 
 if __name__ == "__main__":

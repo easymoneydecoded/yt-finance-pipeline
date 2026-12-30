@@ -205,6 +205,7 @@ def enqueue(shorts: list[dict], output_dir: Path, script_data: dict, long_video:
             "parent_title":    script_data.get("youtube_title", ""),
             "parent_video_id": long_video["video_id"],
             "parent_url":      long_video["url"],
+            "parent_key":      long_video.get("parent_key", ""),
             "tags":            script_data.get("tags", [])[:15],
             "platforms":       {p: {"status": "pending", "attempts": 0} for p in PLATFORMS},
         } | ({"asset_id_es": asset_es, "title_es": sh.get("title_es", ""),

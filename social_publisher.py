@@ -81,14 +81,15 @@ def post_youtube(item: dict, video: Path, all_items: list[dict]) -> None:
         {"youtube_title": item["parent_title"], "tags": item.get("tags", []),
          "playlist": engagement.playlist_of(item.get("parent_video_id", ""))},
         int(item["id"].rsplit("_s", 1)[-1]) if "_s" in item["id"] else 1, taken, None)
-    meta["snippet"]["description"] += f"\n\nFull video: {item['parent_url']}"
+    if item.get("parent_url"):   # sin video largo (LONG_VIDEO=off) no hay enlace
+        meta["snippet"]["description"] += f"\n\nFull video: {item['parent_url']}"
     vid = up.upload_video(youtube, video, meta, label="SHORT")
     item["youtube_title"] = meta["snippet"]["title"].replace(" #Shorts", "")
     _mark(item, "youtube", True, vid)
     _summary(f"- YouTube: https://youtube.com/shorts/{vid}")
     TELEGRAM.append(f"▶️ YouTube: https://youtube.com/shorts/{vid}")
 
-    yt_manage = engagement.client()
+    yt_manage = engagement.client() if item.get("parent_url") else None
     if yt_manage:
         try:
             engagement.post_comment(yt_manage, vid, f"Full breakdown with all the data: {item['parent_url']}\n\n"
