@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:09:34+00:00",
+  "updated": "2026-12-30T15:14:42+00:00",
   "n_videos": 92,
   "videos": [
     {
@@ -67,14 +67,28 @@
         40541834,
         7593623
       ],
-      "shorts_titles": [],
-      "shorts_ids": [],
+      "shorts_titles": [
+        "Why Chinese citizens are hoarding bonds instead of buying stocks"
+      ],
+      "shorts_ids": [
+        "KfCrZpDD1JI"
+      ],
       "publish_at": "2026-12-30T14:00+00:00",
       "shorts_publish_at": [],
       "pinned_comment": "Are you seeing signs of weaker demand or price discounting in your industry right now?",
       "playlist": "Inflation & The Economy",
       "quality": 5.5,
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "comment_id": "UgwkvHgY_BFKSBSGnzh4AaABAg",
+      "shorts_commented": [],
+      "cta_done": [
+        "KfCrZpDD1JI",
+        "RAgVOf2ODJ4"
+      ],
+      "tpl_done": [
+        "KfCrZpDD1JI",
+        "RAgVOf2ODJ4"
+      ]
     },
     {
       "date": "2026-12-29",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:09:34+00:00",
+  "updated": "2026-12-30T15:14:41+00:00",
   "pending": 3,
   "items": [
     {
@@ -5839,21 +5839,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "KfCrZpDD1JI",
+          "at": "2026-12-30T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b351fdc889b388880fef709",
+          "at": "2026-12-30T15:14+00:00"
         }
       },
       "asset_id_es": 970335527,
       "title_es": "PETRÓLEO CAE A 78,09 DÓLARES",
-      "caption_es": "El desplome del consumo en China está destrozando el precio de las materias primas. ¿Ves venir una crisis global?"
+      "caption_es": "El desplome del consumo en China está destrozando el precio de las materias primas. ¿Ves venir una crisis global?",
+      "youtube_title": "Why Chinese citizens are hoarding bonds instead of buying stocks"
     },
     {
       "id": "2026-12-30_s2",
