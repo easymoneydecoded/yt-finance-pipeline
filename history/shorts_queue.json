@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:20:30+00:00",
+  "updated": "2026-12-30T23:14:49+00:00",
   "pending": 1,
   "items": [
     {
@@ -5852,21 +5852,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "T3Ij_yo3pPM",
+          "at": "2026-12-30T23:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b3590657e45e2c451a6ec65",
+          "at": "2026-12-30T23:14+00:00"
         }
       },
       "asset_id_es": 970339371,
       "title_es": "NASDAQ CAE A 27.755 PTS",
-      "caption_es": "El desplome del consumo asiático amenaza a tus tecnológicas favoritas. ¿Qué harás con tus acciones?"
+      "caption_es": "El desplome del consumo asiático amenaza a tus tecnológicas favoritas. ¿Qué harás con tus acciones?",
+      "youtube_title": "Why tech stocks are vulnerable to China's liquidity crisis"
     }
   ]
 }
