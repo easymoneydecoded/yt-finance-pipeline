@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:14:42+00:00",
+  "updated": "2026-12-30T19:18:14+00:00",
   "n_videos": 92,
   "videos": [
     {
@@ -68,10 +68,12 @@
         7593623
       ],
       "shorts_titles": [
-        "Why Chinese citizens are hoarding bonds instead of buying stocks"
+        "Why Chinese citizens are hoarding bonds instead of buying stocks",
+        "How China's economic trap is pushing oil prices lower"
       ],
       "shorts_ids": [
-        "KfCrZpDD1JI"
+        "KfCrZpDD1JI",
+        "F5YMV4jP4hU"
       ],
       "publish_at": "2026-12-30T14:00+00:00",
       "shorts_publish_at": [],
@@ -82,10 +84,12 @@
       "comment_id": "UgwkvHgY_BFKSBSGnzh4AaABAg",
       "shorts_commented": [],
       "cta_done": [
+        "F5YMV4jP4hU",
         "KfCrZpDD1JI",
         "RAgVOf2ODJ4"
       ],
       "tpl_done": [
+        "F5YMV4jP4hU",
         "KfCrZpDD1JI",
         "RAgVOf2ODJ4"
       ]

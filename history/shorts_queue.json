@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:14:41+00:00",
+  "updated": "2026-12-30T19:18:14+00:00",
   "pending": 3,
   "items": [
     {
@@ -5846,7 +5846,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -5888,21 +5888,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "F5YMV4jP4hU",
+          "at": "2026-12-30T19:14+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b3558f13e493c22446da05c",
+          "at": "2026-12-30T19:18+00:00"
         }
       },
       "asset_id_es": 970336891,
       "title_es": "PETRÓLEO A 78 DÓLARES",
-      "caption_es": "El desplome del petróleo y las altas tasas en EE. UU. están cambiando el rumbo de las inversiones globales."
+      "caption_es": "El desplome del petróleo y las altas tasas en EE. UU. están cambiando el rumbo de las inversiones globales.",
+      "youtube_title": "How China's economic trap is pushing oil prices lower"
     },
     {
       "id": "2026-12-30_s3",
