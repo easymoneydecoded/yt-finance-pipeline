@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-30T23:14:49+00:00",
-  "pending": 1,
+  "updated": "2026-12-31T03:40:40+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-20_s2",
-      "created": "2026-11-20T07:20:49+00:00",
-      "date": "2026-11-20",
-      "asset_id": 770868141,
-      "size": 16798234,
-      "title": "How AMD Stock Dropped 7% on Government Export Claims",
-      "text": "Shares of chip maker AMD fell over seven percent following a short seller report by Hunterbrook Media alleging firmware turned up in blacklisted entities. AMD stated to CNBC that it complies with United States law. At the same time, House Foreign Affairs Committee documents revealed that government officials approved exports of more than eight hundred seventy nine thousand advanced chips to Chinese companies. These trade probes and export crackdown concerns are creating major shockwaves across semiconductor stocks. Keep an eye on supply chain disclosures before buying chip dips. Follow for a new market story every day.",
-      "parent_title": "The $81B IPO That Triggered a Tech Selloff",
-      "parent_video_id": "kLHz8mp84RA",
-      "parent_url": "https://youtu.be/kLHz8mp84RA",
-      "tags": [
-        "Anthropic IPO",
-        "tech stock rout",
-        "AI stock valuation",
-        "technology sector crash",
-        "Nasdaq selloff",
-        "AMD stock news",
-        "AI price war",
-        "tech portfolio management",
-        "stock market news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "2t3y-Us8fto",
-          "at": "2026-11-21T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "id": "18102275846098828",
-          "at": "2026-11-21T20:54+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7710705168627697686",
-          "at": "2026-11-21T19:16+00:00"
-        }
-      },
-      "youtube_title": "How AMD Stock Dropped 7% on Government Export Claims"
-    },
     {
       "id": "2026-11-20_s3",
       "created": "2026-11-20T07:20:50+00:00",
@@ -5858,9 +5813,11 @@
           "at": "2026-12-30T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18179434504398720",
+          "at": "2026-12-31T03:40+00:00"
         },
         "tiktok": {
           "status": "done",
