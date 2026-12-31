@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:14:44+00:00",
+  "updated": "2026-12-31T19:18:11+00:00",
   "pending": 3,
   "items": [
     {
@@ -5864,7 +5864,7 @@
         },
         "instagram": {
           "status": "pending",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
@@ -5905,21 +5905,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "0Sf2HtPT5OU",
+          "at": "2026-12-31T19:14+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b36aa70e8eae7e6a6587410",
+          "at": "2026-12-31T19:18+00:00"
         }
       },
       "asset_id_es": 976613124,
       "title_es": "BITCOIN SUPERA LOS 50.977 DÓLARES",
-      "caption_es": "Los grandes fondos se apresuran a asegurar sus criptomonedas por miedo a vulnerabilidades cuánticas."
+      "caption_es": "Los grandes fondos se apresuran a asegurar sus criptomonedas por miedo a vulnerabilidades cuánticas.",
+      "youtube_title": "Why BlackRock Desks Are Suddenly Buying Bitcoin"
     },
     {
       "id": "2026-12-31_s3",
