@@ -1,53 +1,7 @@
 {
-  "updated": "2026-12-31T21:23:37+00:00",
-  "pending": 1,
+  "updated": "2026-12-31T23:13:11+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-21_s2",
-      "created": "2026-11-21T09:12:27+00:00",
-      "date": "2026-11-21",
-      "asset_id": 775025947,
-      "size": 10116896,
-      "title": "The S&P 500 Crash Nobody Saw Coming",
-      "text": "The S and P five hundred just dropped three point seven zero percent down to six thousand nine hundred ten point three nine during the worst tech week in eighteen years. Meanwhile, safe haven gold dropped four point six two percent to three thousand five hundred fifteen point four zero, leaving investors with zero places to hide. Concentration risk is real, and your retirement account is paying the price. Follow for a new market story every day.",
-      "parent_title": "Is Your 401k Exposed to Nvidia's SEC Probe?",
-      "parent_video_id": "fnJBjbG97oQ",
-      "parent_url": "https://youtu.be/fnJBjbG97oQ",
-      "tags": [
-        "Nvidia SEC probe",
-        "tech stock crash 2026",
-        "Nvidia accounting investigation",
-        "S&P 500 correction",
-        "Nasdaq 100 drop",
-        "401k risk",
-        "mega cap tech",
-        "stock market crash",
-        "VIX volatility",
-        "retirement account protection",
-        "Wall Street news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "vMh_LzLIFKY",
-          "at": "2026-11-22T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17965811256240434",
-          "at": "2026-11-22T19:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7711075540526204930",
-          "at": "2026-11-22T19:14+00:00"
-        }
-      },
-      "youtube_title": "The S&P 500 Crash Nobody Saw Coming"
-    },
     {
       "id": "2026-11-21_s3",
       "created": "2026-11-21T09:12:29+00:00",
@@ -5867,21 +5821,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "g1FYT2BA5jI",
+          "at": "2026-12-31T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18102398270445814",
+          "at": "2026-12-31T23:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b36e182fae4ea58992df0ca",
+          "at": "2026-12-31T23:13+00:00"
         }
       },
       "asset_id_es": 976614285,
       "title_es": "BITCOIN SUPERA 50.977 DÓLARES",
-      "caption_es": "Descubre por qué Ethereum sube un 6 % mientras las redes sufren fallos de seguridad."
+      "caption_es": "Descubre por qué Ethereum sube un 6 % mientras las redes sufren fallos de seguridad.",
+      "youtube_title": "Your digital wallet might be vulnerable to the exact quantum-security"
     }
   ]
 }
