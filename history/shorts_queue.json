@@ -1,97 +1,7 @@
 {
-  "updated": "2026-12-31T19:18:11+00:00",
-  "pending": 3,
+  "updated": "2026-12-31T21:23:37+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-20_s3",
-      "created": "2026-11-20T07:20:50+00:00",
-      "date": "2026-11-20",
-      "asset_id": 770868200,
-      "size": 13104654,
-      "title": "Why OpenAI and Anthropic Are Losing $8.4 Billion",
-      "text": "Fierce price competition between frontier laboratories OpenAI and Anthropic is draining corporate balance sheets. Investor Dan Niles revealed on CNBC that combined quarterly losses for both companies rose from seven point nine billion dollars in the second quarter to about eight point four billion dollars in the third quarter. Meanwhile, sequential revenue growth slowed from seventy five percent down to forty eight percent. Extreme discounting to win software market share is creating huge losses across the sector. Watch balance sheets closely as tech valuations reset across index funds. Follow for a new market story every day.",
-      "parent_title": "The $81B IPO That Triggered a Tech Selloff",
-      "parent_video_id": "kLHz8mp84RA",
-      "parent_url": "https://youtu.be/kLHz8mp84RA",
-      "tags": [
-        "Anthropic IPO",
-        "tech stock rout",
-        "AI stock valuation",
-        "technology sector crash",
-        "Nasdaq selloff",
-        "AMD stock news",
-        "AI price war",
-        "tech portfolio management",
-        "stock market news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "NiC-IZbTjKk",
-          "at": "2026-11-21T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18123180796964403",
-          "at": "2026-11-21T23:13+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7710766212896278550",
-          "at": "2026-11-21T23:15+00:00"
-        }
-      },
-      "youtube_title": "Why OpenAI and Anthropic Are Losing $8.4 Billion"
-    },
-    {
-      "id": "2026-11-21_s1",
-      "created": "2026-11-21T09:12:24+00:00",
-      "date": "2026-11-21",
-      "asset_id": 775025874,
-      "size": 10999959,
-      "title": "Why Nvidia's SEC Probe Shocks Your 401k",
-      "text": "Nvidia just plunged fourteen percent on an unexpected SEC accounting investigation while the VIX volatility index surged to thirty five point eight nine. Your passive index funds hold massive exposure to this single name. When federal regulators start questioning revenue recognition at the top of the S and P five hundred, the entire tech sector feels the shockwave. Check your retirement portfolio allocation before the next trading session opens. Follow for a new market story every day.",
-      "parent_title": "Is Your 401k Exposed to Nvidia's SEC Probe?",
-      "parent_video_id": "fnJBjbG97oQ",
-      "parent_url": "https://youtu.be/fnJBjbG97oQ",
-      "tags": [
-        "Nvidia SEC probe",
-        "tech stock crash 2026",
-        "Nvidia accounting investigation",
-        "S&P 500 correction",
-        "Nasdaq 100 drop",
-        "401k risk",
-        "mega cap tech",
-        "stock market crash",
-        "VIX volatility",
-        "retirement account protection",
-        "Wall Street news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "EplMjBc9kPI",
-          "at": "2026-11-22T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18112122683211158",
-          "at": "2026-11-22T15:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7711013688030971926",
-          "at": "2026-11-22T15:14+00:00"
-        }
-      },
-      "youtube_title": "Is Your 401k Exposed to Nvidia's SEC Probe? - Part 1"
-    },
     {
       "id": "2026-11-21_s2",
       "created": "2026-11-21T09:12:27+00:00",
@@ -5863,9 +5773,11 @@
           "at": "2026-12-31T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 2,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18124266905274737",
+          "at": "2026-12-31T21:21+00:00"
         },
         "tiktok": {
           "status": "done",
@@ -5911,9 +5823,11 @@
           "at": "2026-12-31T19:14+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18495723580119292",
+          "at": "2026-12-31T21:23+00:00"
         },
         "tiktok": {
           "status": "done",
