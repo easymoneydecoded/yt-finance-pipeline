@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T03:40:40+00:00",
-  "pending": 0,
+  "updated": "2026-12-31T07:23:11+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-20_s3",
@@ -5830,6 +5830,132 @@
       "title_es": "NASDAQ CAE A 27.755 PTS",
       "caption_es": "El desplome del consumo asiático amenaza a tus tecnológicas favoritas. ¿Qué harás con tus acciones?",
       "youtube_title": "Why tech stocks are vulnerable to China's liquidity crisis"
+    },
+    {
+      "id": "2026-12-31_s1",
+      "created": "2026-12-31T07:22:39+00:00",
+      "date": "2026-12-31",
+      "asset_id": 976612695,
+      "size": 11039224,
+      "title": "How Quantum Compromise Triggers a $51,000 Corporate Trap",
+      "text": "Bitcoin just hit 50,977.57 with a six point one three percent daily surge, driven by breaking Investing.com filings exposing a quantum-security compromise. Institutional desks at major firms are quietly accumulating to hedge against severe balance sheet compromises before legacy risk models become obsolete. Check your crypto custody provider today to see if your assets are protected against the coming market transition. Subscribe for more deep dives. Follow for a new market story every day.",
+      "parent_title": "How Quantum Vulnerability Quietly Triggers a $51,000 Corporate Treasury Panic",
+      "parent_video_id": "",
+      "parent_url": "",
+      "parent_key": "shorts-2026-12-31",
+      "tags": [
+        "Bitcoin quantum vulnerability",
+        "MicroStrategy balance sheet",
+        "BTC price action 2026",
+        "institutional crypto custody",
+        "Bitcoin 51000 rally",
+        "corporate debt mechanisms",
+        "BlackRock asset migration",
+        "crypto market risk",
+        "Bitcoin price today",
+        "quantum security crypto"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 976612836,
+      "title_es": "BITCOIN SALTA UN 6,13 %",
+      "caption_es": "Bitcoin se dispara y la seguridad cuántica enciende las alertas. ¿Están seguros tus fondos?"
+    },
+    {
+      "id": "2026-12-31_s2",
+      "created": "2026-12-31T07:22:44+00:00",
+      "date": "2026-12-31",
+      "asset_id": 976612957,
+      "size": 8879112,
+      "title": "Why BlackRock Desks Are Suddenly Buying Bitcoin",
+      "text": "Why are institutional desks aggressively buying Bitcoin as it crosses 50,977.57? It is not standard retail speculation. Investing.com confirms that quantum-security vulnerabilities are fueling a year-end scramble for hardened digital assets. With the ten year yield holding at five point zero six and equity markets sliding, smart money is migrating into secure multi-signature vaults. Make sure your exchange holdings utilize proper risk controls before the broader market wakes up to the threat. Subscribe to stay ahead of institutional capital flows. Follow for a new market story every day.",
+      "parent_title": "How Quantum Vulnerability Quietly Triggers a $51,000 Corporate Treasury Panic",
+      "parent_video_id": "",
+      "parent_url": "",
+      "parent_key": "shorts-2026-12-31",
+      "tags": [
+        "Bitcoin quantum vulnerability",
+        "MicroStrategy balance sheet",
+        "BTC price action 2026",
+        "institutional crypto custody",
+        "Bitcoin 51000 rally",
+        "corporate debt mechanisms",
+        "BlackRock asset migration",
+        "crypto market risk",
+        "Bitcoin price today",
+        "quantum security crypto"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 976613124,
+      "title_es": "BITCOIN SUPERA LOS 50.977 DÓLARES",
+      "caption_es": "Los grandes fondos se apresuran a asegurar sus criptomonedas por miedo a vulnerabilidades cuánticas."
+    },
+    {
+      "id": "2026-12-31_s3",
+      "created": "2026-12-31T07:23:11+00:00",
+      "date": "2026-12-31",
+      "asset_id": 976613394,
+      "size": 11968603,
+      "title": "Your digital wallet might be vulnerable to the exact quantum-security",
+      "text": "Your digital wallet might be vulnerable to the exact quantum-security compromise driving Bitcoin past 50,977.57 today. Investing.com data highlights how structural liabilities are forcing institutional custodians to overhaul their security architecture immediately. Ethereum is also up six point eight one percent to 1,640.82, proving that smart capital is fleeing unverified networks entirely. Check your cold storage setup right now to ensure your private keys are safe from future market shocks. Subscribe for weekly breakdowns of hidden market risks. Follow for a new market story every day.",
+      "parent_title": "How Quantum Vulnerability Quietly Triggers a $51,000 Corporate Treasury Panic",
+      "parent_video_id": "",
+      "parent_url": "",
+      "parent_key": "shorts-2026-12-31",
+      "tags": [
+        "Bitcoin quantum vulnerability",
+        "MicroStrategy balance sheet",
+        "BTC price action 2026",
+        "institutional crypto custody",
+        "Bitcoin 51000 rally",
+        "corporate debt mechanisms",
+        "BlackRock asset migration",
+        "crypto market risk",
+        "Bitcoin price today",
+        "quantum security crypto"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 976614285,
+      "title_es": "BITCOIN SUPERA 50.977 DÓLARES",
+      "caption_es": "Descubre por qué Ethereum sube un 6 % mientras las redes sufren fallos de seguridad."
     }
   ]
 }
