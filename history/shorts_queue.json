@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:23:11+00:00",
+  "updated": "2026-12-31T15:14:44+00:00",
   "pending": 3,
   "items": [
     {
@@ -5857,21 +5857,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "8MpEqkzBR28",
+          "at": "2026-12-31T15:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b367160dc305e39476fabc2",
+          "at": "2026-12-31T15:14+00:00"
         }
       },
       "asset_id_es": 976612836,
       "title_es": "BITCOIN SALTA UN 6,13 %",
-      "caption_es": "Bitcoin se dispara y la seguridad cuántica enciende las alertas. ¿Están seguros tus fondos?"
+      "caption_es": "Bitcoin se dispara y la seguridad cuántica enciende las alertas. ¿Están seguros tus fondos?",
+      "youtube_title": "How Quantum Vulnerability Quietly Triggers a $51,000 Corporate Treasury Panic - Part 1"
     },
     {
       "id": "2026-12-31_s2",
