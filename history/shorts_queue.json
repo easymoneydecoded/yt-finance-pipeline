@@ -1,55 +1,7 @@
 {
-  "updated": "2027-01-01T19:14:45+00:00",
-  "pending": 2,
+  "updated": "2027-01-01T21:42:13+00:00",
+  "pending": 1,
   "items": [
-    {
-      "id": "2026-11-22_s1",
-      "created": "2026-11-22T07:14:15+00:00",
-      "date": "2026-11-22",
-      "asset_id": 778231844,
-      "size": 10464122,
-      "title": "How Short Sellers Target AMD's China Supply Chain",
-      "text": "A devastating short seller report just wiped out AMD's gains over alleged blacklisted Chinese tech exposure. With the VIX surging 26.20 percent to 35.89, institutional panic is spreading across the entire semiconductor sector. When supply chain choke points get exposed, growth stocks drop instantly. Check your portfolio concentration before the next regulatory crackdown hits your tech holdings. Watch this loop again to see how the mechanics work. Follow for a new market story every day.",
-      "parent_title": "AMD Short Seller Report Destroys Tech Gains",
-      "parent_video_id": "pUNlvnMMsHg",
-      "parent_url": "https://youtu.be/pUNlvnMMsHg",
-      "tags": [
-        "AMD short seller report",
-        "AMD China exposure",
-        "semiconductor stock drop",
-        "chip supply chain rules",
-        "AMD stock analysis",
-        "Nasdaq 100 drop",
-        "short seller allegations",
-        "semiconductor supply chain",
-        "chip export restrictions",
-        "tech stock correction",
-        "VIX volatility spike",
-        "portfolio risk management",
-        "wall street short reports"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "N-boeifQTNo",
-          "at": "2026-11-23T15:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "17880711546633898",
-          "at": "2026-11-23T15:11+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7711384750984382486",
-          "at": "2026-11-23T15:14+00:00"
-        }
-      },
-      "youtube_title": "How Short Sellers Target AMD's China Supply Chain"
-    },
     {
       "id": "2026-11-22_s2",
       "created": "2026-11-22T07:14:17+00:00",
@@ -5883,9 +5835,11 @@
           "at": "2027-01-01T19:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18118789337133598",
+          "at": "2027-01-01T21:42+00:00"
         },
         "tiktok": {
           "status": "done",
