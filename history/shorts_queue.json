@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:42:13+00:00",
+  "updated": "2027-01-01T23:14:45+00:00",
   "pending": 1,
   "items": [
     {
@@ -5881,21 +5881,27 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "YOm-Cvt5gtw",
+          "at": "2027-01-01T23:11+00:00"
         },
         "instagram": {
           "status": "pending",
-          "attempts": 0
+          "attempts": 1,
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b3833614753abcfcef829b8",
+          "at": "2027-01-01T23:14+00:00"
         }
       },
       "asset_id_es": 982436239,
       "title_es": "ENTRADA DEL 20 %: TRAMPA MORTAL",
-      "caption_es": "Poner todos tus ahorros en la entrada de una casa con tipos altos puede dejarte sin colchón para imprevistos."
+      "caption_es": "Poner todos tus ahorros en la entrada de una casa con tipos altos puede dejarte sin colchón para imprevistos.",
+      "youtube_title": "The Down Payment Illusion"
     }
   ]
 }
