@@ -1,53 +1,7 @@
 {
-  "updated": "2027-01-01T07:24:42+00:00",
-  "pending": 3,
+  "updated": "2027-01-01T15:13:16+00:00",
+  "pending": 2,
   "items": [
-    {
-      "id": "2026-11-21_s3",
-      "created": "2026-11-21T09:12:29+00:00",
-      "date": "2026-11-21",
-      "asset_id": 775026009,
-      "size": 9973355,
-      "title": "Nasdaq 100 Suffers Worst Week Since 2020",
-      "text": "The Nasdaq one hundred collapsed five point six one percent down to twenty five thousand twenty eight point ninety eight as institutional liquidity evaporated. With consumer sentiment stuck at forty eight and ten year yields holding at four point nine one percent, the macro pressure cooker is fully engaged. Understand your index exposure before market volatility tests your risk tolerance. Follow for a new market story every day.",
-      "parent_title": "Is Your 401k Exposed to Nvidia's SEC Probe?",
-      "parent_video_id": "fnJBjbG97oQ",
-      "parent_url": "https://youtu.be/fnJBjbG97oQ",
-      "tags": [
-        "Nvidia SEC probe",
-        "tech stock crash 2026",
-        "Nvidia accounting investigation",
-        "S&P 500 correction",
-        "Nasdaq 100 drop",
-        "401k risk",
-        "mega cap tech",
-        "stock market crash",
-        "VIX volatility",
-        "retirement account protection",
-        "Wall Street news"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "tHz_RFMgTlo",
-          "at": "2026-11-22T23:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18041139695889633",
-          "at": "2026-11-22T23:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7711137178546243606",
-          "at": "2026-11-22T23:14+00:00"
-        }
-      },
-      "youtube_title": "Nasdaq 100 Suffers Worst Week Since 2020"
-    },
     {
       "id": "2026-11-22_s1",
       "created": "2026-11-22T07:14:15+00:00",
@@ -5872,21 +5826,28 @@
       ],
       "platforms": {
         "youtube": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "3QkCtI3F7XI",
+          "at": "2027-01-01T15:11+00:00"
         },
         "instagram": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "18140390659673286",
+          "at": "2027-01-01T15:13+00:00"
         },
         "tiktok": {
-          "status": "pending",
-          "attempts": 0
+          "status": "done",
+          "attempts": 0,
+          "id": "zernio:6b37c287f40f7dc8dba647c8",
+          "at": "2027-01-01T15:13+00:00"
         }
       },
       "asset_id_es": 982435613,
       "title_es": "HIPOTECA AL 7,25 %",
-      "caption_es": "Las reglas del mercado inmobiliario han cambiado por completo. ¿Qué estrategia vas a seguir?"
+      "caption_es": "Las reglas del mercado inmobiliario han cambiado por completo. ¿Qué estrategia vas a seguir?",
+      "youtube_title": "The 7.25 Percent Reality"
     },
     {
       "id": "2027-01-01_s2",
