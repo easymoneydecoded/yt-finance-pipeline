@@ -1,55 +1,7 @@
 {
-  "updated": "2027-01-01T23:14:45+00:00",
-  "pending": 1,
+  "updated": "2027-01-02T03:22:03+00:00",
+  "pending": 0,
   "items": [
-    {
-      "id": "2026-11-22_s2",
-      "created": "2026-11-22T07:14:17+00:00",
-      "date": "2026-11-22",
-      "asset_id": 778231908,
-      "size": 11495050,
-      "title": "Why the Nasdaq 100 Just Dropped 5.61 Percent",
-      "text": "The Nasdaq 100 just dropped 5.61 percent as regulatory scrutiny and short seller reports target major chipmakers. With the 10Y Yield at 4.91 and the Fed Funds Rate at 3.88, high-multiple tech stocks have zero room for compliance errors. Institutional capital is exiting faster than retail investors can react. Protect your retirement accounts by auditing your semiconductor exposure today. Watch this loop again to stay ahead of the next drop. Follow for a new market story every day.",
-      "parent_title": "AMD Short Seller Report Destroys Tech Gains",
-      "parent_video_id": "pUNlvnMMsHg",
-      "parent_url": "https://youtu.be/pUNlvnMMsHg",
-      "tags": [
-        "AMD short seller report",
-        "AMD China exposure",
-        "semiconductor stock drop",
-        "chip supply chain rules",
-        "AMD stock analysis",
-        "Nasdaq 100 drop",
-        "short seller allegations",
-        "semiconductor supply chain",
-        "chip export restrictions",
-        "tech stock correction",
-        "VIX volatility spike",
-        "portfolio risk management",
-        "wall street short reports"
-      ],
-      "platforms": {
-        "youtube": {
-          "status": "done",
-          "attempts": 0,
-          "id": "Kzanov15Zrk",
-          "at": "2026-11-23T19:11+00:00"
-        },
-        "instagram": {
-          "status": "done",
-          "attempts": 0,
-          "id": "18135600613690558",
-          "at": "2026-11-23T19:12+00:00"
-        },
-        "tiktok": {
-          "status": "done",
-          "attempts": 0,
-          "id": "v_inbox_file~v2.7711446631543326742",
-          "at": "2026-11-23T19:14+00:00"
-        }
-      },
-      "youtube_title": "Why the Nasdaq 100 Just Dropped 5.61 Percent"
-    },
     {
       "id": "2026-11-22_s3",
       "created": "2026-11-22T07:14:19+00:00",
@@ -5887,9 +5839,11 @@
           "at": "2027-01-01T23:11+00:00"
         },
         "instagram": {
-          "status": "pending",
+          "status": "done",
           "attempts": 1,
-          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "last_error": "400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "id": "18363715036171090",
+          "at": "2027-01-02T03:22+00:00"
         },
         "tiktok": {
           "status": "done",
