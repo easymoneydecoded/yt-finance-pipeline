@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T03:22:03+00:00",
-  "pending": 0,
+  "updated": "2027-01-02T07:21:42+00:00",
+  "pending": 3,
   "items": [
     {
       "id": "2026-11-22_s3",
@@ -5856,6 +5856,135 @@
       "title_es": "ENTRADA DEL 20 %: TRAMPA MORTAL",
       "caption_es": "Poner todos tus ahorros en la entrada de una casa con tipos altos puede dejarte sin colchón para imprevistos.",
       "youtube_title": "The Down Payment Illusion"
+    },
+    {
+      "id": "2027-01-02_s1",
+      "created": "2027-01-02T07:21:16+00:00",
+      "date": "2027-01-02",
+      "asset_id": 988261946,
+      "size": 20905049,
+      "title": "The Data Leak Behind Bitcoin's $47,000 Drop",
+      "text": "Bitcoin just plunged below $47,000, landing at 46,857.37 dollars after dropping 5.00 percent on the day. According to Investing.com and MarketWatch Top, a brutal collision between new strikes on Iran and a ten-year Treasury yield at 5.20 percent triggered the selloff. When risk-free yields pay over five percent while Middle East tensions spike crude prices on offshore platforms like Hyperliquid, leveraged digital asset portfolios face an immediate liquidity drain. Check your risk exposure before the next macro wave hits. Follow for a new market story every day.",
+      "parent_title": "The $47,000 Liquidation Cascade That Trapped Leveraged Bitcoin Bulls",
+      "parent_video_id": "",
+      "parent_url": "",
+      "parent_key": "shorts-2027-01-02",
+      "tags": [
+        "bitcoin drops below 47000",
+        "crypto market crash iran conflict",
+        "fed rate hike 2027 bitcoin",
+        "btc price analysis",
+        "bitcoin price today",
+        "10 year treasury yield 5.20",
+        "oil prices iran conflict",
+        "crypto liquidation 2027",
+        "federal reserve interest rates",
+        "bitcoin under 47k",
+        "macroeconomics crypto"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 988262106,
+      "title_es": "BITCOIN CAE A 46.857 DÓLARES",
+      "caption_es": "Bitcoin se desploma por la tensión geopolítica y los bonos. ¿Vender o comprar la caída?"
+    },
+    {
+      "id": "2027-01-02_s2",
+      "created": "2027-01-02T07:21:39+00:00",
+      "date": "2027-01-02",
+      "asset_id": 988262170,
+      "size": 9850488,
+      "title": "The 5.20% Yield Trap Draining Your Crypto",
+      "text": "Why would any institutional investor gamble on volatile crypto when the ten-year Treasury yield sits at 5.20 percent? That 2.85 percent daily jump in government yields creates a massive gravitational pull that starves digital assets of fresh capital. Combined with fresh military strikes on Iran and offshore oil spikes on Hyperliquid, the math for risk-on assets broke down. When the risk-free rate pays this much, leveraged long positions get squeezed out in a hurry. Follow for a new market story every day.",
+      "parent_title": "The $47,000 Liquidation Cascade That Trapped Leveraged Bitcoin Bulls",
+      "parent_video_id": "",
+      "parent_url": "",
+      "parent_key": "shorts-2027-01-02",
+      "tags": [
+        "bitcoin drops below 47000",
+        "crypto market crash iran conflict",
+        "fed rate hike 2027 bitcoin",
+        "btc price analysis",
+        "bitcoin price today",
+        "10 year treasury yield 5.20",
+        "oil prices iran conflict",
+        "crypto liquidation 2027",
+        "federal reserve interest rates",
+        "bitcoin under 47k",
+        "macroeconomics crypto"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 988263090,
+      "title_es": "BONOS AL 5,20 %",
+      "caption_es": "La subida de los bonos del Estado sacude al mercado cripto y deja sin liquidez a los inversores."
+    },
+    {
+      "id": "2027-01-02_s3",
+      "created": "2027-01-02T07:21:42+00:00",
+      "date": "2027-01-02",
+      "asset_id": 988263729,
+      "size": 9865352,
+      "title": "How Offshore Oil Spikes Triggered Crypto Liquidations",
+      "text": "U.S. markets were closed for New Year's Day, but offshore platforms were pricing in a war. MarketWatch Top reports that crude oil spiked on Hyperliquid as U.S. and Israel launched new strikes on Iran. That energy shock slammed directly into Ethereum, which dropped 4.65 percent to 1,523.28 dollars, and Bitcoin, which broke below forty-seven thousand dollars. Geopolitical risk plus high interest rates equals a fast liquidity drain for unwatched portfolios. Follow for a new market story every day.",
+      "parent_title": "The $47,000 Liquidation Cascade That Trapped Leveraged Bitcoin Bulls",
+      "parent_video_id": "",
+      "parent_url": "",
+      "parent_key": "shorts-2027-01-02",
+      "tags": [
+        "bitcoin drops below 47000",
+        "crypto market crash iran conflict",
+        "fed rate hike 2027 bitcoin",
+        "btc price analysis",
+        "bitcoin price today",
+        "10 year treasury yield 5.20",
+        "oil prices iran conflict",
+        "crypto liquidation 2027",
+        "federal reserve interest rates",
+        "bitcoin under 47k",
+        "macroeconomics crypto"
+      ],
+      "platforms": {
+        "youtube": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "instagram": {
+          "status": "pending",
+          "attempts": 0
+        },
+        "tiktok": {
+          "status": "pending",
+          "attempts": 0
+        }
+      },
+      "asset_id_es": 988263806,
+      "title_es": "ETHEREUM -4,65 % TRAS ATAQUES",
+      "caption_es": "Los mercados cripto sufren un duro golpe tras la escalada del conflicto en Oriente Medio."
     }
   ]
 }
